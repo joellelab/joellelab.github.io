@@ -1,223 +1,349 @@
 pi:
+  heading: Project Supervisor
+  subheading: Principle Investigator
   name: Jun (Joelle) Wang
   photo: /media/web/50eee5_35a486d94eb0489494113edd26c30494_mv2.webp
-  titles:
-  - text: Chair Professor, Hong Kong Baptist University (HKBU)
-    link: https://chem.hkbu.edu.hk/junwang
-  - text: Visiting Professor, Southern University of Science and Technology (SUSTech)
-    link: ''
+  crop_w: "100.00%"
+  crop_h: "153.56%"
+  crop_x: "0.00%"
+  crop_y: "-26.78%"
   xmol_link: https://www.x-mol.com/groups/joelle/people/12289
+  titles:
+    - text: Chair Professor@Hong Kong Baptist University (HKBU)
+      link: https://chem.hkbu.edu.hk/junwang
+    - text: Visiting Professor@Southern University of Science and Technology (SUSTech)
+      link: ""
+  education_heading: Educational Background
+  education_link: https://www.x-mol.com/groups/joelle/people/12289
   education:
-  - Postdoctoral Fellow, University of Texas Southwestern Medical Center
-  - Ph.D., The Hong Kong Polytechnic University
-  - M.Sc., Shanghai Institute of Organic Chemistry, Chinese Academy of Sciences
-  - B.Sc., Lanzhou University
+    - "Postdoctoral: University of Texas Southwestern Medical Center."
+    - "Ph.D., The Hong Kong Polytechnic University."
+    - "M.Sc., Shanghai Institute of Organic Chemistry, Chinese Academy of Sciences."
+    - "B.Sc., Lanzhou University"
+
 members:
-- name: Dr. ZHANG Jie
-  role: Research Assistant Professor
-  photo: /media/web/50eee5_ffe44495e1f84bc684b752634ad95ca1_mv2.webp
-  link: /post/zhang-jie/
-- name: Dr. LIAO Jia-Yu
-  role: Research Assistant Professor
-  photo: /media/web/50eee5_18360b0c4628438a9db2184d6d6ce769_mv2.webp
-  link: /post/jia-yu-liao/
-- name: Dr. ZHOU Jian
-  role: Jockey Club Stem-Postdoctoral Fellowship
-  photo: /media/web/50eee5_fcca7a48d6874d7c9bd501268810a80a_mv2.webp
-  link: /post/dr-zhou-jian/
-- name: Dr. JIANG Pengying
-  role: Hong Kong Scholar Postdoctoral fellowship
-  photo: /media/web/50eee5_97717d78e7334e1ab4bac173de02b208_mv2.webp
-  link: /post/dr-jiang-pengying/
-- name: Dr. PAN Bendu
-  role: Postdoc
-  photo: /media/web/50eee5_75f6c79ee830412cbd3d11635866b515_mv2.webp
-  link: /post/dr-pan-bendu/
-- name: Dr. WEI Yuanlin
-  role: Postdoc
-  photo: /media/web/50eee5_269820b5ead04235964b1d212b6174a5_mv2.webp
-  link: /post/dr-wei-yuanlin/
-- name: Dr. ZHANG Shanshan
-  role: Postdoc
-  photo: /media/web/50eee5_3ad2b29040384fbf8354947f0af8d08a_mv2.webp
-  link: /post/zhang-shanshan/
-- name: Dr. LUO Shihui
-  role: Postdoc
-  photo: /media/web/50eee5_56a927c2bad14d4597d8b3c5c5fc22ed_mv2.webp
-  link: /post/luo-shihui/
-- name: ZHU Haimeng
-  role: Ph.D Student
-  photo: /media/web/50eee5_51dd68c77c624bfe8c32a00a138286b2_mv2.webp
-  link: /post/zhu-haimeng/
-- name: TAO Sichen
-  role: Ph.D Student
-  photo: /media/web/50eee5_c8e56566677f4906a930956106506cb2_mv2.webp
-  link: /post/tao-sichen/
-- name: LI Xinhan
-  role: PhD student
-  photo: /media/web/50eee5_cd84a33a663b464a95c8b676fcf47a83_mv2.webp
-  link: /post/li-xinhan/
-- name: WANG Lewen
-  role: PhD student
-  photo: /media/web/50eee5_e4283e2e871f451c842a9b46aea8691b_mv2.webp
-  link: /post/wang-lewen/
-- name: YUAN Xinzhu
-  role: PhD Student
-  photo: /media/web/50eee5_578742f3896a4125b631cfff491dd193_mv2.webp
-  link: /post/yuan-xinzhu/
-- name: WANG Yuxuan
-  role: MPhil Student
-  photo: /media/web/50eee5_a425f417fd374286958b6878dd1fc1c9_mv2.webp
-  link: /post/wang-yuxuan/
-- name: YAU Kai Yeung William
-  role: Visiting Student
-  photo: /media/web/50eee5_c7170fb570b048e4926f1d2d94b401aa_mv2.webp
-  link: /post/yau-kai-yeung-william/
-alumni:
-- name: Qingjing Yang
-  period: 2016.9 -2022.9
-  link: https://www.x-mol.com/groups/joelle/people/15847
-- name: Shenxian Wang
-  period: 2021.9 -2022.6
-  link: https://www.x-mol.com/groups/joelle/people/28330
-- name: Mingliang Li
-  period: 2018.04 -2022.9
-  link: https://www.x-mol.com/groups/joelle/people/15846
-- name: Sifeng Li
-  period: 2013.07 -2020.10
-  link: https://www.x-mol.com/groups/joelle/people/15843
-- name: Baohua Cai
-  period: 2018.09 -2021.8
-  link: https://www.x-mol.com/groups/joelle/people/15839
-- name: Ming Yu Jin
-  period: 2015.6 -2018.11
-  link: https://www.x-mol.com/groups/joelle/people/16072
-- name: Donglu Xiong
-  period: 2015.3 -2018.7
-  link: https://www.x-mol.com/groups/joelle/people/16073
-- name: Zhiwu Lu
-  period: 2015.7 -2018.4
-  link: https://www.x-mol.com/groups/joelle/people/16120
-- name: Rui Guo
-  period: 2016.11 -2018.10
-  link: https://www.x-mol.com/groups/joelle/people/16074
-- name: Qingwei Du
-  period: 2018.5 -2020.9
-  link: https://www.x-mol.com/groups/joelle/people/16077
-- name: Rou Li
-  period: 2014.7 -2018.8
-  link: https://www.x-mol.com/groups/joelle/people/16075
-- name: Ning Ding
-  period: 2015.7 -2017.6
-  link: https://www.x-mol.com/groups/joelle/people/16121
-- name: Zheng Fang
-  period: 2023.10 - 2024.08
-  link: /post/dr-fang-zheng/
-- name: Yanxin Jiang
-  period: 2020.09 - 2024.08
-  link: /post/jiang-yanxin/
-- name: Zihao Wang
-  period: 2017.09-2025.12
-  link: /post/dr-wang-zihao/
-- name: Zhiping Yang
-  period: 2018.09-2026.03
-  link: /post/dr-yang-zhiping/
-- name: Kenyon Chow
-  period: 2026.07-2026.09
-  link: https://manage.wix.com/dashboard/cbaec722-dd20-4d9e-8525-d43f8539ce11/blog/61329540-add0-4824-b407-3aeb99c251cb/edit
-- name: Ka Yan Ngai
-  period: 2020.7 -2020.10
-  link: ''
-- name: Wenxi Zhou
-  period: 2017.6 -2018.6
-  link: https://www.x-mol.com/groups/joelle/people/16122
-- name: Yuxuan Zhou
-  period: 2016.7 -2019.6
-  link: https://www.x-mol.com/groups/joelle/people/16124
-- name: Yanbo Wang
-  period: 2017.6 -2020.6
-  link: https://www.x-mol.com/groups/joelle/people/16078
-- name: Haoyang Zhang
-  period: 2017.9 -2019.7
-  link: https://www.x-mol.com/groups/joelle/people/16076
-- name: Heyang Liu
-  period: 2017.7 -2020.6
-  link: https://www.x-mol.com/groups/joelle/people/16115
-- name: Yiliang Zhang
-  period: 2019.9 -2020.9
-  link: https://www.x-mol.com/groups/joelle/people/27924
-- name: On Ying (Bella) Yun
-  period: 2020.7 -2022.4
-  link: https://www.x-mol.com/groups/joelle/people/27926
-- name: Han, Ray Xie
-  period: '2012.9 -2016.7 Current:'
-  link: https://pharm.xmu.edu.cn/info/1013/112061.htm
-- name: Qijie He
-  period: 2013.06 -2015.05
-  link: https://www.x-mol.com/groups/joelle/people/27928
-- name: Longyun Lyu
-  period: 2013.09 -2015.08
-  link: https://www.x-mol.com/groups/joelle/people/27929
-- name: Qing Xiao
-  period: 2014.08 -2016.07
-  link: https://www.x-mol.com/groups/joelle/people/27930
-- name: Yuan Zou
-  period: 2014.08 -2015.07
-  link: https://www.x-mol.com/groups/joelle/people/27931
-- name: Xiaodong Gu
-  period: 2018.09-2025.08
-  link: /post/gu-xiaodong/
-- name: Zixin Sang
-  period: 2021.09-2026
-  link: ''
-- name: Ya Zeng
-  period: 2022.09-2026.08
-  link: /post/zeng-ya/
-- name: Cheuk Ying Ma
-  period: 2022.09- 2023.07
-  link: ''
-- name: Kwai Wun Cheng2021.09-
-  period: '2023.07'
-  link: ''
-- name: Kexin Liu
-  period: 2022.01 -2023.07
-  link: ''
-- name: Xiao Zhang
-  period: 2018.09 - 2023.12
-  link: ''
-- name: Xiaoyang Dong
-  period: 2021.09 - 2023.12
-  link: ''
-- name: Juncheng Li
-  period: 2014.09 -2018.07
-  link: https://www.x-mol.com/groups/joelle/people/27932
-- name: Zeyu Lin
-  period: 2016.09 -2017.07
-  link: https://www.x-mol.com/groups/joelle/people/27933
-- name: Chuancheng Wang
-  period: 2017.09 -2020.7
-  link: https://www.x-mol.com/groups/joelle/people/27934
-- name: Associate Professor @ Xiamen U
-  period: ''
-  link: https://pharm.xmu.edu.cn/info/1013/112061.htm
-- name: Weijian Song
-  period: 2018.09 -2020.07
-  link: https://www.x-mol.com/groups/joelle/people/27935
-- name: Yixiao Zhang
-  period: 2018.09 -2019.07
-  link: https://www.x-mol.com/groups/joelle/people/27936
-- name: Yixiao Xu
-  period: 2018.09 -2020.07
-  link: https://www.x-mol.com/groups/joelle/people/27937
-- name: Yu Fu
-  period: 2016.09 -2017.07
-  link: https://www.x-mol.com/groups/joelle/people/27938
-- name: Zixin Han
-  period: 2018.09 -2019.07
-  link: https://www.x-mol.com/groups/joelle/people/27939
-- name: Jiangtao Cheng
-  period: 2021.09-2026.01
-  link: /post/cheng-jiangtao/
-- name: Hoi Kit Law
-  period: 2026.07-2026.08
-  link: /post/law-hoi-kit/
+  - name: Dr. ZHANG Jie
+    role: Research Assistant Professor
+    photo: /media/web/50eee5_ffe44495e1f84bc684b752634ad95ca1_mv2.webp
+    crop_w: "100.00%"
+    crop_h: "153.49%"
+    crop_x: "0.00%"
+    crop_y: "-9.76%"
+    link: /post/zhang-jie/
+  - name: Dr. LIAO Jia-Yu
+    role: Research Assistant Professor
+    photo: /media/web/50eee5_18360b0c4628438a9db2184d6d6ce769_mv2.webp
+    crop_w: "100.00%"
+    crop_h: "137.32%"
+    crop_x: "0.00%"
+    crop_y: "-0.41%"
+    link: /post/jia-yu-liao/
+  - name: Dr. ZHOU Jian
+    role: Jockey Club Stem-Postdoctoral Fellowship
+    photo: /media/web/50eee5_fcca7a48d6874d7c9bd501268810a80a_mv2.webp
+    crop_w: "421.82%"
+    crop_h: "340.43%"
+    crop_x: "-142.60%"
+    crop_y: "-109.04%"
+    link: /post/dr-zhou-jian/
+  - name: Dr. JIANG Pengying
+    role: Hong Kong Scholar Postdoctoral fellowship
+    photo: /media/web/50eee5_97717d78e7334e1ab4bac173de02b208_mv2.webp
+    crop_w: "100.00%"
+    crop_h: "126.00%"
+    crop_x: "0.00%"
+    crop_y: "-13.14%"
+    link: /post/dr-jiang-pengying/
+  - name: Dr. PAN Bendu
+    role: Postdoc
+    photo: /media/web/50eee5_75f6c79ee830412cbd3d11635866b515_mv2.webp
+    crop_w: "100.00%"
+    crop_h: "103.93%"
+    crop_x: "0.00%"
+    crop_y: "-1.96%"
+    link: /post/dr-pan-bendu/
+  - name: Dr. WEI Yuanlin
+    role: Postdoc
+    photo: /media/web/50eee5_269820b5ead04235964b1d212b6174a5_mv2.webp
+    crop_w: "103.28%"
+    crop_h: "100.00%"
+    crop_x: "-1.70%"
+    crop_y: "0.00%"
+    link: /post/dr-wei-yuanlin/
+  - name: Dr. ZHANG Shanshan
+    role: Postdoc
+    photo: /media/web/50eee5_3ad2b29040384fbf8354947f0af8d08a_mv2.webp
+    crop_w: "100.00%"
+    crop_h: "126.61%"
+    crop_x: "0.00%"
+    crop_y: "0.00%"
+    link: /post/zhang-shanshan/
+  - name: Dr. LUO Shihui
+    role: Postdoc
+    photo: /media/web/50eee5_56a927c2bad14d4597d8b3c5c5fc22ed_mv2.webp
+    crop_w: "115.73%"
+    crop_h: "100.00%"
+    crop_x: "-7.96%"
+    crop_y: "0.00%"
+    link: /post/luo-shihui/
+  - name: ZHU Haimeng
+    role: Ph.D Student
+    photo: /media/web/50eee5_51dd68c77c624bfe8c32a00a138286b2_mv2.webp
+    crop_w: "134.56%"
+    crop_h: "183.76%"
+    crop_x: "-10.69%"
+    crop_y: "-38.36%"
+    link: /post/zhu-haimeng/
+  - name: TAO Sichen
+    role: Ph.D Student
+    photo: /media/web/50eee5_c8e56566677f4906a930956106506cb2_mv2.webp
+    crop_w: "102.57%"
+    crop_h: "100.00%"
+    crop_x: "-2.57%"
+    crop_y: "0.00%"
+    link: /post/tao-sichen/
+  - name: LI Xinhan
+    role: PhD student
+    photo: /media/web/50eee5_cd84a33a663b464a95c8b676fcf47a83_mv2.webp
+    crop_w: "100.00%"
+    crop_h: "143.31%"
+    crop_x: "0.00%"
+    crop_y: "-21.68%"
+    link: /post/li-xinhan/
+  - name: WANG Lewen
+    role: PhD student
+    photo: /media/web/50eee5_e4283e2e871f451c842a9b46aea8691b_mv2.webp
+    crop_w: "100.00%"
+    crop_h: "102.53%"
+    crop_x: "0.00%"
+    crop_y: "-1.28%"
+    link: /post/wang-lewen/
+  - name: YUAN Xinzhu
+    role: PhD Student
+    photo: /media/web/50eee5_578742f3896a4125b631cfff491dd193_mv2.webp
+    crop_w: "100.00%"
+    crop_h: "122.37%"
+    crop_x: "0.00%"
+    crop_y: "-11.09%"
+    link: /post/yuan-xinzhu/
+  - name: WANG Yuxuan
+    role: MPhil Student
+    photo: /media/web/50eee5_a425f417fd374286958b6878dd1fc1c9_mv2.webp
+    crop_w: "144.14%"
+    crop_h: "196.66%"
+    crop_x: "-34.23%"
+    crop_y: "-64.17%"
+    link: /post/wang-yuxuan/
+  - name: YAU Kai Yeung William
+    role: Visiting Student
+    photo: /media/web/50eee5_c7170fb570b048e4926f1d2d94b401aa_mv2.webp
+    crop_w: "100.00%"
+    crop_h: "136.65%"
+    crop_x: "0.00%"
+    crop_y: "-18.47%"
+    link: /post/yau-kai-yeung-william/
+    name_lines:
+      - YAU Kai Yeung
+      - William
+
+alumni_heading: Group Alumni
+alumni_heading_link: https://www.x-mol.com/groups/joelle/people/12289
+alumni_columns:
+  - - name: Qingjing Yang
+      sep: "\u00a0\u00a0 \u00a0"
+      period: "2016.9 -2022.9"
+      link: https://www.x-mol.com/groups/joelle/people/15847
+    - name: Shenxian Wang
+      sep: "\u00a0\u00a0 \u00a0"
+      period: "2021.9 -2022.6"
+      link: https://www.x-mol.com/groups/joelle/people/28330
+    - name: Mingliang Li
+      sep: "\u00a0\u00a0 \u00a0"
+      period: "2018.04 -2022.9"
+      link: https://www.x-mol.com/groups/joelle/people/15846
+    - name: Sifeng Li
+      sep: "\u00a0\u00a0 \u00a0"
+      period: "2013.07 -2020.10"
+      link: https://www.x-mol.com/groups/joelle/people/15843
+    - name: Baohua Cai
+      sep: "\u00a0\u00a0 \u00a0"
+      period: "2018.09 -2021.8"
+      link: https://www.x-mol.com/groups/joelle/people/15839
+    - name: Ming Yu Jin
+      sep: "\u00a0\u00a0 \u00a0"
+      period: "2015.6 -2018.11"
+      link: https://www.x-mol.com/groups/joelle/people/16072
+    - name: Donglu Xiong
+      sep: "\u00a0\u00a0 \u00a0"
+      period: "2015.3 -2018.7"
+      link: https://www.x-mol.com/groups/joelle/people/16073
+    - name: Zhiwu Lu
+      sep: "\u00a0\u00a0 \u00a0"
+      period: "2015.7 -2018.4"
+      link: https://www.x-mol.com/groups/joelle/people/16120
+    - name: Rui Guo
+      sep: "\u00a0\u00a0 \u00a0"
+      period: "2016.11 -2018.10"
+      link: https://www.x-mol.com/groups/joelle/people/16074
+    - name: Qingwei Du
+      sep: "\u00a0\u00a0 \u00a0"
+      period: "2018.5 -2020.9"
+      link: https://www.x-mol.com/groups/joelle/people/16077
+    - name: Rou Li
+      sep: "\u00a0\u00a0 \u00a0"
+      period: "2014.7 -2018.8"
+      link: https://www.x-mol.com/groups/joelle/people/16075
+    - name: Ning Ding
+      sep: "\u00a0\u00a0 \u00a0"
+      period: "2015.7 -2017.6"
+      link: https://www.x-mol.com/groups/joelle/people/16121
+    - name: Zheng Fang
+      sep: " "
+      period: "2023.10 - 2024.08"
+      link: /post/dr-fang-zheng/
+    - name: Yanxin Jiang
+      sep: " "
+      period: "2020.09 - 2024.08"
+      link: /post/jiang-yanxin/
+    - name: Zihao Wang
+      sep: " "
+      period: "2017.09-2025.12"
+      link: /post/dr-wang-zihao/
+    - name: Zhiping Yang
+      sep: "\u00a0 \u00a0"
+      period: "2018.09-2026.03"
+      link: /post/dr-yang-zhiping/
+    - name: Kenyon Chow
+      sep: " "
+      period: "2026.07-2026.09"
+      link: /post/chow-kenyon/
+
+  - - name: Ka Yan Ngai
+      sep: " \u00a0 \u00a0"
+      period: "2020.7 -2020.10"
+      link: ""
+    - name: Wenxi Zhou
+      sep: "\u00a0\u00a0 \u00a0"
+      period: "2017.6 -2018.6"
+      link: https://www.x-mol.com/groups/joelle/people/16122
+    - name: Yuxuan Zhou
+      sep: "\u00a0\u00a0 \u00a0"
+      period: "2016.7 -2019.6"
+      link: https://www.x-mol.com/groups/joelle/people/16124
+    - name: Yanbo Wang
+      sep: "\u00a0\u00a0 \u00a0"
+      period: "2017.6 -2020.6"
+      link: https://www.x-mol.com/groups/joelle/people/16078
+    - name: Haoyang Zhang
+      sep: "\u00a0\u00a0 \u00a0"
+      period: "2017.9 -2019.7"
+      link: https://www.x-mol.com/groups/joelle/people/16076
+    - name: Heyang Liu
+      sep: "\u00a0\u00a0 \u00a0"
+      period: "2017.7 -2020.6"
+      link: https://www.x-mol.com/groups/joelle/people/16115
+    - name: Yiliang Zhang
+      sep: "\u00a0\u00a0 \u00a0"
+      period: "2019.9 -2020.9"
+      link: https://www.x-mol.com/groups/joelle/people/27924
+    - name: On Ying (Bella) Yun
+      sep: "\u00a0\u00a0 \u00a0"
+      period: "2020.7 -2022.4"
+      link: https://www.x-mol.com/groups/joelle/people/27926
+    - name: Han, Ray Xie
+      sep: "\u00a0\u00a0 \u00a0"
+      period: "2012.9 -2016.7 Current:"
+      link: https://pharm.xmu.edu.cn/info/1013/112061.htm
+    - name: Qijie He
+      sep: "\u00a0\u00a0 \u00a0"
+      period: "2013.06 -2015.05"
+      link: https://www.x-mol.com/groups/joelle/people/27928
+    - name: Longyun Lyu
+      sep: "\u00a0\u00a0 \u00a0"
+      period: "2013.09 -2015.08"
+      link: https://www.x-mol.com/groups/joelle/people/27929
+    - name: Qing Xiao
+      sep: "\u00a0\u00a0 \u00a0"
+      period: "2014.08 -2016.07"
+      link: https://www.x-mol.com/groups/joelle/people/27930
+    - name: Yuan Zou
+      sep: "\u00a0\u00a0 \u00a0"
+      period: "2014.08 -2015.07"
+      link: https://www.x-mol.com/groups/joelle/people/27931
+    - name: Xiaodong Gu
+      sep: " "
+      period: "2018.09-2025.08"
+      link: /post/gu-xiaodong/
+    - name: Zixin Sang
+      sep: " "
+      period: "2021.09-2026"
+      link: ""
+    - name: Ya Zeng
+      sep: " "
+      period: "2022.09-2026.08"
+      link: /post/zeng-ya/
+
+  - - name: Cheuk Ying Ma
+      sep: " "
+      period: "2022.09- 2023.07"
+      link: ""
+    - name: Kwai Wun Cheng
+      sep: ""
+      period: "2021.09- 2023.07"
+      link: ""
+    - name: Kexin Liu
+      sep: "\u00a0 \u00a0"
+      period: "2022.01 -2023.07"
+      link: ""
+    - name: Xiao Zhang
+      sep: "\u00a0 "
+      period: "2018.09 - 2023.12"
+      link: ""
+    - name: Xiaoyang Dong
+      sep: "\u00a0 "
+      period: "2021.09 - 2023.12"
+      link: ""
+    - name: Juncheng Li
+      sep: "\u00a0\u00a0 \u00a0"
+      period: "2014.09 -2018.07"
+      link: https://www.x-mol.com/groups/joelle/people/27932
+    - name: Zeyu Lin
+      sep: "\u00a0\u00a0 \u00a0"
+      period: "2016.09 -2017.07"
+      link: https://www.x-mol.com/groups/joelle/people/27933
+    - name: Chuancheng Wang
+      sep: "\u00a0\u00a0 \u00a0"
+      period: "2017.09 -2020.7"
+      link: https://www.x-mol.com/groups/joelle/people/27934
+    - name: Associate Professor @ Xiamen U
+      sep: ""
+      period: ""
+      link: https://pharm.xmu.edu.cn/info/1013/112061.htm
+    - name: Weijian Song
+      sep: "\u00a0\u00a0 \u00a0"
+      period: "2018.09 -2020.07"
+      link: https://www.x-mol.com/groups/joelle/people/27935
+    - name: Yixiao Zhang
+      sep: "\u00a0\u00a0 \u00a0"
+      period: "2018.09 -2019.07"
+      link: https://www.x-mol.com/groups/joelle/people/27936
+    - name: Yixiao Xu
+      sep: "\u00a0\u00a0 \u00a0"
+      period: "2018.09 -2020.07"
+      link: https://www.x-mol.com/groups/joelle/people/27937
+    - name: Yu Fu
+      sep: "\u00a0\u00a0 \u00a0"
+      period: "2016.09 -2017.07"
+      link: https://www.x-mol.com/groups/joelle/people/27938
+    - name: Zixin Han
+      sep: "\u00a0\u00a0 \u00a0"
+      period: "2018.09 -2019.07"
+      link: https://www.x-mol.com/groups/joelle/people/27939
+    - name: Jiangtao Cheng
+      sep: " "
+      period: "2021.09-2026.01"
+      link: /post/cheng-jiangtao/
+    - name: Hoi Kit Law
+      sep: " "
+      period: "2026.07-2026.08"
+      link: /post/law-hoi-kit/

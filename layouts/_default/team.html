@@ -1,74 +1,93 @@
 {{ define "main" }}
 {{ $team := .Site.Data.team }}
 
-<!-- 1. Pure White PI Section (Matches Origin Wix) -->
+<!-- 1. Pure White PI Section (Exact Origin Wix #comp-lf20ywvl / #comp-lf20ywsz5) -->
 <section class="band-white-page team-pi-band">
-  <div class="container narrow text-center">
-    <h1 class="pi-section-title">Project Supervisor</h1>
-    <p class="pi-section-sub">Principal Investigator</p>
-
+  <div class="team-pi-inner text-center">
     {{ with $team.pi }}
+      {{ $pi := . }}
+      <h1 class="pi-section-title">{{ .heading | default "Project Supervisor" }}</h1>
+      <p class="pi-section-sub">{{ .subheading | default "Principle Investigator" }}</p>
+
       {{ with .photo }}
         <div class="pi-portrait-box">
-          <img src="{{ . | relURL }}" data-lightbox-src="{{ . | relURL }}" alt="Prof. Jun (Joelle) Wang" />
+          <img
+            class="wix-cropped-img"
+            src="{{ . | relURL }}"
+            alt="Prof. {{ $pi.name }}"
+            style="{{ printf "width:%s;height:%s;left:%s;top:%s;" $pi.crop_w $pi.crop_h $pi.crop_x $pi.crop_y | safeCSS }}"
+          />
         </div>
       {{ end }}
 
       <h2 class="pi-name-heading">
-        {{ if .xmol_link }}
+        {{- if .xmol_link -}}
           <a href="{{ .xmol_link }}" target="_blank" rel="noopener noreferrer">{{ .name }}</a>
-        {{ else }}
+        {{- else -}}
           {{ .name }}
-        {{ end }}
+        {{- end -}}
       </h2>
 
-      <ul class="pi-affiliations">
+      <div class="pi-affiliations">
         {{ range .titles }}
-          <li>
-            {{ if .link }}
+          <p class="pi-affiliation-line">
+            {{- if .link -}}
               <a href="{{ .link }}" target="_blank" rel="noopener noreferrer">{{ .text }}</a>
-            {{ else }}
+            {{- else -}}
               {{ .text }}
-            {{ end }}
-          </li>
+            {{- end -}}
+          </p>
         {{ end }}
-      </ul>
+      </div>
 
       <div class="pi-education-box">
-        <h3>Educational Background</h3>
-        <ul>
+        <p class="pi-education-heading">
+          {{- if .education_link -}}
+            <a href="{{ .education_link }}" target="_blank" rel="noopener noreferrer">{{ .education_heading | default "Educational Background" }}</a>
+          {{- else -}}
+            {{ .education_heading | default "Educational Background" }}
+          {{- end -}}
+        </p>
+        <ul class="pi-education-list">
           {{ range .education }}
             <li>{{ . }}</li>
           {{ end }}
         </ul>
       </div>
-
-      <div class="pi-action-links">
-        <a class="btn btn-teal-solid btn-sm" href="{{ $.Site.Params.hkbuProfile }}" target="_blank" rel="noopener noreferrer">HKBU Profile</a>
-        {{ with .xmol_link }}
-          <a class="btn btn-teal-outline btn-sm" href="{{ . }}" target="_blank" rel="noopener noreferrer">X-MOL Profile</a>
-        {{ end }}
-        <a class="btn btn-teal-outline btn-sm" href="mailto:{{ $.Site.Params.email }}">Email Prof. Wang</a>
-      </div>
     {{ end }}
   </div>
 </section>
 
-<!-- 2. Medium-Bright Teal Lab Members Band with 3-Column White Cards & Circular Portraits -->
+<!-- 2. Medium-Bright Teal Lab Members Band (Exact Origin Wix #comp-lfc9vgxo + 227x409 White Cards) -->
 <section class="band-teal-members">
-  <div class="container">
-    <h2 class="band-heading text-center light-weight">Lab Members</h2>
+  <div class="team-members-inner">
+    <h2 class="members-section-heading">Lab Members</h2>
     <div class="members-grid-3">
       {{ range $team.members }}
+        {{ $m := . }}
         <a class="member-white-card" href="{{ .link | relURL }}">
           {{ with .photo }}
             <div class="member-circle-avatar">
-              <img src="{{ . | relURL }}" alt="" loading="lazy" />
+              <img
+                class="wix-cropped-img"
+                src="{{ . | relURL }}"
+                alt="{{ $m.name }}"
+                loading="lazy"
+                style="{{ printf "width:%s;height:%s;left:%s;top:%s;" $m.crop_w $m.crop_h $m.crop_x $m.crop_y | safeCSS }}"
+              />
             </div>
           {{ end }}
           <div class="member-white-info">
-            <div class="member-white-role">{{ .role }}</div>
-            <div class="member-white-name">{{ .name }}</div>
+            <p class="member-white-role">{{ .role }}</p>
+            <p class="member-white-name">
+              {{- if .name_lines -}}
+                {{- range $idx, $line := .name_lines -}}
+                  {{- if gt $idx 0 }}<br />{{ end -}}{{ $line }}
+                {{- end -}}
+              {{- else -}}
+                {{- .name -}}
+              {{- end -}}
+            </p>
           </div>
         </a>
       {{ end }}
@@ -76,23 +95,33 @@
   </div>
 </section>
 
-<!-- 3. Pale Ice-Blue Group Alumni Band (3-Column Dark-Teal Directory) -->
+<!-- 3. Pale Ice-Blue Group Alumni Band (Exact Origin Wix #comp-lh04helr 3-Column Directory) -->
 <section class="band-ice-alumni">
-  <div class="container">
-    <h2 class="alumni-heading text-center">Group Alumni</h2>
-    <div class="alumni-grid-3">
-      {{ range $team.alumni }}
-        <div class="alumni-entry">
-          {{ if .link }}
-            {{ if strings.HasPrefix .link "http" }}
-              <a href="{{ .link }}" target="_blank" rel="noopener noreferrer">{{ .name }}</a>
-            {{ else }}
-              <a href="{{ .link | relURL }}">{{ .name }}</a>
-            {{ end }}
-          {{ else }}
-            <span class="alumni-name-plain">{{ .name }}</span>
+  <div class="alumni-inner">
+    <h2 class="alumni-heading">
+      {{- if $team.alumni_heading_link -}}
+        <a href="{{ $team.alumni_heading_link }}" target="_blank" rel="noopener noreferrer">{{ $team.alumni_heading | default "Group Alumni" }}</a>
+      {{- else -}}
+        {{ $team.alumni_heading | default "Group Alumni" }}
+      {{- end -}}
+    </h2>
+    <div class="alumni-columns">
+      {{ range $team.alumni_columns }}
+        <div class="alumni-col">
+          {{ range . }}
+            <p class="alumni-line">
+              {{- if .link -}}
+                {{- if strings.HasPrefix .link "http" -}}
+                  <a href="{{ .link }}" target="_blank" rel="noopener noreferrer">{{ .name }}</a>
+                {{- else -}}
+                  <a href="{{ .link | relURL }}">{{ .name }}</a>
+                {{- end -}}
+              {{- else -}}
+                <span>{{ .name }}</span>
+              {{- end -}}
+              {{- if .period -}}{{ .sep }}{{ .period }}{{- end -}}
+            </p>
           {{ end }}
-          {{ with .period }}<span class="alumni-years">{{ . }}</span>{{ end }}
         </div>
       {{ end }}
     </div>

@@ -1215,224 +1215,291 @@ h1, h2, h3, h4 {
   object-fit: contain;
 }
 
-/* ==================== TEAM PAGE (White PI + Teal White-Card Circular Members + Ice-Blue Alumni) ==================== */
+/* ==================== TEAM PAGE (1:1 Origin Wix Parity: PI + 227x409 Member Cards + 3-Col Alumni) ==================== */
+.wix-cropped-img {
+  position: absolute;
+  max-width: none;
+  display: block;
+}
+
 .team-pi-band {
-  padding: 64px 0 72px;
+  background: var(--white);
+  color: var(--ink-teal);
+  padding: 83px 0 65px;
+}
+
+.team-pi-inner {
+  width: min(909px, calc(100% - 48px));
+  margin: 0 auto;
 }
 
 .pi-section-title {
-  font-family: var(--font-display);
-  font-size: clamp(2rem, 4.8vw, 60px);
-  font-weight: 300;
+  font-family: var(--font-body);
+  font-size: clamp(2.35rem, 4.8vw, 60px);
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: normal;
   color: var(--ink-teal);
-  margin-bottom: 6px;
+  margin: 0 0 11px;
 }
 
 .pi-section-sub {
-  font-size: 1.05rem;
-  color: #6b7b7c;
-  margin: 0 0 30px;
+  font-family: var(--font-display);
+  font-size: clamp(1.45rem, 2.9vw, 36px);
+  font-weight: 200;
+  line-height: 1.4;
+  letter-spacing: normal;
+  color: var(--ink-teal);
+  margin: 0 0 10px;
 }
 
 .pi-portrait-box {
-  width: 240px;
-  max-width: 100%;
-  margin: 0 auto 24px;
+  position: relative;
+  width: min(325px, 100%);
+  aspect-ratio: 1 / 1;
+  margin: 0 auto 31px;
   overflow: hidden;
-  box-shadow: 0 8px 24px rgba(1, 84, 80, 0.14);
-}
-
-.pi-portrait-box img {
-  width: 100%;
-  aspect-ratio: 4 / 5;
-  object-fit: cover;
+  box-shadow: none;
+  background: var(--white);
 }
 
 .pi-name-heading {
-  font-size: 1.85rem;
-  font-weight: 500;
+  font-family: var(--font-body);
+  font-size: 25px;
+  font-weight: 700;
+  line-height: 1.41;
   color: var(--ink-teal);
-  margin-bottom: 12px;
+  margin: 0 0 16px;
 }
 
 .pi-name-heading a {
   color: var(--ink-teal);
-  text-decoration: underline;
-  text-underline-offset: 4px;
+  text-decoration: none;
+}
+
+.pi-name-heading a:hover,
+.pi-name-heading a:focus-visible {
+  color: var(--teal-header);
 }
 
 .pi-affiliations {
-  list-style: none;
-  padding: 0;
-  margin: 0 0 26px;
-  color: var(--ink-dark);
+  margin: 0 0 49px;
+  color: var(--ink-teal);
+}
+
+.pi-affiliation-line {
+  font-family: var(--font-body);
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.75;
+  color: var(--ink-teal);
+  margin: 0;
   overflow-wrap: break-word;
 }
 
-.pi-affiliations li {
-  margin-bottom: 6px;
+.pi-affiliation-line a {
+  color: var(--ink-teal);
+  text-decoration: none;
 }
 
-.pi-affiliations a {
+.pi-affiliation-line a:hover,
+.pi-affiliation-line a:focus-visible {
   color: var(--teal-header);
-  text-decoration: underline;
-  text-underline-offset: 3px;
 }
 
 .pi-education-box {
-  max-width: 620px;
-  margin: 0 auto 28px;
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
   text-align: center;
 }
 
-.pi-education-box h3 {
-  font-size: 1.15rem;
-  font-weight: 600;
+.pi-education-heading {
+  font-family: var(--font-body);
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.75;
   color: var(--ink-teal);
-  margin-bottom: 10px;
-}
-
-.pi-education-box ul {
-  list-style: none;
-  padding: 0;
   margin: 0;
-  color: var(--ink-dark);
 }
 
-.pi-education-box li {
-  margin-bottom: 6px;
+.pi-education-heading a {
+  color: var(--ink-teal);
+  text-decoration: none;
 }
 
-.pi-action-links {
-  display: flex;
-  justify-content: center;
-  gap: 12px;
-  flex-wrap: wrap;
+.pi-education-heading a:hover,
+.pi-education-heading a:focus-visible {
+  color: var(--teal-header);
+}
+
+.pi-education-list {
+  list-style: disc outside;
+  padding: 0 0 0 40px;
+  margin: 0;
+  color: var(--ink-teal);
+  font-family: var(--font-body);
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.75;
+  text-align: center;
+}
+
+.pi-education-list li {
+  margin: 0;
+  text-align: center;
 }
 
 .band-teal-members {
   background: var(--teal-news);
-  padding: 68px 0 80px;
+  padding: 68px 0 1px;
+}
+
+.team-members-inner {
+  width: min(1049px, calc(100% - 48px));
+  margin: 0 auto;
+}
+
+.members-section-heading {
+  font-family: var(--font-display);
+  font-size: clamp(2.2rem, 4.5vw, 56px);
+  font-weight: 200;
+  line-height: 1.2;
+  color: var(--white);
+  text-align: center;
+  margin: 0 0 23px;
 }
 
 .members-grid-3 {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 28px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 47px 47px;
 }
 
 .member-white-card {
+  width: 227px;
+  flex: 0 0 227px;
+  min-height: 409px;
   background: var(--white);
-  padding: 34px 22px 28px;
+  padding: 5px 1px 14px;
   display: flex;
   flex-direction: column;
   align-items: center;
   text-align: center;
   border-radius: 0;
   min-width: 0;
-  box-shadow: 0 8px 22px rgba(0, 44, 42, 0.14);
-  transition: box-shadow 0.2s ease, transform 0.2s ease;
+  box-shadow: none;
+  text-decoration: none;
 }
 
-.member-white-card:hover {
-  box-shadow: 0 12px 28px rgba(0, 44, 42, 0.22);
+.member-white-card:hover,
+.member-white-card:focus-visible {
+  color: #312ea3;
 }
 
 .member-circle-avatar {
-  width: 170px;
-  height: 170px;
+  position: relative;
+  width: 220px;
+  height: 215px;
   border-radius: 50%;
   overflow: hidden;
-  margin-bottom: 20px;
-  background: #e8f3f2;
+  margin: 0 auto 16px;
+  flex-shrink: 0;
+  background: var(--white);
+  transform-origin: 50% 50%;
+  transition: transform 0.4s ease-in-out;
 }
 
-.member-circle-avatar img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: top center;
+.member-white-card:hover .member-circle-avatar,
+.member-white-card:focus-visible .member-circle-avatar {
+  transform: scale(0.9);
 }
 
 .member-white-info {
-  min-width: 0;
+  width: 225px;
   max-width: 100%;
+  min-width: 0;
+}
+
+.member-white-role,
+.member-white-name {
+  font-family: var(--font-body);
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: 0.135em;
+  color: #312ea3;
+  text-align: center;
+  margin: 0;
+  overflow-wrap: break-word;
 }
 
 .member-white-role {
-  font-size: 0.88rem;
-  color: #3b4b75;
-  margin-bottom: 6px;
-  line-height: 1.38;
-  letter-spacing: 0.04em;
-  overflow-wrap: break-word;
-}
-
-.member-white-name {
-  font-family: var(--font-display);
-  font-size: 1.12rem;
-  font-weight: 600;
-  color: var(--ink-navy);
-  overflow-wrap: break-word;
+  margin-bottom: 20.25px;
 }
 
 .band-ice-alumni {
   background: var(--ice-cyan);
   color: var(--ink-teal);
-  padding: 64px 0 76px;
+  padding: 26px 0 66px;
+}
+
+.alumni-inner {
+  width: min(988px, calc(100% - 48px));
+  margin: 0 auto;
 }
 
 .alumni-heading {
-  font-family: var(--font-display);
-  font-size: clamp(1.6rem, 2.8vw, 2.2rem);
-  font-weight: 300;
+  font-family: var(--font-body);
+  font-size: 25px;
+  font-weight: 700;
+  line-height: 1.41;
   color: var(--ink-teal);
-  margin-bottom: 36px;
+  text-align: center;
+  margin: 0 0 28px;
 }
 
-.alumni-grid-3 {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 14px 28px;
-}
-
-.alumni-entry {
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  gap: 10px;
-  padding: 8px 0;
-  border-bottom: 1px solid rgba(1, 84, 80, 0.14);
-  font-size: 0.94rem;
-  min-width: 0;
-}
-
-.alumni-entry a,
-.alumni-name-plain {
-  min-width: 0;
-  overflow-wrap: break-word;
-}
-
-.alumni-entry a {
+.alumni-heading a {
   color: var(--ink-teal);
-  font-weight: 600;
-  text-decoration: underline;
-  text-underline-offset: 3px;
+  text-decoration: none;
 }
 
-.alumni-entry a:hover {
+.alumni-heading a:hover,
+.alumni-heading a:focus-visible {
   color: var(--teal-header);
 }
 
-.alumni-name-plain {
-  color: var(--ink-teal);
-  font-weight: 600;
+.alumni-columns {
+  display: grid;
+  grid-template-columns: 307fr 325fr 356fr;
+  column-gap: 0;
+  align-items: start;
 }
 
-.alumni-years {
-  font-size: 0.82rem;
-  color: #2f6562;
-  white-space: nowrap;
+.alumni-col {
+  min-width: 0;
+}
+
+.alumni-line {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.75;
+  color: var(--ink-teal);
+  overflow-wrap: break-word;
+}
+
+.alumni-line a {
+  color: var(--ink-teal);
+  font-weight: 400;
+  text-decoration: none;
+}
+
+.alumni-line a:hover,
+.alumni-line a:focus-visible {
+  color: var(--teal-header);
 }
 
 /* ==================== NEWS PAGE (Medium-Bright Teal Centered Vertical Stream) ==================== */
@@ -2415,9 +2482,14 @@ h1, h2, h3, h4 {
 
 @media (max-width: 960px) {
   .news-3col-cards,
-  .members-grid-3,
   .cards-grid-3 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .members-grid-3 {
+    gap: 36px 36px;
+  }
+  .alumni-line {
+    font-size: clamp(14px, 1.8vw, 18px);
   }
   .contact-card-grid {
     grid-template-columns: minmax(0, 1fr);
@@ -2431,9 +2503,6 @@ h1, h2, h3, h4 {
   }
   .campus-map-frame {
     height: 300px;
-  }
-  .alumni-grid-3 {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   .events-hero-box {
     width: calc(100% - 48px);
@@ -2546,10 +2615,44 @@ h1, h2, h3, h4 {
 
   .news-3col-cards,
   .split-teal-card,
-  .members-grid-3,
-  .alumni-grid-3,
   .cards-grid-3 {
     grid-template-columns: minmax(0, 1fr);
+  }
+  .team-pi-band {
+    padding: 48px 0 48px;
+  }
+  .team-pi-inner,
+  .team-members-inner,
+  .alumni-inner {
+    width: calc(100% - 36px);
+  }
+  .pi-education-list {
+    padding-left: 20px;
+    font-size: 16px;
+  }
+  .pi-affiliation-line {
+    font-size: 16px;
+  }
+  .band-teal-members {
+    padding: 48px 0 36px;
+  }
+  .members-grid-3 {
+    gap: 32px;
+  }
+  .member-white-card {
+    width: min(227px, 100%);
+    flex: 0 1 227px;
+    margin: 0;
+  }
+  .band-ice-alumni {
+    padding: 32px 0 48px;
+  }
+  .alumni-columns {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 0;
+  }
+  .alumni-line {
+    font-size: 16px;
   }
   .news-3col-cards {
     gap: 54px;
@@ -2748,6 +2851,7 @@ h1, h2, h3, h4 {
   .pub-white-item.is-revealing,
   .pub-year-heading.is-revealing,
   .blog-feed-card.is-revealing,
+  .member-circle-avatar,
   .lightbox,
   #lightbox-img {
     transition-duration: 0.001ms !important;
