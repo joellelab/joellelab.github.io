@@ -1,0 +1,125 @@
+{{ define "main" }}
+<section class="page-hero">
+  <div class="container">
+    <h1 class="page-title">Search Joelle's Lab</h1>
+    <p class="page-subtitle">Find news, publications, research updates, team profiles, and lab events.</p>
+  </div>
+</section>
+
+<section class="content-section">
+  <div class="container narrow">
+    <form id="search-form" class="search-bar" role="search">
+      <input
+        id="search-input"
+        type="search"
+        name="q"
+        placeholder="Search by topic, author, year, event (e.g. phosphorus, catalysis, symposium)..."
+        autocomplete="off"
+        aria-label="Search site"
+      />
+      <button type="submit" class="btn btn-cyan">Search</button>
+    </form>
+
+    <div id="search-status" class="search-status"></div>
+    <div id="search-results" class="search-results"></div>
+  </div>
+</section>
+
+<script>
+(function () {
+  const input = document.getElementById("search-input");
+  const form = document.getElementById("search-form");
+  const statusEl = document.getElementById("search-status");
+  const resultsEl = document.getElementById("search-results");
+  const baseUrl = document.querySelector('meta[name="base-url"]')?.content || "/";
+  const indexUrl = baseUrl.replace(/\/?$/, "/") + "index.json";
+
+  let docs = null;
+
+  async function loadIndex() {
+    if (docs) return docs;
+    statusEl.textContent = "Loading search index...";
+    const res = await fetch(indexUrl);
+    docs = await res.json();
+    return docs;
+  }
+
+  function escapeHtml(str) {
+    return (str || "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  }
+
+  async function runSearch(query) {
+    const q = (query || "").trim();
+    if (!q) {
+      statusEl.textContent = "Enter keywords above to search across all pages and posts.";
+      resultsEl.innerHTML = "";
+      return;
+    }
+    const items = await loadIndex();
+    const terms = q.toLowerCase().split(/\s+/).filter(Boolean);
+
+    const scored = items
+      .map((doc) => {
+        const title = (doc.title || "").toLowerCase();
+        const body = ((doc.summary || "") + " " + (doc.content || "")).toLowerCase();
+        let score = 0;
+        for (const t of terms) {
+          if (title.includes(t)) score += 10;
+          if (body.includes(t)) score += 2;
+        }
+        return { doc, score };
+      })
+      .filter((x) => x.score > 0)
+      .sort((a, b) => b.score - a.score);
+
+    statusEl.textContent = `Found ${scored.length} result${scored.length === 1 ? "" : "s"} for "${q}"`;
+    if (!scored.length) {
+      resultsEl.innerHTML = '<p class="empty-state">No matching pages or posts found. Try a broader keyword.</p>';
+      return;
+    }
+
+    resultsEl.innerHTML = scored
+      .slice(0, 60)
+      .map(({ doc }) => {
+        const badge = doc.section === "post" ? "Post" : "Page";
+        const dateStr = doc.date && doc.date !== "0001-01-01" ? `<span>${escapeHtml(doc.date)}</span>` : "";
+        return `
+          <article class="search-result-card">
+            <div class="result-meta">
+              <span class="badge">${badge}</span>
+              ${dateStr}
+            </div>
+            <h3><a href="${escapeHtml(doc.url)}">${escapeHtml(doc.title)}</a></h3>
+            <p>${escapeHtml(doc.summary || "")}</p>
+          </article>
+        `;
+      })
+      .join("");
+  }
+
+  form.addEventListener("submit", (e) => {
+    e.preventDefault();
+    const q = input.value.trim();
+    const url = new URL(window.location.href);
+    if (q) url.searchParams.set("q", q);
+    else url.searchParams.delete("q");
+    window.history.replaceState({}, "", url);
+    runSearch(q);
+  });
+
+  let debounceTimer;
+  input.addEventListener("input", () => {
+    clearTimeout(debounceTimer);
+    debounceTimer = setTimeout(() => runSearch(input.value), 160);
+  });
+
+  const initialQ = new URLSearchParams(window.location.search).get("q") || "";
+  if (initialQ) {
+    input.value = initialQ;
+    runSearch(initialQ);
+  } else {
+    statusEl.textContent = "Enter keywords above to search across all pages and posts.";
+  }
+})();
+</script>
+{{ end }}

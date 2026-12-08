@@ -1,0 +1,148 @@
+{{ define "main" }}
+{{ $posts := where .Site.RegularPages "Section" "post" }}
+
+<section class="blog-archive-section content-section">
+  <div class="container blog-container">
+    <header class="blog-subnav-bar">
+      <nav class="blog-subnav" aria-label="Blog navigation">
+        <h1 class="blog-subnav-heading">
+          <a class="blog-subnav-link is-active" href="{{ "/blog/" | relURL }}" aria-current="page">All Posts</a>
+        </h1>
+        <span class="blog-post-count" id="blog-filter-count" aria-live="polite">{{ len $posts }} posts</span>
+      </nav>
+
+      <div class="blog-filter-wrap">
+        <span class="blog-filter-icon" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="7"></circle>
+            <line x1="20" y1="20" x2="16.35" y2="16.35"></line>
+          </svg>
+        </span>
+        <input
+          id="blog-filter-input"
+          type="search"
+          placeholder="Search posts..."
+          aria-label="Filter all {{ len $posts }} posts by title, author, or keyword"
+          autocomplete="off"
+        />
+        <button type="button" id="blog-filter-clear" class="blog-filter-clear" aria-label="Clear search" hidden>&times;</button>
+      </div>
+    </header>
+
+    <div class="blog-feed-list" id="blog-posts-grid">
+      {{ range $posts }}
+        {{- $p := . -}}
+        {{- $author := $p.Params.author | default "Jun WANG" -}}
+        {{- $readMin := $p.ReadingTime -}}
+        {{- if lt $readMin 1 -}}{{- $readMin = 1 -}}{{- end -}}
+        {{- $summary := ($p.Params.summary | default ($p.Summary | plainify)) | plainify -}}
+        <article
+          class="blog-feed-card media-card{{ if not $p.Params.cover_image }} is-no-cover{{ end }}"
+          data-post-search="{{ lower (printf "%s %s %s %s" $p.Title $author ($p.Date.Format "Jan 2, 2006 January") $summary) }}"
+        >
+          {{ with $p.Params.cover_image }}
+            <a class="blog-feed-thumb media-card-thumb" href="{{ $p.RelPermalink }}" tabindex="-1" aria-hidden="true">
+              <img src="{{ . | relURL }}" alt="" loading="lazy" />
+            </a>
+          {{ end }}
+
+          <div class="blog-feed-body media-card-body">
+            <div class="blog-card-meta">
+              <span class="blog-card-author">{{ $author }}</span>
+              <span class="blog-card-sep" aria-hidden="true">&middot;</span>
+              <time class="blog-card-date" datetime="{{ $p.Date.Format "2006-01-02" }}">{{ $p.Date.Format "Jan 2, 2006" }}</time>
+              <span class="blog-card-sep" aria-hidden="true">&middot;</span>
+              <span class="blog-card-read">{{ $readMin }} min read</span>
+            </div>
+
+            <h2 class="blog-feed-title media-card-title">
+              <a href="{{ $p.RelPermalink }}">{{ $p.Title }}</a>
+            </h2>
+
+            {{ with $summary }}
+              <p class="blog-feed-summary media-card-summary">{{ . | truncate 180 }}</p>
+            {{ end }}
+          </div>
+        </article>
+      {{ end }}
+    </div>
+
+    <div id="blog-empty-state" class="blog-empty-state" hidden>
+      <p>No posts found matching &ldquo;<span id="blog-empty-query"></span>&rdquo;.</p>
+      <button type="button" class="btn btn-ice btn-sm" id="blog-reset-btn">Show All Posts</button>
+    </div>
+  </div>
+</section>
+
+<script>
+(function () {
+  const input = document.getElementById("blog-filter-input");
+  const clearBtn = document.getElementById("blog-filter-clear");
+  const resetBtn = document.getElementById("blog-reset-btn");
+  const countEl = document.getElementById("blog-filter-count");
+  const emptyEl = document.getElementById("blog-empty-state");
+  const emptyQueryEl = document.getElementById("blog-empty-query");
+  const cards = Array.from(document.querySelectorAll("#blog-posts-grid .blog-feed-card"));
+  if (!input || !cards.length) return;
+
+  const total = cards.length;
+
+  function applyFilter(animate) {
+    const raw = input.value.trim();
+    const q = raw.toLowerCase();
+    const tokens = q ? q.split(/\s+/).filter(Boolean) : [];
+    let shown = 0;
+
+    if (clearBtn) clearBtn.hidden = !raw;
+
+    cards.forEach((card) => {
+      const hay = card.getAttribute("data-post-search") || "";
+      const match = !tokens.length || tokens.every((t) => hay.includes(t));
+      if (match) {
+        const wasHidden = card.style.display === "none";
+        card.style.display = "";
+        if (animate && (wasHidden || tokens.length > 0) && shown < 18) {
+          card.classList.remove("is-revealing");
+          void card.offsetWidth;
+          card.classList.add("is-revealing");
+        } else {
+          card.classList.remove("is-revealing");
+        }
+        shown++;
+      } else {
+        card.style.display = "none";
+        card.classList.remove("is-revealing");
+      }
+    });
+
+    if (countEl) {
+      countEl.textContent = tokens.length
+        ? `${shown} of ${total} posts`
+        : `${total} posts`;
+    }
+    if (emptyEl) {
+      emptyEl.hidden = shown > 0;
+      if (emptyQueryEl) emptyQueryEl.textContent = raw;
+    }
+  }
+
+  input.addEventListener("input", () => applyFilter(true));
+
+  if (clearBtn) {
+    clearBtn.addEventListener("click", () => {
+      input.value = "";
+      applyFilter(true);
+      input.focus();
+    });
+  }
+
+  if (resetBtn) {
+    resetBtn.addEventListener("click", () => {
+      input.value = "";
+      applyFilter(true);
+      input.focus();
+    });
+  }
+})();
+</script>
+{{ end }}

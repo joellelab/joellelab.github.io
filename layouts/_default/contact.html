@@ -1,0 +1,34 @@
+{{ define "main" }}
+<section class="band band-dark-teal contact-band contact-page-band">
+  <div class="container contact-inner">
+    <h1 class="band-heading light-weight contact-heading">Contact</h1>
+    <div class="contact-card-grid">
+      <div class="contact-info-col">
+        <p class="contact-lead">Thank you for your interest in our research. Get in touch with us for any questions or comments regarding our work and publications.</p>
+        <p class="contact-visit-line"><a class="underlined-link contact-wix-link" href="{{ .Site.Params.hkbuProfile }}" target="_blank" rel="noopener noreferrer">Visit us here.</a></p>
+        <div class="contact-address-block">
+          <p class="contact-more-heading">More details.</p>
+          <p class="contact-address-lines">
+            Hong Kong Baptist University<br />
+            Dr. WANG, Jun (Joelle)<br />
+            Department of Chemistry,<br />
+            Kowloon Tong,<br />
+            Hong Kong
+          </p>
+          <p class="contact-email-line"><a class="underlined-link contact-wix-link" href="mailto:{{ .Site.Params.email }}">{{ .Site.Params.email }}</a></p>
+        </div>
+      </div>
+
+      <div class="contact-mail-box">
+        <h2>Direct Email</h2>
+        <p>For prospective Ph.D., MPhil, postdoctoral inquiries, or research collaborations, email Prof. Jun (Joelle) Wang directly:</p>
+        <div class="contact-mail-actions">
+          <a class="btn btn-ice" href="mailto:{{ .Site.Params.email }}?subject=Inquiry%20-%20Joelle%27s%20Lab">{{ .Site.Params.email }}</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+{{ partial "campus-map.html" . }}
+{{ end }}

@@ -1,0 +1,52 @@
+<header class="site-header">
+  <div class="header-inner">
+    <a class="site-brand" href="{{ "/" | relURL }}" aria-label="{{ .Site.Params.labName }} Home">
+      <img class="brand-logo" src="{{ "media/logo.png" | relURL }}" alt="Joelle Lab" width="174" height="105" />
+    </a>
+
+    <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-nav">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav id="primary-nav" class="site-nav" aria-label="Site">
+      <ul class="nav-list">
+        {{ $current := .RelPermalink }}
+        {{ range .Site.Menus.main }}
+          {{ $target := .URL | relURL }}
+          <li class="nav-item">
+            <a class="nav-link {{ if eq $current $target }}is-active{{ end }}" href="{{ $target }}">{{ .Name }}</a>
+          </li>
+        {{ end }}
+
+        <li class="nav-item nav-dropdown">
+          <button class="nav-link dropdown-trigger" type="button" aria-expanded="false" aria-haspopup="true">
+            More
+            <svg width="11" height="11" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+              <path d="M2.5 4.5L6 8L9.5 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu">
+            {{ range .Site.Menus.more }}
+              {{ $target := .URL | relURL }}
+              <li>
+                <a class="dropdown-link {{ if eq $current $target }}is-active{{ end }}" href="{{ $target }}">{{ .Name }}</a>
+              </li>
+            {{ end }}
+          </ul>
+        </li>
+
+        <li class="nav-item nav-search-item">
+          <a class="nav-link nav-search-link {{ if eq $current ("/search/" | relURL) }}is-active{{ end }}" href="{{ "/search/" | relURL }}" aria-label="Search site" title="Search site">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <span class="mobile-only">Search</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+</header>

@@ -1,0 +1,14 @@
+{{- $pages := slice -}}
+{{- range .Site.RegularPages -}}
+  {{- if not (eq .Layout "search") -}}
+    {{- $pages = $pages | append (dict
+      "title" .Title
+      "url" .RelPermalink
+      "section" .Section
+      "date" (.Date.Format "2006-01-02")
+      "summary" (.Summary | plainify | truncate 240)
+      "content" (.Plain | truncate 1200)
+    ) -}}
+  {{- end -}}
+{{- end -}}
+{{- $pages | jsonify -}}

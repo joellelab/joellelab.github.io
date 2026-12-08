@@ -1,0 +1,63 @@
+baseURL = "https://joellelab.github.io/"
+languageCode = "en-us"
+title = "Joelle's Lab | HKBU Department of Chemistry"
+enableRobotsTXT = true
+
+[pagination]
+  pagerSize = 20
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+
+[params]
+  labName = "Joelle's Lab"
+  piName = "Prof. Jun (Joelle) Wang"
+  department = "Department of Chemistry"
+  university = "Hong Kong Baptist University"
+  email = "junwang@hkbu.edu.hk"
+  hkbuProfile = "https://chem.hkbu.edu.hk/junwang"
+  xmolProfile = "https://www.x-mol.com/groups/wang_jun"
+  description = "Official website of Joelle's Lab led by Prof. Jun (Joelle) Wang in the Department of Chemistry, Hong Kong Baptist University (HKBU)."
+
+[menus]
+  [[menus.main]]
+    name = "Home"
+    url = "/"
+    weight = 1
+  [[menus.main]]
+    name = "Research"
+    url = "/research/"
+    weight = 2
+  [[menus.main]]
+    name = "News"
+    url = "/news/"
+    weight = 3
+  [[menus.main]]
+    name = "Publications"
+    url = "/publications/"
+    weight = 4
+  [[menus.main]]
+    name = "Lab Events"
+    url = "/event/"
+    weight = 5
+  [[menus.main]]
+    name = "Student's blog"
+    url = "/student-blog/"
+    weight = 6
+  [[menus.more]]
+    name = "Team"
+    url = "/team/"
+    weight = 1
+  [[menus.more]]
+    name = "Contact"
+    url = "/contact/"
+    weight = 2
+  [[menus.more]]
+    name = "All Posts"
+    url = "/blog/"
+    weight = 3

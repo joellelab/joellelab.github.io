@@ -1,0 +1,63 @@
+{{ define "main" }}
+{{ $res := .Site.Data.research }}
+
+<section class="research-hero text-center">
+  <div class="container narrow">
+    <h1 class="research-hero-title">{{ $res.title | default "Research Projects" }}</h1>
+    <ul class="research-hero-themes">
+      {{ range $res.pillars }}
+        <li><a href="#{{ .id }}">{{ .title }}</a></li>
+      {{ end }}
+    </ul>
+  </div>
+</section>
+
+<section class="research-checkerboard" aria-label="Research project details">
+  {{ range $idx, $proj := $res.projects }}
+    {{ $imgRight := eq $proj.image_side "right" }}
+    <article id="{{ $proj.id }}" class="research-split-row{{ with $proj.row_variant }} is-{{ . }}{{ end }}{{ if $imgRight }} is-image-right{{ else }} is-image-left{{ end }}">
+      {{ if not $imgRight }}
+        {{ with $proj.image }}
+          <div class="research-split-media">
+            <img
+              src="{{ . | relURL }}"
+              data-lightbox-src="{{ ($proj.image_full | default .) | relURL }}"
+              data-lightbox-caption="{{ $proj.title }}"
+              alt="{{ $proj.image_alt | default $proj.title }}"
+              {{ if eq $idx 0 }}fetchpriority="high"{{ else }}loading="lazy"{{ end }}
+            />
+          </div>
+        {{ end }}
+      {{ end }}
+
+      <div class="research-split-panel">
+        {{ range $proj.extra_ids }}
+          <span id="{{ . }}" class="research-anchor-alias" aria-hidden="true"></span>
+        {{ end }}
+        <div class="research-split-inner">
+          <h2 class="research-split-heading">{{ $proj.title }}</h2>
+          <div class="research-split-body">
+            {{ range $proj.paragraphs }}
+              <p>{{ . }}</p>
+            {{ end }}
+          </div>
+        </div>
+      </div>
+
+      {{ if $imgRight }}
+        {{ with $proj.image }}
+          <div class="research-split-media">
+            <img
+              src="{{ . | relURL }}"
+              data-lightbox-src="{{ ($proj.image_full | default .) | relURL }}"
+              data-lightbox-caption="{{ $proj.title }}"
+              alt="{{ $proj.image_alt | default $proj.title }}"
+              loading="lazy"
+            />
+          </div>
+        {{ end }}
+      {{ end }}
+    </article>
+  {{ end }}
+</section>
+{{ end }}

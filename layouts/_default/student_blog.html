@@ -1,0 +1,42 @@
+{{ define "main" }}
+{{ $sb := .Site.Data.student_blog }}
+
+<section class="events-hero-band is-dark-frame">
+  <div class="events-hero-box is-tall{{ if not $sb.banner }} is-no-banner{{ end }}">
+    {{ with $sb.banner }}
+      <div class="events-hero-media">
+        <img src="{{ . | relURL }}" alt="Student's Blog banner" />
+      </div>
+    {{ end }}
+    <div class="events-hero-panel">
+      <h1 class="events-hero-title is-blog-title">Student's Blog</h1>
+      <p class="events-hero-subtitle">{{ $sb.subtitle | default "Our students' other talents and daily life" }}</p>
+    </div>
+  </div>
+</section>
+
+<section class="events-feed-band is-blog-feed">
+  <div class="events-grid-wrap">
+    <div class="events-grid-2">
+      {{ range $sb.items }}
+        <article class="events-split-card is-blog-card{{ if not .image }} no-media{{ end }}">
+          {{ with .image }}
+            <div class="events-split-media">
+              <img src="{{ . | relURL }}" alt="" loading="lazy" />
+            </div>
+          {{ end }}
+          <div class="events-split-content">
+            {{ with .date }}<div class="events-split-date">{{ . }}</div>{{ end }}
+            <h2 class="events-split-title">{{ .title }}</h2>
+            {{ with .link }}
+              <div class="events-split-cta">
+                <a class="btn btn-ice btn-sm" href="{{ . | relURL }}">Read More</a>
+              </div>
+            {{ end }}
+          </div>
+        </article>
+      {{ end }}
+    </div>
+  </div>
+</section>
+{{ end }}

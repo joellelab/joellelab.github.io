@@ -1,0 +1,101 @@
+{{ define "main" }}
+{{ $team := .Site.Data.team }}
+
+<!-- 1. Pure White PI Section (Matches Origin Wix) -->
+<section class="band-white-page team-pi-band">
+  <div class="container narrow text-center">
+    <h1 class="pi-section-title">Project Supervisor</h1>
+    <p class="pi-section-sub">Principal Investigator</p>
+
+    {{ with $team.pi }}
+      {{ with .photo }}
+        <div class="pi-portrait-box">
+          <img src="{{ . | relURL }}" data-lightbox-src="{{ . | relURL }}" alt="Prof. Jun (Joelle) Wang" />
+        </div>
+      {{ end }}
+
+      <h2 class="pi-name-heading">
+        {{ if .xmol_link }}
+          <a href="{{ .xmol_link }}" target="_blank" rel="noopener noreferrer">{{ .name }}</a>
+        {{ else }}
+          {{ .name }}
+        {{ end }}
+      </h2>
+
+      <ul class="pi-affiliations">
+        {{ range .titles }}
+          <li>
+            {{ if .link }}
+              <a href="{{ .link }}" target="_blank" rel="noopener noreferrer">{{ .text }}</a>
+            {{ else }}
+              {{ .text }}
+            {{ end }}
+          </li>
+        {{ end }}
+      </ul>
+
+      <div class="pi-education-box">
+        <h3>Educational Background</h3>
+        <ul>
+          {{ range .education }}
+            <li>{{ . }}</li>
+          {{ end }}
+        </ul>
+      </div>
+
+      <div class="pi-action-links">
+        <a class="btn btn-teal-solid btn-sm" href="{{ $.Site.Params.hkbuProfile }}" target="_blank" rel="noopener noreferrer">HKBU Profile</a>
+        {{ with .xmol_link }}
+          <a class="btn btn-teal-outline btn-sm" href="{{ . }}" target="_blank" rel="noopener noreferrer">X-MOL Profile</a>
+        {{ end }}
+        <a class="btn btn-teal-outline btn-sm" href="mailto:{{ $.Site.Params.email }}">Email Prof. Wang</a>
+      </div>
+    {{ end }}
+  </div>
+</section>
+
+<!-- 2. Medium-Bright Teal Lab Members Band with 3-Column White Cards & Circular Portraits -->
+<section class="band-teal-members">
+  <div class="container">
+    <h2 class="band-heading text-center light-weight">Lab Members</h2>
+    <div class="members-grid-3">
+      {{ range $team.members }}
+        <a class="member-white-card" href="{{ .link | relURL }}">
+          {{ with .photo }}
+            <div class="member-circle-avatar">
+              <img src="{{ . | relURL }}" alt="" loading="lazy" />
+            </div>
+          {{ end }}
+          <div class="member-white-info">
+            <div class="member-white-role">{{ .role }}</div>
+            <div class="member-white-name">{{ .name }}</div>
+          </div>
+        </a>
+      {{ end }}
+    </div>
+  </div>
+</section>
+
+<!-- 3. Pale Ice-Blue Group Alumni Band (3-Column Dark-Teal Directory) -->
+<section class="band-ice-alumni">
+  <div class="container">
+    <h2 class="alumni-heading text-center">Group Alumni</h2>
+    <div class="alumni-grid-3">
+      {{ range $team.alumni }}
+        <div class="alumni-entry">
+          {{ if .link }}
+            {{ if strings.HasPrefix .link "http" }}
+              <a href="{{ .link }}" target="_blank" rel="noopener noreferrer">{{ .name }}</a>
+            {{ else }}
+              <a href="{{ .link | relURL }}">{{ .name }}</a>
+            {{ end }}
+          {{ else }}
+            <span class="alumni-name-plain">{{ .name }}</span>
+          {{ end }}
+          {{ with .period }}<span class="alumni-years">{{ . }}</span>{{ end }}
+        </div>
+      {{ end }}
+    </div>
+  </div>
+</section>
+{{ end }}

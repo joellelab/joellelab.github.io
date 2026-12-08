@@ -1,0 +1,102 @@
+{{ define "main" }}
+{{ $pubs := .Site.Data.publications }}
+
+<!-- Dark Teal Header Banner -->
+<section class="page-hero text-center">
+  <div class="container">
+    <h1 class="page-title">Published Work</h1>
+    <p class="page-subtitle center-sub">
+      Researcher ID: {{ $pubs.researcher_id }} &nbsp;|&nbsp; ORCID:
+      <a class="underlined-link" href="https://orcid.org/{{ $pubs.orcid }}" target="_blank" rel="noopener noreferrer">{{ $pubs.orcid }}</a>
+    </p>
+  </div>
+</section>
+
+<!-- Pure White Publications Body (Matches Origin Wix) -->
+<section class="band-white-page">
+  <div class="container narrow">
+    <div class="year-filter-bar light-surface" role="group" aria-label="Filter publications by year">
+      <button class="year-btn is-active" type="button" data-year="all">All ({{ len $pubs.papers }})</button>
+      {{ range $pubs.years }}
+        <button class="year-btn" type="button" data-year="{{ . }}">{{ . }}</button>
+      {{ end }}
+    </div>
+
+    <div class="pub-white-list" id="pub-list">
+      {{ $lastYear := "" }}
+      {{ range $pubs.papers }}
+        {{ $paper := . }}
+        {{ if ne .year $lastYear }}
+          <h2 class="pub-year-heading" data-year-heading="{{ .year }}">{{ .year }}</h2>
+          {{ $lastYear = .year }}
+        {{ end }}
+        <article class="pub-white-item" data-pub-year="{{ .year }}">
+          <div class="pub-white-citation">
+            {{ range $idx, $line := .lines }}
+              {{ if eq $idx 0 }}
+                <p class="pub-white-title"><strong>{{ $paper.number }}.</strong> {{ $line }}</p>
+              {{ else }}
+                <p>{{ $line }}</p>
+              {{ end }}
+            {{ end }}
+            {{ with .links }}
+              <p class="pub-white-links">
+                {{ range . }}
+                  <a href="{{ .url }}" target="_blank" rel="noopener noreferrer">{{ .label }}</a>
+                {{ end }}
+              </p>
+            {{ end }}
+          </div>
+          {{ with .image }}
+            <div class="pub-white-toc">
+              <img
+                src="{{ . | relURL }}"
+                data-lightbox-src="{{ ($paper.image_full | default .) | relURL }}"
+                data-lightbox-caption="Paper #{{ $paper.number }} ({{ $paper.year }})"
+                alt="TOC graphic for paper #{{ $paper.number }}"
+                loading="lazy"
+              />
+            </div>
+          {{ end }}
+        </article>
+      {{ end }}
+    </div>
+  </div>
+</section>
+
+<script>
+(function () {
+  const buttons = document.querySelectorAll(".year-btn");
+  const items = document.querySelectorAll(".pub-white-item");
+  const headings = document.querySelectorAll(".pub-year-heading");
+  if (!buttons.length) return;
+
+  function revealOrHide(el, show) {
+    if (show) {
+      el.style.display = "";
+      el.classList.remove("is-revealing");
+      void el.offsetWidth;
+      el.classList.add("is-revealing");
+    } else {
+      el.style.display = "none";
+      el.classList.remove("is-revealing");
+    }
+  }
+
+  buttons.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const year = btn.getAttribute("data-year");
+      buttons.forEach((b) => b.classList.toggle("is-active", b === btn));
+      items.forEach((it) => {
+        const show = year === "all" || it.getAttribute("data-pub-year") === year;
+        revealOrHide(it, show);
+      });
+      headings.forEach((h) => {
+        const show = year === "all" || h.getAttribute("data-year-heading") === year;
+        revealOrHide(h, show);
+      });
+    });
+  });
+})();
+</script>
+{{ end }}

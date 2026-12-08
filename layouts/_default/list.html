@@ -1,0 +1,31 @@
+{{ define "main" }}
+<section class="page-hero">
+  <div class="container">
+    <h1 class="page-title">{{ .Title }}</h1>
+  </div>
+</section>
+<section class="content-section">
+  <div class="container">
+    <div class="cards-grid-3">
+      {{ range .Pages }}
+        <article class="media-card">
+          {{ with .Params.cover_image }}
+            <div class="media-card-thumb">
+              <img src="{{ . | relURL }}" alt="" loading="lazy" />
+            </div>
+          {{ end }}
+          <div class="media-card-body">
+            <div class="media-card-date">{{ .Date.Format "Jan 2, 2006" }}</div>
+            <h2 class="media-card-title">
+              <a href="{{ .RelPermalink }}" style="color: inherit;">{{ .Title }}</a>
+            </h2>
+            <div class="media-card-footer">
+              <a class="read-more-link" href="{{ .RelPermalink }}">Read More &rarr;</a>
+            </div>
+          </div>
+        </article>
+      {{ end }}
+    </div>
+  </div>
+</section>
+{{ end }}

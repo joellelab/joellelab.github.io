@@ -1,0 +1,209 @@
+{{ define "main" }}
+{{ $home := .Site.Data.home }}
+
+<!-- 1. Full-Bleed Hero with Frosted Translucent Right Panel -->
+<section class="home-hero">
+  {{ with $home.hero.image }}
+    <img
+      class="hero-bg-img"
+      src="{{ . | relURL }}"
+      data-lightbox-src="{{ $home.hero.image_full | relURL }}"
+      data-lightbox-caption="Joelle's Lab Group Photo — Hong Kong Baptist University"
+      alt="Joelle's Lab Group Photo"
+    />
+  {{ end }}
+  <div class="hero-split">
+    <div class="hero-left-open" aria-hidden="true"></div>
+    <div class="hero-right-panel">
+      <h1>{{ $home.hero.title }}</h1>
+      <a class="btn btn-ice" href="{{ $home.hero.cta_link | relURL }}">More Info</a>
+    </div>
+  </div>
+</section>
+
+<!-- 2. Research Projects (Dark Teal, Centered Stacked Underlined Links) -->
+<section class="band band-dark-teal home-research-band">
+  <div class="container narrow text-center">
+    <h2 class="band-heading">Research Projects</h2>
+    <ul class="research-stacked-links">
+      {{ range $home.research_areas }}
+        <li><a href="{{ .link | relURL }}">{{ .title }}</a></li>
+      {{ end }}
+    </ul>
+  </div>
+</section>
+
+<!-- 3. Latest Publication (Bright Turquoise Header + Pale Mint Body + Centered TOCs) -->
+<section class="home-pub-wrapper">
+  <div class="band-turquoise-header">
+    <div class="container text-center">
+      <h2 class="band-heading">Latest Publication</h2>
+    </div>
+  </div>
+  <div class="band-mint-body">
+    <div class="container narrow">
+      <div class="home-pub-stack">
+        {{ range $home.latest_publications }}
+          <article class="home-pub-row">
+            <div class="home-pub-citation">
+              <p class="home-pub-row-title">{{ .title }}</p>
+              {{ with .authors }}<p class="home-pub-row-authors">{{ . }}</p>{{ end }}
+              <p class="home-pub-row-journal">
+                {{ .journal }}
+                {{ with .link }}
+                  <a class="inline-paper-link" href="{{ . }}" target="_blank" rel="noopener noreferrer">Link</a>
+                {{ end }}
+              </p>
+            </div>
+            {{ with .image }}
+              <div class="home-pub-row-toc">
+                <img src="{{ . | relURL }}" data-lightbox-src="{{ . | relURL }}" alt="Graphical abstract" loading="lazy" />
+              </div>
+            {{ end }}
+          </article>
+        {{ end }}
+      </div>
+      <div class="home-pub-more">
+        <a class="btn btn-white" href="{{ "/publications/" | relURL }}">
+          <span>Read More</span>
+          <svg width="10" height="10" viewBox="0 0 10 10" fill="currentColor" aria-hidden="true">
+            <path d="M2.5 1L7 5L2.5 9" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. News (Deep Teal Header + Textured Band with 3 Overlapping-Badge Vertical Cards + Featured Highlight) -->
+<section class="home-news-wrapper">
+  <div class="band-dark-teal-header">
+    <div class="container text-center">
+      <h2 class="band-heading">News</h2>
+    </div>
+  </div>
+
+  <div class="news-textured-band" style="background-image: url('{{ "media/web/a3c153_56669e38ce904a728a6246879d546efe_mv2.webp" | relURL }}');">
+    <div class="news-textured-overlay">
+      <div class="container">
+        <div class="news-3col-cards">
+          {{ range $home.news_highlights }}
+            <article class="news-badge-card">
+              <div class="news-circle-badge">{{ .number }}</div>
+              <div class="news-badge-date">{{ .date }}</div>
+              <h3 class="news-badge-title">{{ .title }}</h3>
+              <div class="news-badge-cta">
+                <a class="btn btn-ice btn-sm" href="{{ .link | relURL }}">More Info</a>
+              </div>
+            </article>
+          {{ end }}
+        </div>
+      </div>
+    </div>
+  </div>
+
+  {{ with $home.featured_news }}
+    <div class="band band-dark-teal news-featured-strip">
+      <div class="container narrow">
+        <article class="split-teal-card">
+          {{ with .image }}
+            <div class="split-teal-media">
+              <img src="{{ . | relURL }}" alt="{{ $home.featured_news.title }}" loading="lazy" />
+            </div>
+          {{ end }}
+          <div class="split-teal-content">
+            <div class="split-teal-date">Featured Highlight</div>
+            <h3>{{ .title }}</h3>
+            <div>
+              <a class="btn btn-ice btn-sm" href="{{ .link | relURL }}">More Info</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  {{ end }}
+</section>
+
+<!-- 5. Event (Dark Teal Band + Centered Horizontal Split Cards in Medium Teal) -->
+<section class="band band-dark-teal">
+  <div class="container">
+    <h2 class="band-heading text-center">Event</h2>
+    <div class="split-cards-stack">
+      {{ range $home.event_highlights }}
+        <article class="split-teal-card">
+          {{ with .image }}
+            <div class="split-teal-media">
+              <img src="{{ . | relURL }}" alt="" loading="lazy" />
+            </div>
+          {{ end }}
+          <div class="split-teal-content">
+            <div class="split-teal-date">{{ .date }}</div>
+            <h3>{{ .title }}</h3>
+            <div>
+              <a class="btn btn-ice btn-sm" href="{{ .link | relURL }}">Read More</a>
+            </div>
+          </div>
+        </article>
+      {{ end }}
+    </div>
+  </div>
+</section>
+
+<!-- 6. Student's blog (Dark Teal Band + Centered Horizontal Split Cards in Medium Teal) -->
+<section class="band band-dark-teal band-divider-top">
+  <div class="container">
+    <h2 class="band-heading text-center">Student's blog</h2>
+    <div class="split-cards-stack">
+      {{ range $home.student_blog_highlights }}
+        <article class="split-teal-card">
+          {{ with .image }}
+            <div class="split-teal-media">
+              <img src="{{ . | relURL }}" alt="" loading="lazy" />
+            </div>
+          {{ end }}
+          <div class="split-teal-content">
+            <div class="split-teal-date">{{ .date }}</div>
+            <h3>{{ .title }}</h3>
+            <div>
+              <a class="btn btn-ice btn-sm" href="{{ .link | relURL }}">Read More</a>
+            </div>
+          </div>
+        </article>
+      {{ end }}
+    </div>
+  </div>
+</section>
+
+<!-- 7. Contact (Dark Teal 2-Column Layout with Clean Direct Email Card + Campus Map) -->
+<section class="band band-dark-teal band-divider-top contact-band">
+  <div class="container contact-inner">
+    <h2 class="band-heading light-weight contact-heading">Contact</h2>
+    <div class="contact-card-grid">
+      <div class="contact-info-col">
+        <p class="contact-lead">Thank you for your interest in our research. Get in touch with us for any questions or comments regarding our work and publications.</p>
+        <p class="contact-visit-line"><a class="underlined-link contact-wix-link" href="{{ .Site.Params.hkbuProfile }}" target="_blank" rel="noopener noreferrer">Visit us here.</a></p>
+        <div class="contact-address-block">
+          <p class="contact-more-heading">More details.</p>
+          <p class="contact-address-lines">
+            Hong Kong Baptist University<br />
+            Dr. WANG, Jun (Joelle)<br />
+            Department of Chemistry,<br />
+            Kowloon Tong,<br />
+            Hong Kong
+          </p>
+          <p class="contact-email-line"><a class="underlined-link contact-wix-link" href="mailto:{{ .Site.Params.email }}">{{ .Site.Params.email }}</a></p>
+        </div>
+      </div>
+      <div class="contact-mail-box">
+        <h3>Direct Email</h3>
+        <p>For prospective Ph.D., MPhil, postdoctoral inquiries, or research collaborations, email Prof. Jun (Joelle) Wang directly:</p>
+        <div class="contact-mail-actions">
+          <a class="btn btn-ice" href="mailto:{{ .Site.Params.email }}?subject=Inquiry%20-%20Joelle%27s%20Lab">{{ .Site.Params.email }}</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+{{ partial "campus-map.html" . }}
+{{ end }}
