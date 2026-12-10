@@ -10,7 +10,7 @@ summary: 'Today is Professor. Wang''s birthday, we wish her a happy birthday! Mi
 cover_image: /media/web/50eee5_8e0f4f3fbf6a42d78196c959ac2748b7_mv2.webp
 ---
 
-<p>Today is Professor. Wang&#x27;s birthday, we wish her a happy birthday!</p>
+<p>Today is Professor. Wang's birthday, we wish her a happy birthday!</p>
 
 <figure class="post-figure"><img src="/media/web/50eee5_8e0f4f3fbf6a42d78196c959ac2748b7_mv2.webp" data-lightbox-src="/media/full/50eee5_8e0f4f3fbf6a42d78196c959ac2748b7_mv2.webp" data-lightbox-caption="Happy Birthday to Professor. Wang!" alt="Happy Birthday to Professor. Wang!" loading="lazy" /></figure>
 

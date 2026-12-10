@@ -11,7 +11,7 @@ summary: PhD Zhou Jian published the work of "Palladium-catalyzed Enantio- and R
 cover_image: /media/web/50eee5_9b318c34b829450d808d54d937a94136_mv2.webp
 ---
 
-<p>PhD Zhou Jian published the work of &quot;Palladium-catalyzed Enantio- and Regioselective Ring-Opening Hydrophosphinylation of Methylenecyclopropanes&quot; on Angew. Chem. Int. Ed., and the report was pushed by化学深耕堂 and X-MOL 资讯.</p>
+<p>PhD Zhou Jian published the work of "Palladium-catalyzed Enantio- and Regioselective Ring-Opening Hydrophosphinylation of Methylenecyclopropanes" on Angew. Chem. Int. Ed., and the report was pushed by 化学深耕堂 and X-MOL 资讯.</p>
 
 <figure class="post-figure"><img src="/media/web/50eee5_9b318c34b829450d808d54d937a94136_mv2.webp" data-lightbox-src="/media/full/50eee5_9b318c34b829450d808d54d937a94136_mv2.webp" data-lightbox-caption="【Research Information】Palladium-catalyzed Enantio- and Regioselective Ring-Opening Reactions" alt="【Research Information】Palladium-catalyzed Enantio- and Regioselective Ring-Opening Reactions" loading="lazy" /></figure>
 

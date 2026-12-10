@@ -10,7 +10,6 @@ summary: Professor. MinHua Shao from HKUST visited Hong Kong Baptist University 
 cover_image: /media/web/50eee5_95421458a59949329860d9453db5f83f_mv2.webp
 ---
 
-<p>Professor. MinHua Shao from HKUST visited Hong Kong Baptist University on July. 11th, 2024. He gave us a wonderful speech on his current work, &quot;Development of High Performance Electrocatalysts for Fuel Cells&quot;.</p>
+<p>Professor. MinHua Shao from HKUST visited Hong Kong Baptist University on July. 11th, 2024. He gave us a wonderful speech on his current work, "Development of High Performance Electrocatalysts for Fuel Cells".</p>
 
 <figure class="post-figure"><img src="/media/web/50eee5_95421458a59949329860d9453db5f83f_mv2.webp" data-lightbox-src="/media/full/50eee5_95421458a59949329860d9453db5f83f_mv2.webp" data-lightbox-caption="Prof. MinHua Shao from HKUST visited Hong Kong Baptist University" alt="Prof. MinHua Shao from HKUST visited Hong Kong Baptist University" loading="lazy" /></figure>
-

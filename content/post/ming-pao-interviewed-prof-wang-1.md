@@ -8,7 +8,7 @@ summary: Professor. Wang's interview can be viewed at Ming Pao on Nov. 6th editi
 cover_image: /media/web/50eee5_8630701abd8841c5a81d0cb164ab853d_mv2.webp
 ---
 
-<p>Professor. Wang&#x27;s interview can be viewed at Ming Pao on Nov. 6th edition.</p>
+<p>Professor. Wang's interview can be viewed at Ming Pao on Nov. 6th edition.</p>
 
 <figure class="post-figure"><img src="/media/web/50eee5_8630701abd8841c5a81d0cb164ab853d_mv2.webp" data-lightbox-src="/media/full/50eee5_8630701abd8841c5a81d0cb164ab853d_mv2.webp" data-lightbox-caption="Ming Pao Nov. 6th, 2025" alt="Ming Pao Nov. 6th, 2025" loading="lazy" /><figcaption>Ming Pao Nov. 6th, 2025</figcaption></figure>
 

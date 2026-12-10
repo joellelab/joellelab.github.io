@@ -549,28 +549,57 @@ h1, h2, h3, h4 {
 }
 
 .home-pub-citation p {
-  margin: 0 0 6px;
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.75;
   color: var(--ink-teal);
-  font-size: 1rem;
-  line-height: 1.6;
   overflow-wrap: break-word;
 }
 
-.home-pub-row-title {
-  font-weight: 700;
-  font-size: 1.05rem;
+.home-pub-citation sub,
+.home-pub-citation sup,
+.pub-white-citation sub,
+.pub-white-citation sup,
+.post-body sub,
+.post-body sup {
+  font-size: 0.72em;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
 }
 
+.home-pub-citation sup,
+.pub-white-citation sup,
+.post-body sup {
+  top: -0.45em;
+}
+
+.home-pub-citation sub,
+.pub-white-citation sub,
+.post-body sub {
+  bottom: -0.22em;
+}
+
+.home-pub-row-title {
+  font-weight: inherit;
+  font-size: inherit;
+}
+
+.home-pub-citation a,
 .inline-paper-link {
   color: var(--ink-teal);
-  font-weight: 700;
+  font-weight: inherit;
+  font-size: inherit;
   text-decoration: underline;
   text-underline-offset: 3px;
-  margin-left: 6px;
+  margin-left: 0;
 }
 
+.home-pub-citation a:hover,
 .inline-paper-link:hover {
-  color: var(--ink-dark);
+  color: var(--teal-header);
 }
 
 .home-pub-row-toc {
@@ -1116,6 +1145,10 @@ h1, h2, h3, h4 {
   padding: 54px 0 76px;
 }
 
+.band-white-page .container.narrow {
+  max-width: 940px;
+}
+
 .year-filter-bar {
   display: flex;
   flex-wrap: wrap;
@@ -1173,46 +1206,94 @@ h1, h2, h3, h4 {
 }
 
 .pub-white-citation p {
-  margin: 0 0 6px;
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.75;
   color: var(--ink-teal);
-  font-size: 1.04rem;
-  line-height: 1.65;
   overflow-wrap: break-word;
 }
 
-.pub-white-title {
-  font-weight: 600;
+.pub-white-citation a,
+.pub-white-citation a.pub-inline-link {
   color: var(--ink-teal);
-}
-
-.pub-white-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 14px;
-  margin-top: 8px;
-}
-
-.pub-white-links a {
-  color: var(--teal-header);
-  font-weight: 600;
+  font-weight: inherit;
+  font-size: inherit;
   text-decoration: underline;
   text-underline-offset: 3px;
 }
 
-.pub-white-links a:hover {
-  color: var(--teal-dark);
+.pub-white-citation a:hover,
+.pub-white-citation a.pub-inline-link:hover {
+  color: var(--teal-header);
+}
+
+.pub-white-citation .pub-highlight {
+  color: #02bdb4;
+}
+
+.pub-white-citation .pub-highlight a,
+.pub-white-citation .pub-highlight a.pub-inline-link {
+  color: #02bdb4;
+}
+
+.pub-white-citation .pub-highlight a:hover,
+.pub-white-citation .pub-highlight a.pub-inline-link:hover {
+  color: var(--teal-header);
 }
 
 .pub-white-toc {
   margin-top: 18px;
   display: flex;
+  flex-wrap: wrap;
   justify-content: center;
+  align-items: center;
+  gap: 24px;
+}
+
+.pub-toc-figure {
+  margin: 0;
+  max-width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
 .pub-white-toc img {
   max-width: 100%;
-  max-height: 260px;
+  max-height: 280px;
   object-fit: contain;
+}
+
+.pub-white-toc-multi .pub-toc-figure {
+  width: fit-content;
+  max-width: min(580px, 100%);
+  min-width: 0;
+}
+
+.pub-white-toc-multi img {
+  max-width: min(580px, 100%);
+  max-height: 294px;
+}
+
+@media (min-width: 761px) {
+  .pub-white-toc-multi {
+    flex-wrap: nowrap;
+  }
+}
+
+.pub-white-toc img[src*="f27e4eb24ed34ead85617ea4026d29ce"] {
+  clip-path: inset(3.8% 0 0 0);
+}
+
+.pub-toc-caption {
+  margin-top: 6px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--ink-teal);
+  text-align: center;
 }
 
 /* ==================== TEAM PAGE (1:1 Origin Wix Parity: PI + 227x409 Member Cards + 3-Col Alumni) ==================== */
@@ -2764,6 +2845,11 @@ h1, h2, h3, h4 {
   }
   .campus-map-frame {
     height: 260px;
+  }
+  .home-pub-citation p,
+  .pub-white-citation p {
+    font-size: 16px;
+    line-height: 1.7;
   }
   .research-hero {
     padding: 42px 0 28px;

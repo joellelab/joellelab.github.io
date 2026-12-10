@@ -13,7 +13,7 @@ summary: Education 2021. 09-present PhD student of Hong Kong Baptist University 
 
 <p>2021. 09-present PhD student of Hong Kong Baptist University (<strong>Prof. Wang Jun</strong>)</p>
 
-<p>2014. 09-2017. 07 Master of Organic Chemistry in Xiamen University (<strong>Prof. Zheng Xiao</strong>and<strong>Prof. Huang Peiqiang</strong>)</p>
+<p>2014. 09-2017. 07 Master of Organic Chemistry in Xiamen University (<strong>Prof. Zheng Xiao</strong> and <strong>Prof. Huang Peiqiang</strong>)</p>
 
 <p>2010. 09-2014. 07 Bachelor of Chemistry in Hubei Normal University</p>
 

@@ -10,6 +10,6 @@ summary: On July 23, 2022, during the Dashu , the members of the laboratory of B
 cover_image: /media/web/50eee5_e54986f8301d43a29de631ac742d89e0_mv2.webp
 ---
 
-<p>On July 23, 2022, during the<strong><em>Dashu</em></strong>, the members of the laboratory of Baptist University had a dinner together to celebrate Zhou Jian&#x27;s publication of an article in the journal Angewante!</p>
+<p>On July 23, 2022, during the <strong><em>Dashu</em></strong>, the members of the laboratory of Baptist University had a dinner together to celebrate Zhou Jian's publication of an article in the journal Angewante!</p>
 
 <figure class="post-figure"><img src="/media/web/50eee5_e54986f8301d43a29de631ac742d89e0_mv2.webp" data-lightbox-src="/media/full/50eee5_e54986f8301d43a29de631ac742d89e0_mv2.webp" data-lightbox-caption="No fear of the COVID-19, we celebrate Mr. Zhou Jian&#x27;s publication!" alt="No fear of the COVID-19, we celebrate Mr. Zhou Jian&#x27;s publication!" loading="lazy" /></figure>

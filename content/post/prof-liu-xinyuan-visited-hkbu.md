@@ -10,7 +10,7 @@ summary: On Aug 11th, 2025, Professor. Liu Xinyuan From SUSTech, Shenzhen, visit
 cover_image: /media/web/50eee5_8ff3e6292086431ebffde5db80012006_mv2.webp
 ---
 
-<p>On Aug 11th, 2025, Professor. Liu Xinyuan From SUSTech, Shenzhen, visited HKBU. He gave us a very inspiring talk on his work on asymmetric radical reactions over these years. Staffs and students in our department are very interested in Prof. Liu&#x27;s work and asked a lot of interesting questions.</p>
+<p>On Aug 11th, 2025, Professor. Liu Xinyuan From SUSTech, Shenzhen, visited HKBU. He gave us a very inspiring talk on his work on asymmetric radical reactions over these years. Staffs and students in our department are very interested in Prof. Liu's work and asked a lot of interesting questions.</p>
 
 <figure class="post-figure"><img src="/media/web/50eee5_8ff3e6292086431ebffde5db80012006_mv2.webp" data-lightbox-src="/media/full/50eee5_8ff3e6292086431ebffde5db80012006_mv2.webp" data-lightbox-caption="Professor. Liu Xinyuan visited HKBU" alt="Professor. Liu Xinyuan visited HKBU" loading="lazy" /></figure>
 

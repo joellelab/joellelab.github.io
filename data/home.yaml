@@ -16,48 +16,53 @@ research_areas:
 - title: Cosmeceuticals
   link: /research/#cosmeceuticals
 latest_publications:
-- title: Substrate-Controlled Enantiodivergence in Ni-Catalyzed Access to Phosphorylated
-    Oxindoles With Quaternary Stereocenters.
-  authors: Haimeng Zhu, Lewen Wang, Shihui Luo, Xinglong Zhang,* Jun (Joelle) Wang*
-  journal: Angew. Chem. Int. Ed. 2026, doi/10.1002/anie.4623924.
-  link: https://onlinelibrary.wiley.com/doi/10.1002/anie.4623924
-  image: /media/web/50eee5_b7c3f8a494b54a16b257195c918b241a_mv2.webp
-- title: Additive-Controlled Regioswitching in Ni-Catalyzed Enantioselective Hydrophosphination
-    of Unactivated Alkenes. Jian Zhou, Sichen Tao, Xinglong Zhang,* Jun (Joelle) Wang,*
-    J. Am. Chem. Soc. 2026, doi.org/10.1021/jacs.5c19022.
-  authors: ''
-  journal: ''
-  link: https://pubs.acs.org/doi/10.1021/jacs.5c19022
-  image: /media/web/50eee5_11ae69d4908b42a88e52b867ca049771_mv2.webp
-- title: 'Construction of Tetrasubstituted α-Amino- and α-Alkoxy Phosphine Oxides
-    via Pd-Catalyzed Regio- and Enantioselective Hydrophosphinylation of Dienes. Jiang-Tao
-    Cheng, Xinzhu Yuan, Zhiping Yang, Kexin Liu, Jun (Joelle) Wang,* Angew. Chem.
-    Int. Ed. 2025, DOI: 10.1002/anie.202519578.'
-  authors: ''
-  journal: ''
-  link: https://onlinelibrary.wiley.com/doi/10.1002/anie.202519578
-  image: /media/web/50eee5_b342cca8967d47e6bfbc5ffe1b01163f_mv2.webp
-- title: A Room-Temperature Rh-Catalyzed Kinetic Resolution Pathway for Expedient
-    Access to P-Stereogenic Cyclic Phosphinates.
-  authors: Xiaodong Gu, Xin-Yan Ke, Pui Ying Choy, Shao-Fei Ni,* Jun (Joelle) Wang,*
-    Fuk Yee Kwong.*
-  journal: JACS. Au. 2026, 6, 2618-2626.
-  link: https://pubs.acs.org/doi/10.1021/jacsau.6c00283
-  image: /media/web/50eee5_835f9e55a60043eab793e5f09beee352_mv2.webp
+- title: Enantiodivergent Synthesis of anti-inflammatory 2-phosphoryl-chromanones
+    via Catalyst-State-Controlled Asymmetric Hydrophosphinylation.
+  authors: Shihui Luo, Yujie Huang, Daniel Nnaemaka Tritton, Wai-Lun Man, Huinian
+    Lu, Jiangtao Cheng, Jie Zhang,* Zihao Wang,* Jun (Joelle) Wang.*
+  journal: 'CCS. Chem. 2026, Just Accepted. DOI: 10.31635/ccschem.026.202608330. (<span class="pub-highlight">highlighted by <a class="pub-inline-link" href="https://mp.weixin.qq.com/s/4wBTQ4q_LY_l8l6kn8p1Ew" target="_blank" rel="noopener noreferrer">CCS Wechat official account</a></span>)'
+  link: https://www.chinesechemsoc.org/doi/10.31635/ccschem.026.202608330
+  image: /media/web/50eee5_0d4dcd1b850a420da07ef3d2e7722a94_mv2.webp
+  image_full: /media/full/50eee5_0d4dcd1b850a420da07ef3d2e7722a94_mv2.webp
+- title: Nickel-Catalyzed Asymmetric C(sp<sup>2</sup>)–P Coupling for the Direct Synthesis
+    of the PMOP Atropisomeric Phosphine Ligand.
+  authors: Bendu Pan,† Mingliang Li,† Zhiping Yang,* Jun (Joelle) Wang.* († Contributed
+    Equally)
+  journal: 'Org. Lett. 2026, DOI: 10.1021/acs.orglett.6c03015.'
+  link: https://doi.org/10.1021/acs.orglett.6c03015
+  image: /media/web/50eee5_815c26f04aca4e6fbe9f4224d5d497bd_mv2.webp
+  image_full: /media/full/50eee5_815c26f04aca4e6fbe9f4224d5d497bd_mv2.webp
+- title: Hydrogen-Bond Enabled Phosphite Based Intrinsic Flame-Retardant Solid-Solid
+    Phase Change Materials Using Catalyst/Solvent-Free Multi-Component Reaction for
+    Battery Thermal Managements.
+  authors: Changhui Liu,* Guangyuan Liang, Yuanzheng Liu, Jiantang Gao, Zeyang Li,
+    Lin Huang, Jiateng Zhao, Junbing Xiao,* Xiaoxing Zhong, Jun (Joelle) Wang.*
+  journal: Adv. Sci. 2026, 13, e77157.
+  link: https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.77157
+  image: /media/web/50eee5_5d1e2251fef44d6597cc0ac2e09a8502_mv2.webp
+  image_full: /media/full/50eee5_5d1e2251fef44d6597cc0ac2e09a8502_mv2.webp
+- title: Recent applications of axially chiral skeletons in asymmetric catalysis.
+  authors: Peng-Ying Jiang, San Wu, Shao-Hua Xiang, Pengquan Chen, Jun (Joelle) Wang,*
+    Bin Tan.*
+  journal: Chem. 2026, 12, 103187.
+  link: https://www.sciencedirect.com/science/article/abs/pii/S2451929426002536
+  image: /media/web/50eee5_75b7998d9c714b87a7324b2f9b33adf5_mv2.webp
+  image_full: /media/full/50eee5_75b7998d9c714b87a7324b2f9b33adf5_mv2.webp
 news_highlights:
 - number: '1'
-  date: Dec, 2026
+  date: Dec. 5th, 2026
   title: 1st International Symposium of Organic Phosphorus Chemistry was successfully
     held in HKBU!
-  link: /news/
+  link: /post/1st-international-symposium-of-organic-phosphorus-chemistry-was-successfully-held-in-hkbu-1/
 - number: '2'
-  date: Jul, 2026
-  title: Congratulations to Miss. Luo Shihui for passing her viva!
-  link: /news/
+  date: Nov. 16th, 2026
+  title: Congratulations for the graduation of Dr. Luo Shihui and Dr. Zeng Ya!
+  link: /post/congratulation-for-the-graduation-of-dr-luo-shihui-and-dr-zeng-ya/
 - number: '3'
-  date: Nov, 2026
-  title: Congratulation for the graduation of Dr. Luo Shihui and Dr. Zeng Ya!
-  link: /news/
+  date: Nov. 15th, 2026
+  title: Congratulations to Dr. Luo Shihui for winning Excellent Poster Award in the
+    14th Lingnan Conference on Organic Chemistry!
+  link: /news/#news-3
 featured_news:
   title: 1st International Symposium of Organic Phosphorus Chemistry was successfully
     held in HKBU!
@@ -67,26 +72,26 @@ event_highlights:
 - image: /media/web/50eee5_8718075caf1a4f04b4154ebf38463f61_mv2.webp
   date: Dec. 5th, 2026
   title: Hiking in Sai Kung
-  link: /event/
-- image: /media/web/50eee5_8ad7c6b9b60f45cfa8788b1223a7c886_mv2.webp
-  date: Nov. 16th, 2026
-  title: 'Graduation feast: delicious Hunan Style Restaurant'
-  link: /event/
+  link: /post/hiking-in-sai-kung/
 - image: /media/web/50eee5_dcd3a5ed56924489951bec250a6a3d43_mv2.webp
   date: Dec. 5th, 2026
   title: We successfully organized the 1st International Symposium of Organic Phosphorus
     Chemistry!
-  link: /event/
+  link: /post/we-successfully-organized-the-1st-international-symposium-of-organic-phosphorus-chemistry/
+- image: /media/web/50eee5_8ad7c6b9b60f45cfa8788b1223a7c886_mv2.webp
+  date: Nov. 16th, 2026
+  title: 'Graduation feast: delicious Hunan Style Restaurant'
+  link: /post/grduation-feast-delicious-hunan-style-restaurant/
 student_blog_highlights:
-- image: /media/web/50eee5_c474e3a1f585469f93222f4d8fcab290_mv2.webp
-  date: Sep. 10th, 2026
-  title: 2026 Teachers' Day
-  link: /student-blog/
-- image: /media/web/50eee5_7314b720e9ab45f49afcefb585651b06_mv2.webp
-  date: Mar. 21st, 2026
-  title: Hiking at Lion Rock
-  link: /student-blog/
-- image: /media/web/50eee5_62cbfd4dd4044a609b91102d782f0cca_mv2.webp
-  date: Jan. 1st, 2024
-  title: New year fireworks show of 2024
-  link: /student-blog/
+- image: /media/web/50eee5_894aea3cf36b40aab4df910ddfa2b917_mv2.webp
+  date: Nov. 24th, 2026
+  title: Miss Zhu Haimeng attended JICCEOCA-12
+  link: /post/miss-zhu-haimeng-attended-jicceoca-12/
+- image: /media/web/50eee5_aa473df0aab44b779a80403eb23fa1a2_mv2.webp
+  date: Nov. 19th, 2026
+  title: Dr. Zhang and Dr. Zhou attended IKCOC-16
+  link: /post/dr-zhang-and-dr-zhou-attended-ikcoc-16/
+- image: /media/web/50eee5_f76915092a694597a80a2f42b87c1c2a_mv2.webp
+  date: Nov. 11th, 2026
+  title: Happy birthday to Prof. Wang!
+  link: /post/happy-birthday-to-prof-wang/

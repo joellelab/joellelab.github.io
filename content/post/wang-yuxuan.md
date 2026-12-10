@@ -13,6 +13,6 @@ cover_image: /media/web/50eee5_a425f417fd374286958b6878dd1fc1c9_mv2.webp
 
 <p>Education：</p>
 
-<p>2020.09-2024.07 Bachelor of Chemistry in<strong>Shandong University</strong></p>
+<p>2020.09-2024.07 Bachelor of Chemistry in <strong>Shandong University</strong></p>
 
-<p>2024.09-2025.07 Master of Materials Engineering and Nanotechnology in<strong>City University of Hong Kong</strong></p>
+<p>2024.09-2025.07 Master of Materials Engineering and Nanotechnology in <strong>City University of Hong Kong</strong></p>

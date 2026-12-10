@@ -13,4 +13,3 @@ cover_image: /media/web/50eee5_1a7b2c58ed494005833f8fc8576d19d2_mv2.webp
 <p>Drink Walk in Hongkong and Nanning🥂</p>
 
 <figure class="post-figure"><img src="/media/web/50eee5_1a7b2c58ed494005833f8fc8576d19d2_mv2.webp" data-lightbox-src="/media/full/50eee5_1a7b2c58ed494005833f8fc8576d19d2_mv2.webp" data-lightbox-caption="Drink walk" alt="Drink walk" loading="lazy" /></figure>
-

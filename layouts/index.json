@@ -1,14 +1,244 @@
-{{- $pages := slice -}}
-{{- range .Site.RegularPages -}}
-  {{- if not (eq .Layout "search") -}}
-    {{- $pages = $pages | append (dict
-      "title" .Title
-      "url" .RelPermalink
-      "section" .Section
-      "date" (.Date.Format "2006-01-02")
-      "summary" (.Summary | plainify | truncate 240)
-      "content" (.Plain | truncate 1200)
+{{- $docs := slice -}}
+{{- $s := newScratch -}}
+
+{{- /* 1. Publications (all 73 papers -> /publications/#pub-<number>) */ -}}
+{{- with .Site.Data.publications -}}
+  {{- $pubsMeta := . -}}
+  {{- range .papers -}}
+    {{- $plainLines := slice -}}
+    {{- range .lines -}}
+      {{- $plainLines = $plainLines | append (. | plainify | htmlUnescape) -}}
+    {{- end -}}
+    {{- $l0 := index $plainLines 0 -}}
+    {{- $title := "" -}}
+    {{- $summary := "" -}}
+    {{- if ge (len $plainLines) 3 -}}
+      {{- $title = printf "%d. %s" .number $l0 -}}
+      {{- $summary = printf "%s — %s" (index $plainLines 1) (delimit (after 2 $plainLines) " ") | truncate 260 -}}
+    {{- else -}}
+      {{- $title = printf "%d. %s" .number ($l0 | truncate 140) -}}
+      {{- $summary = (delimit $plainLines " ") | truncate 260 -}}
+    {{- end -}}
+    {{- $rawJoined := delimit .lines " " -}}
+    {{- $content := printf "Publication #%d (%s) %s %s Researcher ID %s ORCID %s" .number .year (delimit $plainLines " ") $rawJoined $pubsMeta.researcher_id $pubsMeta.orcid -}}
+    {{- $docs = $docs | append (dict
+      "title" $title
+      "url" (printf "%s#pub-%d" ("/publications/" | relURL) .number)
+      "section" "publications"
+      "badge" "Publication"
+      "date" (printf "%v" .year)
+      "summary" $summary
+      "content" ($content | truncate 2000)
     ) -}}
   {{- end -}}
 {{- end -}}
-{{- $pages | jsonify -}}
+
+{{- /* 2. Research Projects (-> /research/#<id>) */ -}}
+{{- with .Site.Data.research -}}
+  {{- range .projects -}}
+    {{- $paras := delimit .paragraphs " " -}}
+    {{- $extras := delimit (.extra_ids | default slice) " " -}}
+    {{- $summary := "" -}}
+    {{- if gt (len .paragraphs) 0 -}}
+      {{- $summary = (index .paragraphs 0) | plainify | htmlUnescape | truncate 260 -}}
+    {{- end -}}
+    {{- $docs = $docs | append (dict
+      "title" .title
+      "url" (printf "%s#%s" ("/research/" | relURL) .id)
+      "section" "research"
+      "badge" "Research"
+      "date" ""
+      "summary" $summary
+      "content" (printf "Research Projects %s %s %s" .title $extras ($paras | plainify | htmlUnescape))
+    ) -}}
+  {{- end -}}
+{{- end -}}
+
+{{- /* 3. Team: PI, Current Lab Members, and Group Alumni */ -}}
+{{- with .Site.Data.team -}}
+  {{- $teamData := . -}}
+  {{- with .pi -}}
+    {{- $piTitles := slice -}}
+    {{- range .titles -}}
+      {{- $piTitles = $piTitles | append .text -}}
+    {{- end -}}
+    {{- $piEdu := delimit .education " " -}}
+    {{- $piSummary := printf "%s. %s" (delimit $piTitles "; ") $piEdu | truncate 260 -}}
+    {{- $docs = $docs | append (dict
+      "title" (printf "Prof. %s — Principal Investigator" .name)
+      "url" ("/team/" | relURL)
+      "section" "team"
+      "badge" "Team"
+      "date" ""
+      "summary" $piSummary
+      "content" (printf "Project Supervisor Principal Investigator Principle Investigator Prof. %s %s %s Email %s ORCID %s Researcher ID %s" .name (delimit $piTitles " ") $piEdu $.Site.Params.email $.Site.Data.publications.orcid $.Site.Data.publications.researcher_id)
+    ) -}}
+  {{- end -}}
+
+  {{- range .members -}}
+    {{- if and .link (strings.HasPrefix .link "/post/") -}}
+      {{- $u := .link | relURL -}}
+      {{- $s.SetInMap "badgeByUrl" $u "Team" -}}
+      {{- $s.SetInMap "titleByUrl" $u (printf "%s — %s" .name .role) -}}
+      {{- $s.SetInMap "roleByUrl" $u .role -}}
+    {{- else -}}
+      {{- $docs = $docs | append (dict
+        "title" (printf "%s — %s" .name .role)
+        "url" (printf "%s#lab-members" ("/team/" | relURL))
+        "section" "team"
+        "badge" "Team"
+        "date" ""
+        "summary" (printf "%s, Joelle's Lab — Department of Chemistry, HKBU" .role)
+        "content" (printf "Lab Members Team %s %s" .name .role)
+      ) -}}
+    {{- end -}}
+  {{- end -}}
+
+  {{- range .alumni_columns -}}
+    {{- range . -}}
+      {{- if ne .name "Associate Professor @ Xiamen U" -}}
+        {{- $period := replaceRE "\\s+" " " (replace .period "Current:" "" | strings.TrimSpace) -}}
+        {{- $note := "" -}}
+        {{- if eq .name "Han, Ray Xie" -}}
+          {{- $note = "Current: Associate Professor @ Xiamen University (Xiamen U)" -}}
+        {{- end -}}
+        {{- if and .link (strings.HasPrefix .link "/post/") -}}
+          {{- $u := .link | relURL -}}
+          {{- $s.SetInMap "badgeByUrl" $u "Group Alumni" -}}
+          {{- $s.SetInMap "extraByUrl" $u (printf "Group Alumni %s %s %s" .name $period $note) -}}
+        {{- else -}}
+          {{- $sum := printf "Group Alumni, Joelle's Lab (%s)" $period -}}
+          {{- if ne $note "" -}}
+            {{- $sum = printf "%s · %s" $sum $note -}}
+          {{- end -}}
+          {{- $docs = $docs | append (dict
+            "title" (printf "%s — Group Alumni" .name)
+            "url" (printf "%s#group-alumni" ("/team/" | relURL))
+            "section" "team"
+            "badge" "Group Alumni"
+            "date" $period
+            "summary" $sum
+            "content" (printf "Group Alumni Team Joelle's Lab %s %s %s %s" .name $period $note .link)
+          ) -}}
+        {{- end -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+
+{{- /* 4. Feed Items: Lab Events, Student's Blog, and News */ -}}
+{{- with .Site.Data.events -}}
+  {{- range .items -}}
+    {{- if and .link (strings.HasPrefix .link "/post/") -}}
+      {{- $u := .link | relURL -}}
+      {{- if not (index ($s.Get "badgeByUrl" | default dict) $u) -}}
+        {{- $s.SetInMap "badgeByUrl" $u "Lab Event" -}}
+      {{- end -}}
+      {{- $prev := index ($s.Get "extraByUrl" | default dict) $u | default "" -}}
+      {{- $s.SetInMap "extraByUrl" $u (printf "%s Lab Events %s %s" $prev .title .date) -}}
+    {{- else -}}
+      {{- $docs = $docs | append (dict
+        "title" .title
+        "url" ("/event/" | relURL)
+        "section" "event"
+        "badge" "Lab Event"
+        "date" .date
+        "summary" (printf "Lab Event (%s) — %s" .date .title)
+        "content" (printf "Lab Events %s %s" .date .title)
+      ) -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+
+{{- with .Site.Data.student_blog -}}
+  {{- range .items -}}
+    {{- if and .link (strings.HasPrefix .link "/post/") -}}
+      {{- $u := .link | relURL -}}
+      {{- if not (index ($s.Get "badgeByUrl" | default dict) $u) -}}
+        {{- $s.SetInMap "badgeByUrl" $u "Student's Blog" -}}
+      {{- end -}}
+      {{- $prev := index ($s.Get "extraByUrl" | default dict) $u | default "" -}}
+      {{- $s.SetInMap "extraByUrl" $u (printf "%s Student's Blog %s %s" $prev .title .date) -}}
+    {{- else -}}
+      {{- $docs = $docs | append (dict
+        "title" .title
+        "url" ("/student-blog/" | relURL)
+        "section" "student-blog"
+        "badge" "Student's Blog"
+        "date" .date
+        "summary" (printf "Student's Blog (%s) — %s" .date .title)
+        "content" (printf "Student's Blog %s %s" .date .title)
+      ) -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+
+{{- with .Site.Data.news -}}
+  {{- range $idx, $item := .items -}}
+    {{- if and .link (strings.HasPrefix .link "/post/") -}}
+      {{- $u := .link | relURL -}}
+      {{- if not (index ($s.Get "badgeByUrl" | default dict) $u) -}}
+        {{- $s.SetInMap "badgeByUrl" $u "News" -}}
+      {{- end -}}
+      {{- $prev := index ($s.Get "extraByUrl" | default dict) $u | default "" -}}
+      {{- $s.SetInMap "extraByUrl" $u (printf "%s News %s %s" $prev .title .date) -}}
+    {{- else -}}
+      {{- $docs = $docs | append (dict
+        "title" .title
+        "url" (printf "%s#news-%d" ("/news/" | relURL) (add $idx 1))
+        "section" "news"
+        "badge" "News"
+        "date" .date
+        "summary" (printf "Lab News (%s) — %s" .date .title)
+        "content" (printf "News %s %s" .date .title)
+      ) -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+
+{{- /* 5. Contact Page */ -}}
+{{- $docs = $docs | append (dict
+  "title" "Contact — Joelle's Lab (HKBU Department of Chemistry)"
+  "url" ("/contact/" | relURL)
+  "section" "contact"
+  "badge" "Contact"
+  "date" ""
+  "summary" (printf "Dr. WANG, Jun (Joelle), Department of Chemistry, Hong Kong Baptist University, Kowloon Tong, Hong Kong · Email: %s" .Site.Params.email)
+  "content" (printf "Contact Joelle's Lab Prof. Dr. WANG, Jun (Joelle) Department of Chemistry Hong Kong Baptist University HKBU 224 Waterloo Road Kowloon Tong Hong Kong %s %s prospective Ph.D. MPhil postdoctoral inquiries research collaborations" .Site.Params.email .Site.Params.hkbuProfile)
+) -}}
+
+{{- /* 6. All 120 Blog / Bio Posts */ -}}
+{{- $badgeMap := $s.Get "badgeByUrl" | default dict -}}
+{{- $titleMap := $s.Get "titleByUrl" | default dict -}}
+{{- $roleMap := $s.Get "roleByUrl" | default dict -}}
+{{- $extraMap := $s.Get "extraByUrl" | default dict -}}
+{{- range .Site.RegularPages -}}
+  {{- if eq .Section "post" -}}
+    {{- $u := .RelPermalink -}}
+    {{- $badge := index $badgeMap $u | default "Post" -}}
+    {{- $title := index $titleMap $u | default .Title -}}
+    {{- $role := index $roleMap $u | default "" -}}
+    {{- $extra := index $extraMap $u | default "" -}}
+    {{- $plainBody := .Plain | plainify | htmlUnescape -}}
+    {{- $rawSum := .Params.summary | default $plainBody -}}
+    {{- $sumClean := $rawSum | plainify | htmlUnescape -}}
+    {{- if and (ne $role "") (not (strings.Contains (lower $sumClean) (lower $role))) -}}
+      {{- $sumClean = printf "%s · %s" $role $sumClean -}}
+    {{- end -}}
+    {{- if eq (strings.TrimSpace $sumClean) "" -}}
+      {{- $sumClean = .Title -}}
+    {{- end -}}
+    {{- $fullContent := printf "%s %s %s %s %s" $title $role $sumClean $plainBody $extra -}}
+    {{- $docs = $docs | append (dict
+      "title" $title
+      "url" $u
+      "section" .Section
+      "badge" $badge
+      "date" (.Date.Format "2006-01-02")
+      "summary" ($sumClean | truncate 260)
+      "content" ($fullContent | truncate 2000)
+    ) -}}
+  {{- end -}}
+{{- end -}}
+
+{{- $docs | jsonify -}}

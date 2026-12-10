@@ -10,4 +10,3 @@ summary: 'PhD student Gu Xiaodong participated in CCS: The 18th National Synthet
 ---
 
 <p>PhD student Gu Xiaodong participated in CCS: The 18th National Synthetic Organic Chemistry Symposium at Anhui Normal University from April 17th to April 20th, where he met our former group member, Dr. Li sifeng.</p>
-

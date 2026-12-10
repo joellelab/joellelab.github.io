@@ -12,4 +12,4 @@ cover_image: /media/web/50eee5_2737064cc86248febee1f449549cd235_mv2.webp
 
 <figure class="post-figure"><img src="/media/web/50eee5_2737064cc86248febee1f449549cd235_mv2.webp" data-lightbox-src="/media/full/50eee5_2737064cc86248febee1f449549cd235_mv2.webp" data-lightbox-caption="Congratulations to Dr. Jiang Pengying for winning the Hong Kong Scholar Postdoctoral Fellowship!" alt="Congratulations to Dr. Jiang Pengying for winning the Hong Kong Scholar Postdoctoral Fellowship!" loading="lazy" /></figure>
 
-<p>Congratulations to Dr. Jiang Pengying! Welcome her joining us as &quot;Hong Kong Scholar&quot;!</p>
+<p>Congratulations to Dr. Jiang Pengying! Welcome her joining us as "Hong Kong Scholar"!</p>

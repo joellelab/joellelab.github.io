@@ -24,4 +24,3 @@ cover_image: /media/web/50eee5_ef0a6bd1d7e94b33802dc85ae3c8e340_mv2.webp
 <p>Happy hours in Changsha!</p>
 
 <figure class="post-figure"><img src="/media/web/50eee5_ca5106102e334804888143f458c00337_mv2.webp" data-lightbox-src="/media/full/50eee5_ca5106102e334804888143f458c00337_mv2.webp" data-lightbox-caption="We attended the 13th National Symposium on Phosphorus Chemistry and Chemical Engineering of the Chinese Chemical Society in Changsha" alt="We attended the 13th National Symposium on Phosphorus Chemistry and Chemical Engineering of the Chinese Chemical Society in Changsha" loading="lazy" /></figure>
-

@@ -9,5 +9,4 @@ summary: Congratulations to Ms. Ka Yan Ngai , our former visiting student, has s
   Gaunt's group in University of Cambridge, UK, for pur
 ---
 
-<p>Congratulations to Ms.Ka Yan Ngai, our former visiting student, has successfully obtained her Master&#x27;s degree in University of Cambridge, and is going to join Prof. Gaunt&#x27;s group in University of Cambridge, UK, for pursuing her PhD degree! We wish her good luck and enjoy her PhD life there!</p>
-
+<p>Congratulations to Ms. Ka Yan Ngai, our former visiting student, has successfully obtained her Master's degree in University of Cambridge, and is going to join Prof. Gaunt's group in University of Cambridge, UK, for pursuing her PhD degree! We wish her good luck and enjoy her PhD life there!</p>

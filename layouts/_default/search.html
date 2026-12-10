@@ -2,7 +2,7 @@
 <section class="page-hero">
   <div class="container">
     <h1 class="page-title">Search Joelle's Lab</h1>
-    <p class="page-subtitle">Find news, publications, research updates, team profiles, and lab events.</p>
+    <p class="page-subtitle">Search across all 73 publications, research projects, team &amp; alumni, news, lab events, student's blog, and contact details.</p>
   </div>
 </section>
 
@@ -13,7 +13,7 @@
         id="search-input"
         type="search"
         name="q"
-        placeholder="Search by topic, author, year, event (e.g. phosphorus, catalysis, symposium)..."
+        placeholder="Search publications, authors, journals, research, team, news (e.g. JACS, PMOP, cosmeceuticals)..."
         autocomplete="off"
         aria-label="Search site"
       />
@@ -48,45 +48,88 @@
     return (str || "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   }
 
+  function tokenizeQuery(q) {
+    return q
+      .toLowerCase()
+      .split(/[\s,;]+/)
+      .map((t) => t.replace(/^[^\w@.#+-]+|[^\w@.#+-]+$/g, ""))
+      .filter(Boolean);
+  }
+
   async function runSearch(query) {
     const q = (query || "").trim();
     if (!q) {
-      statusEl.textContent = "Enter keywords above to search across all pages and posts.";
+      statusEl.textContent = "Enter keywords above to search across publications, research, team, news, events, and contact info.";
       resultsEl.innerHTML = "";
       return;
     }
-    const items = await loadIndex();
-    const terms = q.toLowerCase().split(/\s+/).filter(Boolean);
 
-    const scored = items
-      .map((doc) => {
-        const title = (doc.title || "").toLowerCase();
-        const body = ((doc.summary || "") + " " + (doc.content || "")).toLowerCase();
-        let score = 0;
-        for (const t of terms) {
-          if (title.includes(t)) score += 10;
-          if (body.includes(t)) score += 2;
+    const items = await loadIndex();
+    const qLower = q.toLowerCase();
+    const terms = tokenizeQuery(q);
+    if (!terms.length) {
+      terms.push(qLower);
+    }
+
+    const evaluated = items.map((doc) => {
+      const title = (doc.title || "").toLowerCase();
+      const badge = (doc.badge || "").toLowerCase();
+      const dateStr = (doc.date || "").toLowerCase();
+      const summary = (doc.summary || "").toLowerCase();
+      const content = (doc.content || "").toLowerCase();
+      const haystack = `${title} ${badge} ${dateStr} ${summary} ${content}`;
+
+      let matchedTerms = 0;
+      let score = 0;
+
+      if (title.includes(qLower)) score += 35;
+      else if (summary.includes(qLower)) score += 18;
+      else if (haystack.includes(qLower)) score += 10;
+
+      for (const t of terms) {
+        let hit = false;
+        if (title.includes(t)) {
+          score += 12;
+          hit = true;
         }
-        return { doc, score };
-      })
-      .filter((x) => x.score > 0)
-      .sort((a, b) => b.score - a.score);
+        if (summary.includes(t)) {
+          score += 5;
+          hit = true;
+        }
+        if (content.includes(t) || badge.includes(t) || dateStr.includes(t)) {
+          score += 2;
+          hit = true;
+        }
+        if (hit) matchedTerms += 1;
+      }
+
+      return { doc, score, allMatched: matchedTerms === terms.length, matchedTerms };
+    });
+
+    let scored = evaluated.filter((x) => x.allMatched && x.score > 0);
+    if (!scored.length && terms.length > 1) {
+      scored = evaluated.filter((x) => x.matchedTerms > 0 && x.score > 0);
+    }
+    scored.sort((a, b) => b.score - a.score);
 
     statusEl.textContent = `Found ${scored.length} result${scored.length === 1 ? "" : "s"} for "${q}"`;
     if (!scored.length) {
-      resultsEl.innerHTML = '<p class="empty-state">No matching pages or posts found. Try a broader keyword.</p>';
+      resultsEl.innerHTML = '<p class="empty-state">No matching items found. Try a broader keyword, author name, or year.</p>';
       return;
     }
 
     resultsEl.innerHTML = scored
-      .slice(0, 60)
+      .slice(0, 75)
       .map(({ doc }) => {
-        const badge = doc.section === "post" ? "Post" : "Page";
-        const dateStr = doc.date && doc.date !== "0001-01-01" ? `<span>${escapeHtml(doc.date)}</span>` : "";
+        const badge = doc.badge || (doc.section === "post" ? "Post" : "Page");
+        const dateStr =
+          doc.date && doc.date !== "0001-01-01"
+            ? `<span>${escapeHtml(doc.date)}</span>`
+            : "";
         return `
           <article class="search-result-card">
             <div class="result-meta">
-              <span class="badge">${badge}</span>
+              <span class="badge">${escapeHtml(badge)}</span>
               ${dateStr}
             </div>
             <h3><a href="${escapeHtml(doc.url)}">${escapeHtml(doc.title)}</a></h3>
@@ -110,7 +153,7 @@
   let debounceTimer;
   input.addEventListener("input", () => {
     clearTimeout(debounceTimer);
-    debounceTimer = setTimeout(() => runSearch(input.value), 160);
+    debounceTimer = setTimeout(() => runSearch(input.value), 140);
   });
 
   const initialQ = new URLSearchParams(window.location.search).get("q") || "";
@@ -118,7 +161,7 @@
     input.value = initialQ;
     runSearch(initialQ);
   } else {
-    statusEl.textContent = "Enter keywords above to search across all pages and posts.";
+    statusEl.textContent = "Enter keywords above to search across publications, research, team, news, events, and contact info.";
   }
 })();
 </script>

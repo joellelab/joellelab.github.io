@@ -1,0 +1,24 @@
+{{ define "main" }}
+<section class="page-hero text-center">
+  <div class="container narrow">
+    <h1 class="page-title">404 — Page Not Found</h1>
+    <p class="page-subtitle center-sub">
+      The page you are looking for may have moved or no longer exists.
+    </p>
+  </div>
+</section>
+
+<section class="band band-dark-teal">
+  <div class="container narrow text-center" style="padding: 28px 0 48px;">
+    <p style="margin: 0 0 28px; color: var(--text-soft); font-size: 1.05rem;">
+      Explore Joelle's Lab research, publications, news, or search across the entire site:
+    </p>
+    <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 14px;">
+      <a class="btn btn-ice" href="{{ "/" | relURL }}">Back to Home</a>
+      <a class="btn btn-ice" href="{{ "/publications/" | relURL }}">Publications</a>
+      <a class="btn btn-ice" href="{{ "/research/" | relURL }}">Research</a>
+      <a class="btn btn-ice" href="{{ "/search/" | relURL }}">Search Site</a>
+    </div>
+  </div>
+</section>
+{{ end }}

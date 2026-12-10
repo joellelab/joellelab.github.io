@@ -46,7 +46,7 @@ enableRobotsTXT = true
     url = "/event/"
     weight = 5
   [[menus.main]]
-    name = "Student's blog"
+    name = "Student's Blog"
     url = "/student-blog/"
     weight = 6
   [[menus.more]]
@@ -57,7 +57,3 @@ enableRobotsTXT = true
     name = "Contact"
     url = "/contact/"
     weight = 2
-  [[menus.more]]
-    name = "All Posts"
-    url = "/blog/"
-    weight = 3

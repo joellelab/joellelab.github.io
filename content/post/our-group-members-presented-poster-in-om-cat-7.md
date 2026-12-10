@@ -10,7 +10,7 @@ summary: Our group member Dr. Jie Zhang, Miss. Shihui Luo, Mr. Xinzhu Yuan, Mr. 
 cover_image: /media/web/50eee5_c42d0ef3645f4473b0e4e791b51cea3f_mv2.webp
 ---
 
-<p>Our group member Dr. Jie Zhang, Miss. Shihui Luo, Mr. Xinzhu Yuan, Mr. Xinhan Li, and Mr. Lewen Wang had presented their work on Poster session in<a href="https://sites.google.com/view/omcat2026/main" target="_blank" rel="noopener noreferrer">OM&amp;CAT-7</a>. And we also met our former fyp student Mr. Kwai Wun Cheng in the conference.Kwai Wun ChengKwai WunKwai Wun Cheng Cheng</p>
+<p>Our group member Dr. Jie Zhang, Miss. Shihui Luo, Mr. Xinzhu Yuan, Mr. Xinhan Li, and Mr. Lewen Wang had presented their work on Poster session in <a href="https://sites.google.com/view/omcat2026/main" target="_blank" rel="noopener noreferrer">OM&amp;CAT-7</a>. And we also met our former fyp student Mr. Kwai Wun Cheng in the conference.Kwai Wun Cheng Kwai WunKwai Wun Cheng Cheng</p>
 
 <figure class="post-figure"><img src="/media/web/50eee5_c42d0ef3645f4473b0e4e791b51cea3f_mv2.webp" data-lightbox-src="/media/full/50eee5_c42d0ef3645f4473b0e4e791b51cea3f_mv2.webp" data-lightbox-caption="Mr. Lewen Wang, Mr. Kwai Wun Cheng, Mr. Xinhan Li, Mr. Xinzhu Yuan" alt="Mr. Lewen Wang, Mr. Kwai Wun Cheng, Mr. Xinhan Li, Mr. Xinzhu Yuan" loading="lazy" /><figcaption>Mr. Lewen Wang, Mr. Kwai Wun Cheng, Mr. Xinhan Li, Mr. Xinzhu Yuan</figcaption></figure>
 

@@ -11,7 +11,7 @@ summary: Palladium-Catalyzed Diastereo- and Enantioselective Desymmetric Hydroph
 cover_image: /media/web/50eee5_0c9b11178a8f4ec8be7a566660f95adf_mv2.webp
 ---
 
-<p>Palladium-Catalyzed Diastereo- and Enantioselective Desymmetric Hydrophosphination of Cyclopropenes. Zhang,Y.; Jiang, Y.; Li, M.; Huang, Z.;<strong>Wang, J.*</strong><em>Chem. Catal.</em><strong>2022</strong>, doi.org/10.1016/j.checat.2022.08.008</p>
+<p>Palladium-Catalyzed Diastereo- and Enantioselective Desymmetric Hydrophosphination of Cyclopropenes. Zhang,Y.; Jiang, Y.; Li, M.; Huang, Z.; <strong>Wang, J.*</strong> <em>Chem. Catal.</em><strong>2022</strong>, doi.org/10.1016/j.checat.2022.08.008</p>
 
 <p>(Front Cover, Invited paper for special issue on asymmetric catalysis, New journal of Cell Press).</p>
 

@@ -44,20 +44,19 @@
     <div class="container narrow">
       <div class="home-pub-stack">
         {{ range $home.latest_publications }}
+          {{ $pub := . }}
           <article class="home-pub-row">
             <div class="home-pub-citation">
-              <p class="home-pub-row-title">{{ .title }}</p>
-              {{ with .authors }}<p class="home-pub-row-authors">{{ . }}</p>{{ end }}
+              <p class="home-pub-row-title">{{ .title | safeHTML }}</p>
+              {{ with .authors }}<p class="home-pub-row-authors">{{ . | safeHTML }}</p>{{ end }}
               <p class="home-pub-row-journal">
-                {{ .journal }}
-                {{ with .link }}
-                  <a class="inline-paper-link" href="{{ . }}" target="_blank" rel="noopener noreferrer">Link</a>
-                {{ end }}
+                {{- .journal | safeHTML -}}
+                {{- with .link }} <a class="inline-paper-link" href="{{ . }}" target="_blank" rel="noopener noreferrer">Link</a>{{ end -}}
               </p>
             </div>
             {{ with .image }}
               <div class="home-pub-row-toc">
-                <img src="{{ . | relURL }}" data-lightbox-src="{{ . | relURL }}" alt="Graphical abstract" loading="lazy" />
+                <img src="{{ . | relURL }}" data-lightbox-src="{{ ($pub.image_full | default .) | relURL }}" data-lightbox-caption="{{ $pub.title | plainify }}" alt="Graphical abstract" loading="lazy" />
               </div>
             {{ end }}
           </article>
@@ -149,10 +148,10 @@
   </div>
 </section>
 
-<!-- 6. Student's blog (Dark Teal Band + Centered Horizontal Split Cards in Medium Teal) -->
+<!-- 6. Student's Blog (Dark Teal Band + Centered Horizontal Split Cards in Medium Teal) -->
 <section class="band band-dark-teal band-divider-top">
   <div class="container">
-    <h2 class="band-heading text-center">Student's blog</h2>
+    <h2 class="band-heading text-center">Student's Blog</h2>
     <div class="split-cards-stack">
       {{ range $home.student_blog_highlights }}
         <article class="split-teal-card">

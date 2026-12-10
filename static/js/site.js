@@ -72,7 +72,11 @@
       } else {
         el.removeAttribute("aria-current");
       }
-      if (isMatch && el.classList.contains("dropdown-link")) {
+      if (
+        isMatch &&
+        (el.classList.contains("dropdown-link") ||
+          Boolean(el.closest && el.closest(".dropdown-menu")))
+      ) {
         dropdownHasActive = true;
       }
     });

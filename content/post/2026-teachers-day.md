@@ -10,7 +10,7 @@ summary: We wish all the teachers a very happy Teachers' Day! This year we have 
 cover_image: /media/web/50eee5_a3cfd0d51e024dabaede887ffe26b577_mv2.webp
 ---
 
-<p>We wish all the teachers a very happy Teachers&#x27; Day!</p>
+<p>We wish all the teachers a very happy Teachers' Day!</p>
 
 <p>This year we have more teachers in our group providing knowledge to students selflessly. We thank them very much!</p>
 

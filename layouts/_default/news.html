@@ -12,8 +12,8 @@
 <section class="band-turquoise-news">
   <div class="container narrow">
     <div class="news-centered-stream">
-      {{ range $news.items }}
-        <article class="news-centered-item">
+      {{ range $idx, $item := $news.items }}
+        <article id="news-{{ add $idx 1 }}" class="news-centered-item">
           <h2>{{ .title }}</h2>
           {{ with .date }}<div class="news-centered-date">{{ . }}</div>{{ end }}
           {{ with .link }}

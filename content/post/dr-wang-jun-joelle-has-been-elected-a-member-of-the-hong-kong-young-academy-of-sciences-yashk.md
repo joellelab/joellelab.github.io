@@ -15,6 +15,6 @@ cover_image: /media/web/50eee5_cdcecb7615704d7e958c1664bd13bf7a_mv2.webp
 
 <p>The Hong Kong Young Academy of Sciences (YASHK) is an academic organization established by The Hong Kong Academy of Sciences (ASHK) in October 2018. The purpose is to organize younger scientists to contribute to the advancement and promotion of science and technology in Hong Kong.</p>
 
-<p>Link:<a href="https://yashk.org.hk" target="_blank" rel="noopener noreferrer">https://yashk.org.hk</a></p>
+<p>Link: <a href="https://yashk.org.hk" target="_blank" rel="noopener noreferrer">https://yashk.org.hk</a></p>
 
 <figure class="post-figure"><img src="/media/web/50eee5_cdcecb7615704d7e958c1664bd13bf7a_mv2.webp" data-lightbox-src="/media/full/50eee5_cdcecb7615704d7e958c1664bd13bf7a_mv2.webp" data-lightbox-caption="Dr. Wang Jun (Joelle) has been elected a member of the Hong Kong Young Academy of Sciences (YASHK)" alt="Dr. Wang Jun (Joelle) has been elected a member of the Hong Kong Young Academy of Sciences (YASHK)" loading="lazy" /></figure>

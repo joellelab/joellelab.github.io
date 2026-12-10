@@ -11,7 +11,6 @@ summary: 'Editor: Shimono Nayuta Au calme clair de lune triste et beau, Qui fait
 
 <p>Editor: Shimono Nayuta</p>
 
-<p>Au calme clair de lune triste et beau,Qui fait rêver les oiseaux dans les arbresEt sangloter d’extase les jets d’eau,Les grands jets d’eau sveltes parmi les marbres.<br></p>
+<p>Au calme clair de lune triste et beau,<br>Qui fait rêver les oiseaux dans les arbres<br>Et sangloter d’extase les jets d’eau,<br>Les grands jets d’eau sveltes parmi les marbres.</p>
 
 <p>——《Clair de Lune》Paul-Marie Veriaine</p>
-

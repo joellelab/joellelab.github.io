@@ -10,6 +10,8 @@ summary: Second-year chemistry student at Imperial College London with hands-on 
 cover_image: /media/web/50eee5_bc4050fc55f149019a694b2a9b573858_mv2.webp
 ---
 
+<figure class="post-figure"><img src="/media/web/50eee5_bc4050fc55f149019a694b2a9b573858_mv2.webp" data-lightbox-src="/media/full/50eee5_bc4050fc55f149019a694b2a9b573858_mv2.webp" data-lightbox-caption="Chow Kenyon" alt="Chow Kenyon" loading="lazy" /></figure>
+
 <p>Second-year chemistry student at Imperial College London with hands-on experience in organic synthesis and computational chemistry tools such as Gaussian, NCIPLOT, and PyMOL. Proficient in preparative TLC, rotary evaporation, glovebox techniques, and column chromatography.</p>
 
 <p><strong>Junior Laboratory Assistant , 07/2026 - 09/2026</strong></p>

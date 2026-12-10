@@ -30,34 +30,46 @@
           <h2 class="pub-year-heading" data-year-heading="{{ .year }}">{{ .year }}</h2>
           {{ $lastYear = .year }}
         {{ end }}
-        <article class="pub-white-item" data-pub-year="{{ .year }}">
+        <article id="pub-{{ .number }}" class="pub-white-item" data-pub-year="{{ .year }}">
           <div class="pub-white-citation">
             {{ range $idx, $line := .lines }}
               {{ if eq $idx 0 }}
-                <p class="pub-white-title"><strong>{{ $paper.number }}.</strong> {{ $line }}</p>
+                <p>{{ $paper.number }}. {{ $line | safeHTML }}</p>
               {{ else }}
-                <p>{{ $line }}</p>
+                <p>{{ $line | safeHTML }}</p>
               {{ end }}
             {{ end }}
-            {{ with .links }}
-              <p class="pub-white-links">
-                {{ range . }}
-                  <a href="{{ .url }}" target="_blank" rel="noopener noreferrer">{{ .label }}</a>
-                {{ end }}
-              </p>
-            {{ end }}
           </div>
-          {{ with .image }}
-            <div class="pub-white-toc">
-              <img
-                src="{{ . | relURL }}"
-                data-lightbox-src="{{ ($paper.image_full | default .) | relURL }}"
-                data-lightbox-caption="Paper #{{ $paper.number }} ({{ $paper.year }})"
-                alt="TOC graphic for paper #{{ $paper.number }}"
-                loading="lazy"
-              />
+          {{ if .images }}
+            <div class="pub-white-toc{{ if gt (len .images) 1 }} pub-white-toc-multi{{ end }}">
+              {{ range .images }}
+                <figure class="pub-toc-figure">
+                  <img
+                    src="{{ .web | relURL }}"
+                    data-lightbox-src="{{ (.full | default .web) | relURL }}"
+                    data-lightbox-caption="Paper #{{ $paper.number }} ({{ $paper.year }}){{ with .caption }} — {{ . }}{{ end }}"
+                    alt="{{ with .caption }}{{ . }} — paper #{{ $paper.number }}{{ else }}TOC graphic for paper #{{ $paper.number }}{{ end }}"
+                    loading="lazy"
+                  />
+                  {{ with .caption }}
+                    <figcaption class="pub-toc-caption">{{ . }}</figcaption>
+                  {{ end }}
+                </figure>
+              {{ end }}
             </div>
-          {{ end }}
+          {{ else }}{{ with .image }}
+            <div class="pub-white-toc">
+              <figure class="pub-toc-figure">
+                <img
+                  src="{{ . | relURL }}"
+                  data-lightbox-src="{{ ($paper.image_full | default .) | relURL }}"
+                  data-lightbox-caption="Paper #{{ $paper.number }} ({{ $paper.year }})"
+                  alt="TOC graphic for paper #{{ $paper.number }}"
+                  loading="lazy"
+                />
+              </figure>
+            </div>
+          {{ end }}{{ end }}
         </article>
       {{ end }}
     </div>

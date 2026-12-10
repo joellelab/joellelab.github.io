@@ -10,4 +10,3 @@ summary: To welcome Professor. Han Libiao for visiting Hong Kong Baptist Univers
 ---
 
 <p>To welcome Professor. Han Libiao for visiting Hong Kong Baptist University and thank him for the guidance given to our group, we went for a group lunch with Professor. Han on September. 23rd, 2023.</p>
-

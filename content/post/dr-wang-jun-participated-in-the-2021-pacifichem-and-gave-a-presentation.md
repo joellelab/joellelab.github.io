@@ -9,5 +9,4 @@ summary: 'On December 19, 2021, Dr. Wang Jun participated in the "2021 PACIFICHE
   Alkenes" in the "Sulfur Rush: Organosulfur Frontiers".'
 ---
 
-<p>On December 19, 2021, Dr. Wang Jun participated in the &quot;2021 PACIFICHEM&quot; and gave a presentation entitled &quot;Asymmetric Hydrofunctionalization of Heterocyclic Alkenes&quot; in the &quot;Sulfur Rush: Organosulfur Frontiers&quot;.</p>
-
+<p>On December 19, 2021, Dr. Wang Jun participated in the "2021 PACIFICHEM" and gave a presentation entitled "Asymmetric Hydrofunctionalization of Heterocyclic Alkenes" in the "Sulfur Rush: Organosulfur Frontiers".</p>

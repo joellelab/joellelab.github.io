@@ -10,7 +10,7 @@ summary: PhD Zhou Jian published the work of " Enantio- and Regioselective Const
 cover_image: /media/web/50eee5_970ef52f60654a66b8d00d6e84b5bfb5_mv2.webp
 ---
 
-<p>PhD Zhou Jian published the work of &quot;<strong>Enantio- and Regioselective Construction of 1,4-Diamines via Cascade Hydroamination of Methylene Cyclopropanes</strong>&quot; on Angew. Chem. Int. Ed., and the report was pushed by X-mol .</p>
+<p>PhD Zhou Jian published the work of "<strong>Enantio- and Regioselective Construction of 1,4-Diamines via Cascade Hydroamination of Methylene Cyclopropanes</strong>" on Angew. Chem. Int. Ed., and the report was pushed by X-mol .</p>
 
 <p>Click to open the original link:</p>
 

@@ -11,13 +11,12 @@ summary: 'Editor: Shimono Nayuta In 2010, Radio Television Hong Kong (RTHK) laun
 
 <p>Editor: Shimono Nayuta</p>
 
-<p>In 2010, Radio Television Hong Kong (RTHK) launched a poll to ask why people love Hong Kong, and the number one was, &quot;Because Hong Kong has Leslie Cheung&quot;.</p>
+<p>In 2010, Radio Television Hong Kong (RTHK) launched a poll to ask why people love Hong Kong, and the number one was, "Because Hong Kong has Leslie Cheung".</p>
 
 <p>Every year around April 1, a large number of people will spontaneously carry out activities to commemorate Leslie Cheung.</p>
 
-<p>In this year, the Hong Kong Heritage Museum has a memorial exhibition on him, and I visit this exibition today, onTomb-sweeping Day. The small exhibition hall was full of people who came to commemorate him.</p>
+<p>In this year, the Hong Kong Heritage Museum has a memorial exhibition on him, and I visit this exibition today, on Tomb-sweeping Day. The small exhibition hall was full of people who came to commemorate him.</p>
 
 <p>By Nayuta</p>
 
 <p>5th Apr. 2023</p>
-

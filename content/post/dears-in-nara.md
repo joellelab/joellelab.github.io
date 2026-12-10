@@ -11,11 +11,10 @@ summary: 'Editor: Shimono Nayuta Ancient shrine, bathed in twilight''s gleam, Vi
 
 <p>Editor: Shimono Nayuta</p>
 
-<p>Ancient shrine, bathed in twilight&#x27;s gleam,</p>
+<p>Ancient shrine, bathed in twilight's gleam,</p>
 
 <p>Visitors hustle, in a vibrant stream.</p>
 
 <p>Quiet deer by, their gaze serene,</p>
 
-<p>In Nara&#x27;s embrace, a tranquil scene.</p>
-
+<p>In Nara's embrace, a tranquil scene.</p>

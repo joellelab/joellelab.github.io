@@ -18,7 +18,7 @@ cover_image: /media/web/50eee5_9b349bc142b64f66886a447747e9e7e9_mv2.webp
 
 <p>Et blême, quand</p>
 
-<p>Sonne l&#x27;heure,</p>
+<p>Sonne l'heure,</p>
 
 <p>Je me souviens</p>
 

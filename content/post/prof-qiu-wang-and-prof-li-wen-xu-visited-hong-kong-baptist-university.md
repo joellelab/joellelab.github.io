@@ -14,7 +14,6 @@ cover_image: /media/web/50eee5_4884691fa82e4229862728deae695130_mv2.webp
 
 <figure class="post-figure"><img src="/media/web/50eee5_4884691fa82e4229862728deae695130_mv2.webp" data-lightbox-src="/media/full/50eee5_4884691fa82e4229862728deae695130_mv2.webp" data-lightbox-caption="Prof. Qiu Wang and Prof. Li-Wen Xu Visited Hong Kong Baptist University" alt="Prof. Qiu Wang and Prof. Li-Wen Xu Visited Hong Kong Baptist University" loading="lazy" /></figure>
 
-<p>Professor. Qiu Wang gave us a talk entitled &quot;New Amination Methods for the Synthesis and Study of Important Nitrogen-Containing Molecules&quot;. And Professor. Li-Wen Xu gave us a talk on &quot;Catalytic Asymmetric Synthesis of Silicon-Stereogenic Organosilicon Compounds&quot;. We had learnt a lot from their excellent work!</p>
+<p>Professor. Qiu Wang gave us a talk entitled "New Amination Methods for the Synthesis and Study of Important Nitrogen-Containing Molecules". And Professor. Li-Wen Xu gave us a talk on "Catalytic Asymmetric Synthesis of Silicon-Stereogenic Organosilicon Compounds". We had learnt a lot from their excellent work!</p>
 
 <figure class="post-figure"><img src="/media/web/50eee5_84762d0eb8914b0d8d52d98ed1ff7e6c_mv2.webp" data-lightbox-src="/media/full/50eee5_84762d0eb8914b0d8d52d98ed1ff7e6c_mv2.webp" data-lightbox-caption="Prof. Qiu Wang and Prof. Li-Wen Xu Visited Hong Kong Baptist University" alt="Prof. Qiu Wang and Prof. Li-Wen Xu Visited Hong Kong Baptist University" loading="lazy" /></figure>
-

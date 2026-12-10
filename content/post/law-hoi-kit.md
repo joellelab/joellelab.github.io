@@ -10,12 +10,14 @@ summary: 'Education: 2025- Present BSc Chemistry in Imperial College London Rese
 cover_image: /media/web/50eee5_7ce3d58a49eb4fd199711f86d524b6e7_mv2.webp
 ---
 
+<figure class="post-figure"><img src="/media/web/50eee5_7ce3d58a49eb4fd199711f86d524b6e7_mv2.webp" data-lightbox-src="/media/full/50eee5_7ce3d58a49eb4fd199711f86d524b6e7_mv2.webp" data-lightbox-caption="LAW Hoi Kit" alt="LAW Hoi Kit" loading="lazy" /></figure>
+
 <p>Education:</p>
 
 <p>2025- Present BSc Chemistry in Imperial College London</p>
 
 <p>Research Experience:</p>
 
-<p>2026.08-present Summer Intern in Prof. Jun (Joelle) Wang&#x27;s lab</p>
+<p>2026.08-present Summer Intern in Prof. Jun (Joelle) Wang's lab</p>
 
 <p>Hong Kong Baptist University, Hong Kong</p>

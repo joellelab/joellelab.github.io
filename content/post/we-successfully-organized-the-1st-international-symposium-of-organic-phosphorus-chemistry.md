@@ -11,7 +11,7 @@ summary: On Dec. 4th and 5th, we successfully organized the 1st International Sy
 cover_image: /media/web/50eee5_dcd3a5ed56924489951bec250a6a3d43_mv2.webp
 ---
 
-<p>On Dec. 4th and 5th, we successfully organized the 1st International Symposium of Organic Phosphorus Chemistry in HKBU! We want to thank all the organizing committees and the student organizers for their hard work and creative welcoming! More Photos on<a href="https://isopc2026.github.io/gallery.html" target="_blank" rel="noopener noreferrer">Gallery | ISOPC 2026</a></p>
+<p>On Dec. 4th and 5th, we successfully organized the 1st International Symposium of Organic Phosphorus Chemistry in HKBU! We want to thank all the organizing committees and the student organizers for their hard work and creative welcoming! More Photos on <a href="https://isopc2026.github.io/gallery.html" target="_blank" rel="noopener noreferrer">Gallery | ISOPC 2026</a></p>
 
 <figure class="post-figure"><img src="/media/web/50eee5_dcd3a5ed56924489951bec250a6a3d43_mv2.webp" data-lightbox-src="/media/full/50eee5_dcd3a5ed56924489951bec250a6a3d43_mv2.webp" data-lightbox-caption="Joelle Group, Dec. 5th, 2026." alt="Joelle Group, Dec. 5th, 2026." loading="lazy" /><figcaption>Joelle Group, Dec. 5th, 2026.</figcaption></figure>
 

@@ -12,7 +12,7 @@ cover_image: /media/web/50eee5_f76915092a694597a80a2f42b87c1c2a_mv2.webp
 
 <p>Another year has past, our group achieved a lot of joy and successful publications.</p>
 
-<p>On Prof. Wang&#x27;s birthday, we want to thank her for her patient and kind help to all of us!</p>
+<p>On Prof. Wang's birthday, we want to thank her for her patient and kind help to all of us!</p>
 
 <figure class="post-figure"><img src="/media/web/50eee5_f76915092a694597a80a2f42b87c1c2a_mv2.webp" data-lightbox-src="/media/full/50eee5_f76915092a694597a80a2f42b87c1c2a_mv2.webp" data-lightbox-caption="2026.11.11" alt="2026.11.11" loading="lazy" /><figcaption>2026.11.11</figcaption></figure>
 

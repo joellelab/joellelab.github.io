@@ -8,6 +8,6 @@ summary: We wish all the teachers a very happy Teachers' Day!
 cover_image: /media/web/50eee5_f807d3545dc54c059cfd88305332d5f5_mv2.webp
 ---
 
-<p>We wish all the teachers a very happy Teachers&#x27; Day!</p>
+<p>We wish all the teachers a very happy Teachers' Day!</p>
 
 <figure class="post-figure"><img src="/media/web/50eee5_f807d3545dc54c059cfd88305332d5f5_mv2.webp" data-lightbox-src="/media/full/50eee5_f807d3545dc54c059cfd88305332d5f5_mv2.webp" data-lightbox-caption="2025 Teachers&#x27; Day" alt="2025 Teachers&#x27; Day" loading="lazy" /></figure>

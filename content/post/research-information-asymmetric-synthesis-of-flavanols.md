@@ -7,11 +7,13 @@ slug: 【research-information】asymmetric-synthesis-of-flavanols
 summary: Dr. Qingjing Yang and Dr. Wang Zihao reported in Sci.Adv. "Asymmetric synthesis
   of flavanols via Cu-catalyzed kinetic resolution of chromenes and their anti-inflammatory
   activity" The document was also pushed and reporte
+cover_image: /media/web/50eee5_ad1b0e6e1e674626973ce4647ffd7b40_mv2.webp
 ---
 
-<p>Dr. Qingjing Yang and Dr. Wang Zihao reported in Sci.Adv. &quot;Asymmetric synthesis of flavanols via Cu-catalyzed kinetic resolution of chromenes and their anti-inflammatory activity&quot; The document was also pushed and reported by the WeChat public account &quot;SixMol&quot;.</p>
+<p>Dr. Qingjing Yang and Dr. Wang Zihao reported in Sci.Adv. "Asymmetric synthesis of flavanols via Cu-catalyzed kinetic resolution of chromenes and their anti-inflammatory activity" The document was also pushed and reported by the WeChat public account "SixMol".</p>
 
 <p>Click to open the original link:</p>
 
 <p><a href="https://mp.weixin.qq.com/s/VhBCEqqZfB_q3quERwv3aA" target="_blank" rel="noopener noreferrer">https://mp.weixin.qq.com/s/VhBCEqqZfB_q3quERwv3aA</a></p>
 
+<figure class="post-figure"><img src="/media/web/50eee5_ad1b0e6e1e674626973ce4647ffd7b40_mv2.webp" data-lightbox-src="/media/full/50eee5_ad1b0e6e1e674626973ce4647ffd7b40_mv2.webp" data-lightbox-caption="Asymmetric synthesis of flavanols via Cu-catalyzed kinetic resolution of chromenes" alt="Asymmetric synthesis of flavanols via Cu-catalyzed kinetic resolution of chromenes" loading="lazy" /></figure>
