@@ -7,10 +7,10 @@ slug: dr-jiang-pengying
 summary: 'Education: 1. 2014.09-2018.06, Sichuan University, Bachelor degree, pharmacy
   major 2. 2018.09-2019.09, Harbin Institute of Technology & Southern University of
   Science and Technology, Master degree, Chemical engineering m'
-cover_image: /media/web/50eee5_97717d78e7334e1ab4bac173de02b208_mv2.webp
+cover_image: /media/team/web/50eee5_97717d78e7334e1ab4bac173de02b208_mv2.webp
 ---
 
-<figure class="post-figure"><img src="/media/web/50eee5_97717d78e7334e1ab4bac173de02b208_mv2.webp" data-lightbox-src="/media/full/50eee5_97717d78e7334e1ab4bac173de02b208_mv2.webp" data-lightbox-caption="Dr. Jiang Pengying" alt="Dr. Jiang Pengying" loading="lazy" /></figure>
+<figure class="post-figure"><img src="/media/team/web/50eee5_97717d78e7334e1ab4bac173de02b208_mv2.webp" data-lightbox-src="/media/team/full/50eee5_97717d78e7334e1ab4bac173de02b208_mv2.webp" data-lightbox-caption="Dr. Jiang Pengying" alt="Dr. Jiang Pengying" loading="lazy" /></figure>
 
 <p><strong>Education:</strong></p>
 

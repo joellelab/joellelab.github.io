@@ -8,9 +8,9 @@ slug: 【research-information】pyrimidyl-ethers-replace-pivalates-in-asymmetric
 summary: Research Assistant Professor Li Mingliang published his work on "Pyrimidyl
   ethers replace pivalates in asymmetric enolate arylation" in CCS Chem, and was highlighted
   by synfact.
-cover_image: /media/web/pub_42_toc.webp
+cover_image: /media/publications/web/pub_42_toc.webp
 ---
 
 <p>Research Assistant Professor Li Mingliang published his work on "Pyrimidyl ethers replace pivalates in asymmetric enolate arylation" in CCS Chem, and was highlighted by synfact.</p>
 
-<figure class="post-figure"><img src="/media/web/pub_42_toc.webp" data-lightbox-src="/media/full/pub_42_toc.webp" data-lightbox-caption="Pyrimidyl ethers replace pivalates in asymmetric enolate arylation" alt="Pyrimidyl ethers replace pivalates in asymmetric enolate arylation" loading="lazy" /></figure>
+<figure class="post-figure"><img src="/media/publications/web/pub_42_toc.webp" data-lightbox-src="/media/publications/full/pub_42_toc.webp" data-lightbox-caption="Pyrimidyl ethers replace pivalates in asymmetric enolate arylation" alt="Pyrimidyl ethers replace pivalates in asymmetric enolate arylation" loading="lazy" /></figure>

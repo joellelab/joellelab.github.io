@@ -7,10 +7,10 @@ slug: zhang-jie
 summary: 'Academic/Professional Qualifications: 2014.8 – 2018.12 Ph.D., The Chinese
   University of Hong Kong (CUHK), Chemistry ( Prof. Xie Zuowei ) 2011.9 – 2014.7 Master
   degree., Lanzhou University, working as an exchange student'
-cover_image: /media/web/50eee5_ffe44495e1f84bc684b752634ad95ca1_mv2.webp
+cover_image: /media/team/web/50eee5_ffe44495e1f84bc684b752634ad95ca1_mv2.webp
 ---
 
-<figure class="post-figure"><img src="/media/web/50eee5_ffe44495e1f84bc684b752634ad95ca1_mv2.webp" data-lightbox-src="/media/full/50eee5_ffe44495e1f84bc684b752634ad95ca1_mv2.webp" data-lightbox-caption="Dr. Zhang Jie" alt="Dr. Zhang Jie" loading="lazy" /><figcaption>Dr. Zhang Jie</figcaption></figure>
+<figure class="post-figure"><img src="/media/team/web/50eee5_ffe44495e1f84bc684b752634ad95ca1_mv2.webp" data-lightbox-src="/media/team/full/50eee5_ffe44495e1f84bc684b752634ad95ca1_mv2.webp" data-lightbox-caption="Dr. Zhang Jie" alt="Dr. Zhang Jie" loading="lazy" /><figcaption>Dr. Zhang Jie</figcaption></figure>
 
 <p>Academic/Professional Qualifications:</p>
 

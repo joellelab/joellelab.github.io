@@ -7,10 +7,10 @@ slug: li-xinhan
 summary: Education 2021.09-2024.07 M.S. of Organic Chemistry in Yunnan Minzu University
   ( Prof. Baomin Fan and Dr. Jianbin Xu ). 2017.09-2021.07 B.S. of Chemistry in Yunnan
   Minzu University. Work Experience 2024.07-Present Resear
-cover_image: /media/web/50eee5_cd84a33a663b464a95c8b676fcf47a83_mv2.webp
+cover_image: /media/team/web/50eee5_cd84a33a663b464a95c8b676fcf47a83_mv2.webp
 ---
 
-<figure class="post-figure"><img src="/media/web/50eee5_cd84a33a663b464a95c8b676fcf47a83_mv2.webp" data-lightbox-src="/media/full/50eee5_cd84a33a663b464a95c8b676fcf47a83_mv2.webp" data-lightbox-caption="Li Xinhan" alt="Li Xinhan" loading="lazy" /></figure>
+<figure class="post-figure"><img src="/media/team/web/50eee5_cd84a33a663b464a95c8b676fcf47a83_mv2.webp" data-lightbox-src="/media/team/full/50eee5_cd84a33a663b464a95c8b676fcf47a83_mv2.webp" data-lightbox-caption="Li Xinhan" alt="Li Xinhan" loading="lazy" /></figure>
 
 <p><strong>Education</strong></p>
 

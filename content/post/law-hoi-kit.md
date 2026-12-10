@@ -7,10 +7,10 @@ slug: law-hoi-kit
 summary: 'Education: 2025- Present BSc Chemistry in Imperial College London Research
   Experience: 2026.08-present Summer Intern in Prof. Jun (Joelle) Wang''s lab Hong
   Kong Baptist University, Hong Kong'
-cover_image: /media/web/50eee5_7ce3d58a49eb4fd199711f86d524b6e7_mv2.webp
+cover_image: /media/team/web/50eee5_7ce3d58a49eb4fd199711f86d524b6e7_mv2.webp
 ---
 
-<figure class="post-figure"><img src="/media/web/50eee5_7ce3d58a49eb4fd199711f86d524b6e7_mv2.webp" data-lightbox-src="/media/full/50eee5_7ce3d58a49eb4fd199711f86d524b6e7_mv2.webp" data-lightbox-caption="LAW Hoi Kit" alt="LAW Hoi Kit" loading="lazy" /></figure>
+<figure class="post-figure"><img src="/media/team/web/50eee5_7ce3d58a49eb4fd199711f86d524b6e7_mv2.webp" data-lightbox-src="/media/team/full/50eee5_7ce3d58a49eb4fd199711f86d524b6e7_mv2.webp" data-lightbox-caption="LAW Hoi Kit" alt="LAW Hoi Kit" loading="lazy" /></figure>
 
 <p>Education:</p>
 

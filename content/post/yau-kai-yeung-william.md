@@ -7,10 +7,10 @@ slug: yau-kai-yeung-william
 summary: 'Education: 2022.09 - 2026.07: B.Sc. in Chemistry, Nankai University, Tianjin,
   China. (Prof. Xiao-Chen Wang) Research experience: 2025.08 - 2026.01: Intern, Scripps
   Research, La Jolla, CA, U.S. (Prof. Jin-Quan Yu) 2026.10'
-cover_image: /media/web/50eee5_c7170fb570b048e4926f1d2d94b401aa_mv2.webp
+cover_image: /media/team/web/50eee5_c7170fb570b048e4926f1d2d94b401aa_mv2.webp
 ---
 
-<figure class="post-figure"><img src="/media/web/50eee5_c7170fb570b048e4926f1d2d94b401aa_mv2.webp" data-lightbox-src="/media/full/50eee5_c7170fb570b048e4926f1d2d94b401aa_mv2.webp" data-lightbox-caption="YAU Kai Yeung (William)" alt="YAU Kai Yeung (William)" loading="lazy" /></figure>
+<figure class="post-figure"><img src="/media/team/web/50eee5_c7170fb570b048e4926f1d2d94b401aa_mv2.webp" data-lightbox-src="/media/team/full/50eee5_c7170fb570b048e4926f1d2d94b401aa_mv2.webp" data-lightbox-caption="YAU Kai Yeung (William)" alt="YAU Kai Yeung (William)" loading="lazy" /></figure>
 
 <p>Education:</p>
 

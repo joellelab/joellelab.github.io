@@ -7,10 +7,10 @@ slug: lu-zhiwu
 summary: Education Background： 2021.07–2024.07 College of Chemistry and Molecular
   Sciences, Wuhan University; (Sauvage Center for Molecular Sciences, Engineering
   Research Center of Organosilicon Compounds & Materials, Ministry of
-cover_image: /media/web/50eee5_81af5411092b43948cb8215f38e6f086_mv2.webp
+cover_image: /media/posts/web/50eee5_81af5411092b43948cb8215f38e6f086_mv2.webp
 ---
 
-<figure class="post-figure"><img src="/media/web/50eee5_81af5411092b43948cb8215f38e6f086_mv2.webp" data-lightbox-src="/media/full/50eee5_81af5411092b43948cb8215f38e6f086_mv2.webp" data-lightbox-caption="Prof. Lu Zhiwu" alt="Prof. Lu Zhiwu" loading="lazy" /><figcaption>Prof. Lu Zhiwu</figcaption></figure>
+<figure class="post-figure"><img src="/media/posts/web/50eee5_81af5411092b43948cb8215f38e6f086_mv2.webp" data-lightbox-src="/media/posts/full/50eee5_81af5411092b43948cb8215f38e6f086_mv2.webp" data-lightbox-caption="Prof. Lu Zhiwu" alt="Prof. Lu Zhiwu" loading="lazy" /><figcaption>Prof. Lu Zhiwu</figcaption></figure>
 
 <p>Education Background：</p>
 

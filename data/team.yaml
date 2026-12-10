@@ -2,7 +2,7 @@ pi:
   heading: Project Supervisor
   subheading: Principle Investigator
   name: Jun (Joelle) Wang
-  photo: /media/web/50eee5_35a486d94eb0489494113edd26c30494_mv2.webp
+  photo: /media/team/web/50eee5_35a486d94eb0489494113edd26c30494_mv2.webp
   crop_w: "100.00%"
   crop_h: "153.56%"
   crop_x: "0.00%"
@@ -24,7 +24,7 @@ pi:
 members:
   - name: Dr. ZHANG Jie
     role: Research Assistant Professor
-    photo: /media/web/50eee5_ffe44495e1f84bc684b752634ad95ca1_mv2.webp
+    photo: /media/team/web/50eee5_ffe44495e1f84bc684b752634ad95ca1_mv2.webp
     crop_w: "100.00%"
     crop_h: "153.49%"
     crop_x: "0.00%"
@@ -32,7 +32,7 @@ members:
     link: /post/zhang-jie/
   - name: Dr. LIAO Jia-Yu
     role: Research Assistant Professor
-    photo: /media/web/50eee5_18360b0c4628438a9db2184d6d6ce769_mv2.webp
+    photo: /media/team/web/50eee5_18360b0c4628438a9db2184d6d6ce769_mv2.webp
     crop_w: "100.00%"
     crop_h: "137.32%"
     crop_x: "0.00%"
@@ -40,7 +40,7 @@ members:
     link: /post/jia-yu-liao/
   - name: Dr. ZHOU Jian
     role: Jockey Club Stem-Postdoctoral Fellowship
-    photo: /media/web/50eee5_fcca7a48d6874d7c9bd501268810a80a_mv2.webp
+    photo: /media/team/web/50eee5_fcca7a48d6874d7c9bd501268810a80a_mv2.webp
     crop_w: "421.82%"
     crop_h: "340.43%"
     crop_x: "-142.60%"
@@ -48,7 +48,7 @@ members:
     link: /post/dr-zhou-jian/
   - name: Dr. JIANG Pengying
     role: Hong Kong Scholar Postdoctoral fellowship
-    photo: /media/web/50eee5_97717d78e7334e1ab4bac173de02b208_mv2.webp
+    photo: /media/team/web/50eee5_97717d78e7334e1ab4bac173de02b208_mv2.webp
     crop_w: "100.00%"
     crop_h: "126.00%"
     crop_x: "0.00%"
@@ -56,7 +56,7 @@ members:
     link: /post/dr-jiang-pengying/
   - name: Dr. PAN Bendu
     role: Postdoc
-    photo: /media/web/50eee5_75f6c79ee830412cbd3d11635866b515_mv2.webp
+    photo: /media/team/web/50eee5_75f6c79ee830412cbd3d11635866b515_mv2.webp
     crop_w: "100.00%"
     crop_h: "103.93%"
     crop_x: "0.00%"
@@ -64,7 +64,7 @@ members:
     link: /post/dr-pan-bendu/
   - name: Dr. WEI Yuanlin
     role: Postdoc
-    photo: /media/web/50eee5_269820b5ead04235964b1d212b6174a5_mv2.webp
+    photo: /media/team/web/50eee5_269820b5ead04235964b1d212b6174a5_mv2.webp
     crop_w: "103.28%"
     crop_h: "100.00%"
     crop_x: "-1.70%"
@@ -72,7 +72,7 @@ members:
     link: /post/dr-wei-yuanlin/
   - name: Dr. ZHANG Shanshan
     role: Postdoc
-    photo: /media/web/50eee5_3ad2b29040384fbf8354947f0af8d08a_mv2.webp
+    photo: /media/team/web/50eee5_3ad2b29040384fbf8354947f0af8d08a_mv2.webp
     crop_w: "100.00%"
     crop_h: "126.61%"
     crop_x: "0.00%"
@@ -80,7 +80,7 @@ members:
     link: /post/zhang-shanshan/
   - name: Dr. LUO Shihui
     role: Postdoc
-    photo: /media/web/50eee5_56a927c2bad14d4597d8b3c5c5fc22ed_mv2.webp
+    photo: /media/team/web/50eee5_56a927c2bad14d4597d8b3c5c5fc22ed_mv2.webp
     crop_w: "115.73%"
     crop_h: "100.00%"
     crop_x: "-7.96%"
@@ -88,7 +88,7 @@ members:
     link: /post/luo-shihui/
   - name: ZHU Haimeng
     role: Ph.D Student
-    photo: /media/web/50eee5_51dd68c77c624bfe8c32a00a138286b2_mv2.webp
+    photo: /media/team/web/50eee5_51dd68c77c624bfe8c32a00a138286b2_mv2.webp
     crop_w: "134.56%"
     crop_h: "183.76%"
     crop_x: "-10.69%"
@@ -96,7 +96,7 @@ members:
     link: /post/zhu-haimeng/
   - name: TAO Sichen
     role: Ph.D Student
-    photo: /media/web/50eee5_c8e56566677f4906a930956106506cb2_mv2.webp
+    photo: /media/team/web/50eee5_c8e56566677f4906a930956106506cb2_mv2.webp
     crop_w: "102.57%"
     crop_h: "100.00%"
     crop_x: "-2.57%"
@@ -104,7 +104,7 @@ members:
     link: /post/tao-sichen/
   - name: LI Xinhan
     role: PhD student
-    photo: /media/web/50eee5_cd84a33a663b464a95c8b676fcf47a83_mv2.webp
+    photo: /media/team/web/50eee5_cd84a33a663b464a95c8b676fcf47a83_mv2.webp
     crop_w: "100.00%"
     crop_h: "143.31%"
     crop_x: "0.00%"
@@ -112,7 +112,7 @@ members:
     link: /post/li-xinhan/
   - name: WANG Lewen
     role: PhD student
-    photo: /media/web/50eee5_e4283e2e871f451c842a9b46aea8691b_mv2.webp
+    photo: /media/team/web/50eee5_e4283e2e871f451c842a9b46aea8691b_mv2.webp
     crop_w: "100.00%"
     crop_h: "102.53%"
     crop_x: "0.00%"
@@ -120,7 +120,7 @@ members:
     link: /post/wang-lewen/
   - name: YUAN Xinzhu
     role: PhD Student
-    photo: /media/web/50eee5_578742f3896a4125b631cfff491dd193_mv2.webp
+    photo: /media/team/web/50eee5_578742f3896a4125b631cfff491dd193_mv2.webp
     crop_w: "100.00%"
     crop_h: "122.37%"
     crop_x: "0.00%"
@@ -128,7 +128,7 @@ members:
     link: /post/yuan-xinzhu/
   - name: WANG Yuxuan
     role: MPhil Student
-    photo: /media/web/50eee5_a425f417fd374286958b6878dd1fc1c9_mv2.webp
+    photo: /media/team/web/50eee5_a425f417fd374286958b6878dd1fc1c9_mv2.webp
     crop_w: "144.14%"
     crop_h: "196.66%"
     crop_x: "-34.23%"
@@ -136,7 +136,7 @@ members:
     link: /post/wang-yuxuan/
   - name: YAU Kai Yeung William
     role: Visiting Student
-    photo: /media/web/50eee5_c7170fb570b048e4926f1d2d94b401aa_mv2.webp
+    photo: /media/team/web/50eee5_c7170fb570b048e4926f1d2d94b401aa_mv2.webp
     crop_w: "100.00%"
     crop_h: "136.65%"
     crop_x: "0.00%"

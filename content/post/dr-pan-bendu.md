@@ -7,10 +7,10 @@ slug: dr-pan-bendu
 summary: 'Academic/Professional Qualifications : 2021.9 – 2025.6 Sun Yat-sen University,
   Ph. D. , Organic Chemistry Major (Prof. Qiu Liqin) 2018.9 – 2021.6 Sun Yat-sen University,
   Master degree , Organic Chemistry Major (Prof. Qiu'
-cover_image: /media/web/50eee5_75f6c79ee830412cbd3d11635866b515_mv2.webp
+cover_image: /media/team/web/50eee5_75f6c79ee830412cbd3d11635866b515_mv2.webp
 ---
 
-<figure class="post-figure"><img src="/media/web/50eee5_75f6c79ee830412cbd3d11635866b515_mv2.webp" data-lightbox-src="/media/full/50eee5_75f6c79ee830412cbd3d11635866b515_mv2.webp" data-lightbox-caption="Dr. PAN Bendu" alt="Dr. PAN Bendu" loading="lazy" /></figure>
+<figure class="post-figure"><img src="/media/team/web/50eee5_75f6c79ee830412cbd3d11635866b515_mv2.webp" data-lightbox-src="/media/team/full/50eee5_75f6c79ee830412cbd3d11635866b515_mv2.webp" data-lightbox-caption="Dr. PAN Bendu" alt="Dr. PAN Bendu" loading="lazy" /></figure>
 
 <p><strong>Academic/Professional Qualifications:</strong></p>
 

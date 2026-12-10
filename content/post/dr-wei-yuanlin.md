@@ -7,10 +7,10 @@ slug: dr-wei-yuanlin
 summary: Education 2022.9-2025.7 Sun Yat-sen University Ph.D. in Pharmacy l Integrated
   Master-Ph.D. Program in Prof. Liang Hong research group. 2020.9-2022.7 Sun Yat-sen
   University M.Sc . in Medicinal Chemistry 2016.9-2020.7 Beij
-cover_image: /media/web/50eee5_269820b5ead04235964b1d212b6174a5_mv2.webp
+cover_image: /media/team/web/50eee5_269820b5ead04235964b1d212b6174a5_mv2.webp
 ---
 
-<figure class="post-figure"><img src="/media/web/50eee5_269820b5ead04235964b1d212b6174a5_mv2.webp" data-lightbox-src="/media/full/50eee5_269820b5ead04235964b1d212b6174a5_mv2.webp" data-lightbox-caption="Dr. WEI Yuanlin" alt="Dr. WEI Yuanlin" loading="lazy" /></figure>
+<figure class="post-figure"><img src="/media/team/web/50eee5_269820b5ead04235964b1d212b6174a5_mv2.webp" data-lightbox-src="/media/team/full/50eee5_269820b5ead04235964b1d212b6174a5_mv2.webp" data-lightbox-caption="Dr. WEI Yuanlin" alt="Dr. WEI Yuanlin" loading="lazy" /></figure>
 
 <p><strong>Education</strong></p>
 

@@ -7,10 +7,10 @@ slug: dr-yang-zhiping
 summary: 'Education Ph.D. Candidate School of Chemistry and Chemical Engineering,
   Harbin Institute of Technology, (Joint Southern University of Science and Technology),
   2018.9-2022.7 (supervisor: Prof. Jun Wang ) Visiting student'
-cover_image: /media/web/50eee5_6095d795786545b68d28d7123f37bdd5_mv2.webp
+cover_image: /media/team/web/50eee5_6095d795786545b68d28d7123f37bdd5_mv2.webp
 ---
 
-<figure class="post-figure"><img src="/media/web/50eee5_6095d795786545b68d28d7123f37bdd5_mv2.webp" data-lightbox-src="/media/full/50eee5_6095d795786545b68d28d7123f37bdd5_mv2.webp" data-lightbox-caption="Dr. Yang Zhiping" alt="Dr. Yang Zhiping" loading="lazy" /></figure>
+<figure class="post-figure"><img src="/media/team/web/50eee5_6095d795786545b68d28d7123f37bdd5_mv2.webp" data-lightbox-src="/media/team/full/50eee5_6095d795786545b68d28d7123f37bdd5_mv2.webp" data-lightbox-caption="Dr. Yang Zhiping" alt="Dr. Yang Zhiping" loading="lazy" /></figure>
 
 <p>Education</p>
 

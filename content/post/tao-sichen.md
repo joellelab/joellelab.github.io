@@ -7,10 +7,10 @@ slug: tao-sichen
 summary: education 2021.09-2024.07 M.E. of Chemical Engineering and Technology in
   Tianjin University Of Technology ( Prof. Tie Wang and Dr. Yanlong Zheng ). 2016.09-2020.07
   B.E. of Applied Chemistry in Beijing Technology and Busi
-cover_image: /media/web/50eee5_c8e56566677f4906a930956106506cb2_mv2.webp
+cover_image: /media/team/web/50eee5_c8e56566677f4906a930956106506cb2_mv2.webp
 ---
 
-<figure class="post-figure"><img src="/media/web/50eee5_c8e56566677f4906a930956106506cb2_mv2.webp" data-lightbox-src="/media/full/50eee5_c8e56566677f4906a930956106506cb2_mv2.webp" data-lightbox-caption="Tao Sichen" alt="Tao Sichen" loading="lazy" /></figure>
+<figure class="post-figure"><img src="/media/team/web/50eee5_c8e56566677f4906a930956106506cb2_mv2.webp" data-lightbox-src="/media/team/full/50eee5_c8e56566677f4906a930956106506cb2_mv2.webp" data-lightbox-caption="Tao Sichen" alt="Tao Sichen" loading="lazy" /></figure>
 
 <p><strong>education</strong></p>
 

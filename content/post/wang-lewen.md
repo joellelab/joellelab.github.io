@@ -7,10 +7,10 @@ slug: wang-lewen
 summary: Education 2020.09-2022.06 Master of Engineering in Materials and Chemical
   Engineering, Sun Yat-sen University (Prof. Yecheng ZHOU) 2016.09-2020.06 Bachelor
   of Engineering in Polymer Materials and Engineering, Beijing Uni
-cover_image: /media/web/50eee5_e4283e2e871f451c842a9b46aea8691b_mv2.webp
+cover_image: /media/team/web/50eee5_e4283e2e871f451c842a9b46aea8691b_mv2.webp
 ---
 
-<figure class="post-figure"><img src="/media/web/50eee5_e4283e2e871f451c842a9b46aea8691b_mv2.webp" data-lightbox-src="/media/full/50eee5_e4283e2e871f451c842a9b46aea8691b_mv2.webp" data-lightbox-caption="Wang Lewen" alt="Wang Lewen" loading="lazy" /><figcaption>Wang Lewen</figcaption></figure>
+<figure class="post-figure"><img src="/media/team/web/50eee5_e4283e2e871f451c842a9b46aea8691b_mv2.webp" data-lightbox-src="/media/team/full/50eee5_e4283e2e871f451c842a9b46aea8691b_mv2.webp" data-lightbox-caption="Wang Lewen" alt="Wang Lewen" loading="lazy" /><figcaption>Wang Lewen</figcaption></figure>
 
 <p>Education</p>
 

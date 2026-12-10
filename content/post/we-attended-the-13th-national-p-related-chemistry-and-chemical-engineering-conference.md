@@ -8,12 +8,12 @@ slug: we-attended-the-13th-national-p-related-chemistry-and-chemical-engineering
 summary: From Nov. 8th to Nov. 10th, our group members and Professor. Wang attended
   the 13th National Symposium on Phosphorus Chemistry and Chemical Engineering of
   the Chinese Chemical Society in Changsha, Hunan Province, China.
-cover_image: /media/web/50eee5_ef0a6bd1d7e94b33802dc85ae3c8e340_mv2.webp
+cover_image: /media/events/web/50eee5_ef0a6bd1d7e94b33802dc85ae3c8e340_mv2.webp
 ---
 
 <p>From Nov. 8th to Nov. 10th, our group members and Professor. Wang attended the 13th National Symposium on Phosphorus Chemistry and Chemical Engineering of the Chinese Chemical Society in Changsha, Hunan Province, China. We learnt a lot of wonderful knowledge about phosphorus chemistry and appreciated many novel reactions developed by excellent groups in China.</p>
 
-<figure class="post-figure"><img src="/media/web/50eee5_ef0a6bd1d7e94b33802dc85ae3c8e340_mv2.webp" data-lightbox-src="/media/full/50eee5_ef0a6bd1d7e94b33802dc85ae3c8e340_mv2.webp" data-lightbox-caption="We attended the 13th National Symposium on Phosphorus Chemistry and Chemical Engineering of the Chinese Chemical Society in Changsha" alt="We attended the 13th National Symposium on Phosphorus Chemistry and Chemical Engineering of the Chinese Chemical Society in Changsha" loading="lazy" /></figure>
+<figure class="post-figure"><img src="/media/events/web/50eee5_ef0a6bd1d7e94b33802dc85ae3c8e340_mv2.webp" data-lightbox-src="/media/events/full/50eee5_ef0a6bd1d7e94b33802dc85ae3c8e340_mv2.webp" data-lightbox-caption="We attended the 13th National Symposium on Phosphorus Chemistry and Chemical Engineering of the Chinese Chemical Society in Changsha" alt="We attended the 13th National Symposium on Phosphorus Chemistry and Chemical Engineering of the Chinese Chemical Society in Changsha" loading="lazy" /></figure>
 
 <p>Group photo in Changsha.</p>
 
@@ -23,4 +23,4 @@ cover_image: /media/web/50eee5_ef0a6bd1d7e94b33802dc85ae3c8e340_mv2.webp
 
 <p>Happy hours in Changsha!</p>
 
-<figure class="post-figure"><img src="/media/web/50eee5_ca5106102e334804888143f458c00337_mv2.webp" data-lightbox-src="/media/full/50eee5_ca5106102e334804888143f458c00337_mv2.webp" data-lightbox-caption="We attended the 13th National Symposium on Phosphorus Chemistry and Chemical Engineering of the Chinese Chemical Society in Changsha" alt="We attended the 13th National Symposium on Phosphorus Chemistry and Chemical Engineering of the Chinese Chemical Society in Changsha" loading="lazy" /></figure>
+<figure class="post-figure"><img src="/media/events/web/50eee5_ca5106102e334804888143f458c00337_mv2.webp" data-lightbox-src="/media/events/full/50eee5_ca5106102e334804888143f458c00337_mv2.webp" data-lightbox-caption="We attended the 13th National Symposium on Phosphorus Chemistry and Chemical Engineering of the Chinese Chemical Society in Changsha" alt="We attended the 13th National Symposium on Phosphorus Chemistry and Chemical Engineering of the Chinese Chemical Society in Changsha" loading="lazy" /></figure>

@@ -7,10 +7,10 @@ slug: jia-yu-liao
 summary: Educational Background B.S., Zhejiang University Ph.D., National University
   of Singapore Postdoctoral, National University of Singapore Employment 2026.01-present
   Research Assistant Professor, Department of Chemistry, Ho
-cover_image: /media/web/50eee5_18360b0c4628438a9db2184d6d6ce769_mv2.webp
+cover_image: /media/team/web/50eee5_18360b0c4628438a9db2184d6d6ce769_mv2.webp
 ---
 
-<figure class="post-figure"><img src="/media/web/50eee5_18360b0c4628438a9db2184d6d6ce769_mv2.webp" data-lightbox-src="/media/full/50eee5_18360b0c4628438a9db2184d6d6ce769_mv2.webp" data-lightbox-caption="Dr. Liao Jia-Yu" alt="Dr. Liao Jia-Yu" loading="lazy" /><figcaption>Dr. Liao Jia-Yu</figcaption></figure>
+<figure class="post-figure"><img src="/media/team/web/50eee5_18360b0c4628438a9db2184d6d6ce769_mv2.webp" data-lightbox-src="/media/team/full/50eee5_18360b0c4628438a9db2184d6d6ce769_mv2.webp" data-lightbox-caption="Dr. Liao Jia-Yu" alt="Dr. Liao Jia-Yu" loading="lazy" /><figcaption>Dr. Liao Jia-Yu</figcaption></figure>
 
 <p>Educational Background</p>
 

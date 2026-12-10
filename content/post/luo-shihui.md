@@ -7,10 +7,10 @@ slug: luo-shihui
 summary: 'Education 2015.09 – 2019.06 Bachelor degree in Chemistry in Southern University
   of Science and Technology. (Shenzhen, China) Supervisor: Prof. Wang Jun / Prof.
   Tan Bin 2017.06 – 2017.09 Visiting student in Nanyang Techno'
-cover_image: /media/web/50eee5_56a927c2bad14d4597d8b3c5c5fc22ed_mv2.webp
+cover_image: /media/team/web/50eee5_56a927c2bad14d4597d8b3c5c5fc22ed_mv2.webp
 ---
 
-<figure class="post-figure"><img src="/media/web/50eee5_56a927c2bad14d4597d8b3c5c5fc22ed_mv2.webp" data-lightbox-src="/media/full/50eee5_56a927c2bad14d4597d8b3c5c5fc22ed_mv2.webp" data-lightbox-caption="Luo Shihui" alt="Luo Shihui" loading="lazy" /></figure>
+<figure class="post-figure"><img src="/media/team/web/50eee5_56a927c2bad14d4597d8b3c5c5fc22ed_mv2.webp" data-lightbox-src="/media/team/full/50eee5_56a927c2bad14d4597d8b3c5c5fc22ed_mv2.webp" data-lightbox-caption="Luo Shihui" alt="Luo Shihui" loading="lazy" /></figure>
 
 <p>Education</p>
 

@@ -2,19 +2,19 @@ hero:
   title: Joelle's Lab
   subtitle: Prof. Jun (Joelle) Wang Research Group · Department of Chemistry, Hong
     Kong Baptist University
-  image: /media/web/50eee5_38ad6a4254694d0c84d402c12a9ce43b_mv2.webp
-  image_full: /media/full/50eee5_38ad6a4254694d0c84d402c12a9ce43b_mv2.webp
+  image: /media/home/web/50eee5_38ad6a4254694d0c84d402c12a9ce43b_mv2.webp
+  image_full: /media/home/full/50eee5_38ad6a4254694d0c84d402c12a9ce43b_mv2.webp
   cta_label: Meet the Team
   cta_link: /team/
 research_areas:
 - title: Asymmetric Catalysis
-  link: /research/#asymmetric-catalysis
+  link: /research/
 - title: Synthetic Methodology
-  link: /research/#synthetic-methodology
+  link: /research/
 - title: Chinese Medicine
-  link: /research/#chinese-medicine
+  link: /research/
 - title: Cosmeceuticals
-  link: /research/#cosmeceuticals
+  link: /research/
 latest_publications:
 - title: Enantiodivergent Synthesis of anti-inflammatory 2-phosphoryl-chromanones
     via Catalyst-State-Controlled Asymmetric Hydrophosphinylation.
@@ -22,16 +22,16 @@ latest_publications:
     Lu, Jiangtao Cheng, Jie Zhang,* Zihao Wang,* Jun (Joelle) Wang.*
   journal: 'CCS. Chem. 2026, Just Accepted. DOI: 10.31635/ccschem.026.202608330. (<span class="pub-highlight">highlighted by <a class="pub-inline-link" href="https://mp.weixin.qq.com/s/4wBTQ4q_LY_l8l6kn8p1Ew" target="_blank" rel="noopener noreferrer">CCS Wechat official account</a></span>)'
   link: https://www.chinesechemsoc.org/doi/10.31635/ccschem.026.202608330
-  image: /media/web/50eee5_0d4dcd1b850a420da07ef3d2e7722a94_mv2.webp
-  image_full: /media/full/50eee5_0d4dcd1b850a420da07ef3d2e7722a94_mv2.webp
+  image: /media/publications/web/50eee5_0d4dcd1b850a420da07ef3d2e7722a94_mv2.webp
+  image_full: /media/publications/full/50eee5_0d4dcd1b850a420da07ef3d2e7722a94_mv2.webp
 - title: Nickel-Catalyzed Asymmetric C(sp<sup>2</sup>)–P Coupling for the Direct Synthesis
     of the PMOP Atropisomeric Phosphine Ligand.
   authors: Bendu Pan,† Mingliang Li,† Zhiping Yang,* Jun (Joelle) Wang.* († Contributed
     Equally)
   journal: 'Org. Lett. 2026, DOI: 10.1021/acs.orglett.6c03015.'
   link: https://doi.org/10.1021/acs.orglett.6c03015
-  image: /media/web/50eee5_815c26f04aca4e6fbe9f4224d5d497bd_mv2.webp
-  image_full: /media/full/50eee5_815c26f04aca4e6fbe9f4224d5d497bd_mv2.webp
+  image: /media/publications/web/50eee5_815c26f04aca4e6fbe9f4224d5d497bd_mv2.webp
+  image_full: /media/publications/full/50eee5_815c26f04aca4e6fbe9f4224d5d497bd_mv2.webp
 - title: Hydrogen-Bond Enabled Phosphite Based Intrinsic Flame-Retardant Solid-Solid
     Phase Change Materials Using Catalyst/Solvent-Free Multi-Component Reaction for
     Battery Thermal Managements.
@@ -39,15 +39,15 @@ latest_publications:
     Lin Huang, Jiateng Zhao, Junbing Xiao,* Xiaoxing Zhong, Jun (Joelle) Wang.*
   journal: Adv. Sci. 2026, 13, e77157.
   link: https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.77157
-  image: /media/web/50eee5_5d1e2251fef44d6597cc0ac2e09a8502_mv2.webp
-  image_full: /media/full/50eee5_5d1e2251fef44d6597cc0ac2e09a8502_mv2.webp
+  image: /media/publications/web/50eee5_5d1e2251fef44d6597cc0ac2e09a8502_mv2.webp
+  image_full: /media/publications/full/50eee5_5d1e2251fef44d6597cc0ac2e09a8502_mv2.webp
 - title: Recent applications of axially chiral skeletons in asymmetric catalysis.
   authors: Peng-Ying Jiang, San Wu, Shao-Hua Xiang, Pengquan Chen, Jun (Joelle) Wang,*
     Bin Tan.*
   journal: Chem. 2026, 12, 103187.
   link: https://www.sciencedirect.com/science/article/abs/pii/S2451929426002536
-  image: /media/web/50eee5_75b7998d9c714b87a7324b2f9b33adf5_mv2.webp
-  image_full: /media/full/50eee5_75b7998d9c714b87a7324b2f9b33adf5_mv2.webp
+  image: /media/publications/web/50eee5_75b7998d9c714b87a7324b2f9b33adf5_mv2.webp
+  image_full: /media/publications/full/50eee5_75b7998d9c714b87a7324b2f9b33adf5_mv2.webp
 news_highlights:
 - number: '1'
   date: Dec. 5th, 2026
@@ -67,31 +67,31 @@ featured_news:
   title: 1st International Symposium of Organic Phosphorus Chemistry was successfully
     held in HKBU!
   link: /post/1st-international-symposium-of-organic-phosphorus-chemistry-was-successfully-held-in-hkbu-1/
-  image: /media/web/50eee5_5abe46c255b249c19b0eea15ab893dd8_mv2.webp
+  image: /media/news/web/50eee5_5abe46c255b249c19b0eea15ab893dd8_mv2.webp
 event_highlights:
-- image: /media/web/50eee5_8718075caf1a4f04b4154ebf38463f61_mv2.webp
+- image: /media/events/web/50eee5_8718075caf1a4f04b4154ebf38463f61_mv2.webp
   date: Dec. 5th, 2026
   title: Hiking in Sai Kung
   link: /post/hiking-in-sai-kung/
-- image: /media/web/50eee5_dcd3a5ed56924489951bec250a6a3d43_mv2.webp
+- image: /media/events/web/50eee5_dcd3a5ed56924489951bec250a6a3d43_mv2.webp
   date: Dec. 5th, 2026
   title: We successfully organized the 1st International Symposium of Organic Phosphorus
     Chemistry!
   link: /post/we-successfully-organized-the-1st-international-symposium-of-organic-phosphorus-chemistry/
-- image: /media/web/50eee5_8ad7c6b9b60f45cfa8788b1223a7c886_mv2.webp
+- image: /media/events/web/50eee5_8ad7c6b9b60f45cfa8788b1223a7c886_mv2.webp
   date: Nov. 16th, 2026
   title: 'Graduation feast: delicious Hunan Style Restaurant'
   link: /post/grduation-feast-delicious-hunan-style-restaurant/
 student_blog_highlights:
-- image: /media/web/50eee5_894aea3cf36b40aab4df910ddfa2b917_mv2.webp
+- image: /media/student-blog/web/50eee5_894aea3cf36b40aab4df910ddfa2b917_mv2.webp
   date: Nov. 24th, 2026
   title: Miss Zhu Haimeng attended JICCEOCA-12
   link: /post/miss-zhu-haimeng-attended-jicceoca-12/
-- image: /media/web/50eee5_aa473df0aab44b779a80403eb23fa1a2_mv2.webp
+- image: /media/student-blog/web/50eee5_aa473df0aab44b779a80403eb23fa1a2_mv2.webp
   date: Nov. 19th, 2026
   title: Dr. Zhang and Dr. Zhou attended IKCOC-16
   link: /post/dr-zhang-and-dr-zhou-attended-ikcoc-16/
-- image: /media/web/50eee5_f76915092a694597a80a2f42b87c1c2a_mv2.webp
+- image: /media/student-blog/web/50eee5_f76915092a694597a80a2f42b87c1c2a_mv2.webp
   date: Nov. 11th, 2026
   title: Happy birthday to Prof. Wang!
   link: /post/happy-birthday-to-prof-wang/

@@ -7,10 +7,10 @@ slug: dr-zhou-jian
 summary: Education 2019.09 – 2023.11 Joint PhD Program of Southern University of Science
   and Technologyand Hong Kong Baptist University ( Prof. WANG Jun ). 2015.09 – 2018.07
   Master of agricultural pharmacology in GuiZhou Universi
-cover_image: /media/web/50eee5_fcca7a48d6874d7c9bd501268810a80a_mv2.webp
+cover_image: /media/team/web/50eee5_fcca7a48d6874d7c9bd501268810a80a_mv2.webp
 ---
 
-<figure class="post-figure"><img src="/media/web/50eee5_fcca7a48d6874d7c9bd501268810a80a_mv2.webp" data-lightbox-src="/media/full/50eee5_fcca7a48d6874d7c9bd501268810a80a_mv2.webp" data-lightbox-caption="Dr. Zhou Jian" alt="Dr. Zhou Jian" loading="lazy" /></figure>
+<figure class="post-figure"><img src="/media/team/web/50eee5_fcca7a48d6874d7c9bd501268810a80a_mv2.webp" data-lightbox-src="/media/team/full/50eee5_fcca7a48d6874d7c9bd501268810a80a_mv2.webp" data-lightbox-caption="Dr. Zhou Jian" alt="Dr. Zhou Jian" loading="lazy" /></figure>
 
 <p>Education</p>
 

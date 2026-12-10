@@ -20,33 +20,33 @@ projects:
   - Asymmetric catalysis is a very broad and exciting field. In spite of hundreds
     of chiral ligands developed, phosphine ligands are keeping their prestigious role
     as the most powerful and frequently-used ligands. With the exceptionally high
-    demand of chiral phosphine ligand, it is significant to develop efficient methods
-    for construction these chiral organophosphorus compounds. Transition metal-catalyzed
+    demand for chiral phosphine ligands, it is significant to develop efficient methods
+    for the construction of these chiral organophosphorus compounds. Transition metal-catalyzed
     asymmetric hydrophosphination is the most direct pathway for the synthesis of
     chiral phosphine compounds. Recently, our group developed asymmetric hydrophosphination
-    of alkenes, alkynes, allenes and cyclopropenes...... These approaches allowed
-    concise, direct, modular and unprecedented accesses to potentially valuable chiral
+    of alkenes, alkynes, allenes, cyclopropenes, etc. These approaches allowed
+    concise, direct, modular and unprecedented access to potentially valuable chiral
     phosphorus compounds.
-  image: /media/web/3bf8a58c84dc48d6a4cc9c5a340703fa.webp
-  image_full: /media/full/3bf8a58c84dc48d6a4cc9c5a340703fa.webp
+  image: /media/research/web/3bf8a58c84dc48d6a4cc9c5a340703fa.webp
+  image_full: /media/research/full/3bf8a58c84dc48d6a4cc9c5a340703fa.webp
 - id: chinese-medicine
   image_side: right
   row_variant: row-2
   image_alt: Microscope
-  title: Facile access of chiral flavanoids via asymmetric catalysis
+  title: Facile access of chiral flavonoids via asymmetric catalysis
   paragraphs:
   - Flavonoids are privileged structural motifs in numerous natural products and pharmaceutical
     molecules, which show rich biological activities such as antitumor, antioxidant,
     antibacterial and anti-inflammatory properties. There are many subgroups of the
     general structure of a 15-carbon skeleton. Among them, chiral flavonoids, which
-    feature at least one chiral, represent the important and special subclass of
+    feature at least one chiral center, represent the important and special subclass of
     flavonoids. Given the interesting and extensive bioactivity of chiral flavonoids,
     as well as the difficulties and tediousness in isolating them in pure form from
     natural plants, effective asymmetric synthesis strategy to obtain flavan-3-ols
     is highly desirable. In particular, asymmetric catalysis allows easy manipulation
-    of the stereo-configuration of a library of chiral flavanoids for biological investigations.
-  image: /media/web/0e851514ec6b4c868c40c8bd02808147.webp
-  image_full: /media/full/0e851514ec6b4c868c40c8bd02808147.webp
+    of the stereo-configuration of a library of chiral flavonoids for biological investigations.
+  image: /media/research/web/0e851514ec6b4c868c40c8bd02808147.webp
+  image_full: /media/research/full/0e851514ec6b4c868c40c8bd02808147.webp
 - id: cosmeceuticals
   image_side: left
   row_variant: row-3
@@ -60,11 +60,11 @@ projects:
   - Structural modification of small molecules involves altering their chemical structure
     to enhance their bioactivity or stability. This can be achieved by introducing
     functional groups or changing the stereochemistry of the molecule. The modified
-    small molecules can then be tested for their bioactivity in various in vitro and
-    in vivo models to evaluate their efficacy and safety.
+    small molecules can then be tested for their bioactivity in various <em>in vitro</em> and
+    <em>in vivo</em> models to evaluate their efficacy and safety.
   - Bioactivity study of small molecules in cosmeceuticals involves investigating
     their effects on the skin, such as their ability to reduce wrinkles, improve skin
-    texture and colour. These studies can involve the use of cell cultures and animal
+    texture and color. These studies can involve the use of cell cultures and animal
     models to evaluate the safety and efficacy of the modified small molecules.
-  image: /media/web/50eee5_b43b097da2ee46adba62eed88b2c197e_mv2.webp
-  image_full: /media/full/50eee5_b43b097da2ee46adba62eed88b2c197e_mv2.webp
+  image: /media/research/web/50eee5_b43b097da2ee46adba62eed88b2c197e_mv2.webp
+  image_full: /media/research/full/50eee5_b43b097da2ee46adba62eed88b2c197e_mv2.webp

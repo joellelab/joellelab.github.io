@@ -7,9 +7,9 @@ author: Jun WANG
 slug: congratulations-to-dr-jiang-pengying-for-winning-the-hong-kong-scholar-postdoctoral-fellowship
 summary: Congratulations to Dr. Jiang Pengying! Welcome her joining us as "Hong Kong
   Scholar"!
-cover_image: /media/web/50eee5_2737064cc86248febee1f449549cd235_mv2.webp
+cover_image: /media/news/web/50eee5_2737064cc86248febee1f449549cd235_mv2.webp
 ---
 
-<figure class="post-figure"><img src="/media/web/50eee5_2737064cc86248febee1f449549cd235_mv2.webp" data-lightbox-src="/media/full/50eee5_2737064cc86248febee1f449549cd235_mv2.webp" data-lightbox-caption="Congratulations to Dr. Jiang Pengying for winning the Hong Kong Scholar Postdoctoral Fellowship!" alt="Congratulations to Dr. Jiang Pengying for winning the Hong Kong Scholar Postdoctoral Fellowship!" loading="lazy" /></figure>
+<figure class="post-figure"><img src="/media/news/web/50eee5_2737064cc86248febee1f449549cd235_mv2.webp" data-lightbox-src="/media/news/full/50eee5_2737064cc86248febee1f449549cd235_mv2.webp" data-lightbox-caption="Congratulations to Dr. Jiang Pengying for winning the Hong Kong Scholar Postdoctoral Fellowship!" alt="Congratulations to Dr. Jiang Pengying for winning the Hong Kong Scholar Postdoctoral Fellowship!" loading="lazy" /></figure>
 
 <p>Congratulations to Dr. Jiang Pengying! Welcome her joining us as "Hong Kong Scholar"!</p>

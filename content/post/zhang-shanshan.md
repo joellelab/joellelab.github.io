@@ -7,10 +7,10 @@ slug: zhang-shanshan
 summary: 'Education: 09/2020 – 07/2024 Shanghai Institute of Organic Chemistry (SIOC),
   Chinese Academy of Sciences (in cooperation with East China Normal University),
   Ph.D. degree, Major in Organic Chemistry (Prof. Shu-Li You ) 09'
-cover_image: /media/web/50eee5_3ad2b29040384fbf8354947f0af8d08a_mv2.webp
+cover_image: /media/team/web/50eee5_3ad2b29040384fbf8354947f0af8d08a_mv2.webp
 ---
 
-<figure class="post-figure"><img src="/media/web/50eee5_3ad2b29040384fbf8354947f0af8d08a_mv2.webp" data-lightbox-src="/media/full/50eee5_3ad2b29040384fbf8354947f0af8d08a_mv2.webp" data-lightbox-caption="ZHANG Shanshan" alt="ZHANG Shanshan" loading="lazy" /></figure>
+<figure class="post-figure"><img src="/media/team/web/50eee5_3ad2b29040384fbf8354947f0af8d08a_mv2.webp" data-lightbox-src="/media/team/full/50eee5_3ad2b29040384fbf8354947f0af8d08a_mv2.webp" data-lightbox-caption="ZHANG Shanshan" alt="ZHANG Shanshan" loading="lazy" /></figure>
 
 <p>Education:</p>
 
