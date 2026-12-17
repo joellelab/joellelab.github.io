@@ -406,53 +406,65 @@ h1, h2, h3, h4 {
   color: var(--white);
 }
 
-/* ==================== 1. HOME HERO (Full-Bleed + Frosted White Right Panel) ==================== */
-.home-hero {
-  position: relative;
+/* ==================== 1. HOME HERO (Slim Light Title Strip + Unobstructed Full-Bleed Photo) ==================== */
+.hero-title-bar {
   width: 100%;
-  min-height: 540px;
-  overflow: hidden;
-  background: var(--teal-dark);
+  background: #f2fbfc;
+  border-bottom: 1px solid rgba(1, 84, 80, 0.14);
+  padding: 18px 0;
+}
+
+.hero-title-bar-inner {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 28px;
   display: flex;
-}
-
-.hero-bg-img {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center;
-}
-
-.hero-split {
-  position: relative;
-  z-index: 2;
-  width: 100%;
-  min-height: 540px;
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-}
-
-.hero-right-panel {
-  background: rgba(255, 255, 255, 0.64);
-  backdrop-filter: blur(2px);
-  display: flex;
-  flex-direction: column;
   align-items: center;
-  justify-content: center;
-  text-align: center;
-  padding: 56px 40px;
-  gap: 28px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px 24px;
 }
 
-.hero-right-panel h1 {
+.hero-title-bar h1 {
   font-family: var(--font-display);
-  font-size: clamp(2.35rem, 5.6vw, 70px);
+  font-size: clamp(1.75rem, 3vw, 42px);
   font-weight: 300;
   color: var(--teal-dark);
   margin: 0;
-  line-height: 1.25;
+  line-height: 1.15;
+}
+
+.btn-hero-teal {
+  min-width: 142px;
+  min-height: 40px;
+  padding: 8px 22px;
+  border-radius: 0;
+  font-weight: 400;
+  font-size: 14px;
+  background-color: var(--teal-dark);
+  color: var(--white);
+  border: 1px solid var(--teal-dark);
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.btn-hero-teal:hover,
+.btn-hero-teal:focus-visible {
+  background-color: var(--teal-bright);
+  border-color: var(--teal-bright);
+  color: var(--white);
+}
+
+.home-hero {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  background: var(--teal-dark);
+}
+
+.hero-bg-img {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
 /* ==================== Color Bands & Section Headings ==================== */
@@ -2669,20 +2681,18 @@ h1, h2, h3, h4 {
     display: block;
   }
 
-  /* Mobile hero cleanly stacks without clipping */
-  .home-hero {
-    min-height: 360px;
+  /* Mobile hero title bar stays compact above the full uncropped group photo */
+  .hero-title-bar {
+    padding: 14px 0;
   }
-  .hero-split {
-    min-height: 360px;
-    grid-template-columns: minmax(0, 1fr);
+  .hero-title-bar-inner {
+    padding: 0 18px;
+    gap: 12px;
   }
-  .hero-left-open {
-    display: none;
-  }
-  .hero-right-panel {
-    background: rgba(255, 255, 255, 0.78);
-    padding: 44px 20px;
+  .btn-hero-teal {
+    min-width: 118px;
+    min-height: 36px;
+    padding: 6px 16px;
   }
 
   .news-3col-cards,

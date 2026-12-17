@@ -992,7 +992,7 @@
     window.requestIdleCallback || ((cb) => setTimeout(cb, 200));
   scheduleIdle(() => {
     prefetchUrl(window.location.href);
-    const heroCta = document.querySelector(".hero-right-panel a[href]");
+    const heroCta = document.querySelector(".hero-title-bar a[href]");
     if (heroCta) {
       const ctaUrl = resolveNavigableAnchorUrl(heroCta);
       if (ctaUrl) prefetchUrl(ctaUrl.href);

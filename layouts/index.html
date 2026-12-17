@@ -1,24 +1,24 @@
 {{ define "main" }}
 {{ $home := .Site.Data.home }}
 
-<!-- 1. Full-Bleed Hero with Frosted Translucent Right Panel -->
+<!-- 1. Slim Light Title Strip + Full-Bleed Unobstructed Group Photo -->
+<section class="hero-title-bar">
+  <div class="hero-title-bar-inner">
+    <h1>{{ $home.hero.title }}</h1>
+    <a class="btn btn-hero-teal" href="{{ $home.hero.cta_link | relURL }}">More Info</a>
+  </div>
+</section>
+
 <section class="home-hero">
   {{ with $home.hero.image }}
     <img
       class="hero-bg-img"
       src="{{ . | relURL }}"
-      data-lightbox-src="{{ $home.hero.image_full | relURL }}"
-      data-lightbox-caption="Joelle's Lab Group Photo — Hong Kong Baptist University"
+      {{ with $home.hero.image_full }}srcset="{{ $home.hero.image | relURL }} 1800w, {{ . | relURL }} 3600w" sizes="100vw"{{ end }}
       alt="Joelle's Lab Group Photo"
+      fetchpriority="high"
     />
   {{ end }}
-  <div class="hero-split">
-    <div class="hero-left-open" aria-hidden="true"></div>
-    <div class="hero-right-panel">
-      <h1>{{ $home.hero.title }}</h1>
-      <a class="btn btn-ice" href="{{ $home.hero.cta_link | relURL }}">More Info</a>
-    </div>
-  </div>
 </section>
 
 <!-- 2. Research Projects (Dark Teal, Centered Stacked Underlined Links) -->
